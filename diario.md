@@ -2790,3 +2790,4 @@
 - Abiertas: long xyz:PLTR, long xyz:SILVER, short xyz:NATGAS, long xyz:TSLA
 - Sin señal: SOL, HYPE, XRP, BNB, DOGE, kPEPE, TRUMP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:CL, xyz:BRENTOIL
 
+- 2026-11-28 20:12 UTC · sin operaciones · patrimonio $9.799,61 (-2.00%)
