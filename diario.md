@@ -2794,3 +2794,12 @@
 - 2026-11-29 01:21 UTC · sin operaciones · patrimonio $9.790,80 (-2.09%)
 - 2026-11-29 08:52 UTC · sin operaciones · patrimonio $9.830,90 (-1.69%)
 - 2026-11-29 17:38 UTC · sin operaciones · patrimonio $10.113,06 (+1.13%)
+
+## 2026-11-29 23:21 UTC · patrimonio $10.081,45 (+0.81%)
+
+- Cerrado long xyz:PLTR a 172.555 (más de 48 h abierta): +$15,88
+- Cerrado short xyz:NATGAS a 3.4396 (objetivo): +$17,10
+- Abierto short ETH 3x $7.321,73 a 1633.05 (stop 1655.54, obj. 1588.06)
+- Abiertas: long xyz:SILVER, long xyz:TSLA, short ETH
+- Sin señal: SOL, HYPE, DOGE, WIF, TRUMP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:KR200, xyz:EUR, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
