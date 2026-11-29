@@ -2792,3 +2792,4 @@
 
 - 2026-11-28 20:12 UTC · sin operaciones · patrimonio $9.799,61 (-2.00%)
 - 2026-11-29 01:21 UTC · sin operaciones · patrimonio $9.790,80 (-2.09%)
+- 2026-11-29 08:52 UTC · sin operaciones · patrimonio $9.830,90 (-1.69%)
