@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 2990.42152066736,
+ "efectivo": 1840.767877103603,
  "posiciones": [
   {
    "id": 294,
@@ -15,24 +15,40 @@
    "objetivo": 0.6466700115490724,
    "comision_entrada": 1.4632089546282454,
    "abierta_en": "2026-11-30T04:19:13+00:00",
-   "revisada_hasta": 1796012353000,
+   "revisada_hasta": 1796053200000,
    "motivo": "tendencia short con momento (fuerza 2.0 ATR)"
   },
   {
-   "id": 295,
-   "simbolo": "xyz:AMZN",
+   "id": 296,
+   "simbolo": "xyz:KR200",
+   "mercado": "indice",
+   "lado": "long",
+   "precio_entrada": 805.59,
+   "nocional": 7903.13,
+   "apalancamiento": 3,
+   "margen": 2634.38,
+   "stop": 795.3593762640104,
+   "objetivo": 826.0512474719792,
+   "comision_entrada": 3.9515650354176586,
+   "abierta_en": "2026-11-30T15:43:07+00:00",
+   "revisada_hasta": 1796053387000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
+  },
+  {
+   "id": 297,
+   "simbolo": "xyz:TSLA",
    "mercado": "accion",
    "lado": "long",
-   "precio_entrada": 258.75,
-   "nocional": 12692.55,
+   "precio_entrada": 407.585,
+   "nocional": 7891.18,
    "apalancamiento": 3,
-   "margen": 4230.85,
-   "stop": 256.68,
-   "objetivo": 262.89,
-   "comision_entrada": 6.346272635681831,
-   "abierta_en": "2026-11-30T04:19:13+00:00",
-   "revisada_hasta": 1796012353000,
-   "motivo": "tendencia long con momento (fuerza 1.8 ATR)"
+   "margen": 2630.39,
+   "stop": 402.40305919848777,
+   "objetivo": 417.9488816030244,
+   "comision_entrada": 3.945590838916475,
+   "abierta_en": "2026-11-30T15:43:07+00:00",
+   "revisada_hasta": 1796053387000,
+   "motivo": "tendencia long con momento (fuerza 1.1 ATR)"
   }
  ],
  "predicciones": [],
@@ -5869,10 +5885,30 @@
    "cerrada_en": "2026-11-30T04:19:13+00:00",
    "pnl": -108.22,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 295,
+   "simbolo": "xyz:AMZN",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 258.75,
+   "nocional": 12692.55,
+   "apalancamiento": 3,
+   "margen": 4230.85,
+   "stop": 256.68,
+   "objetivo": 262.89,
+   "comision_entrada": 6.346272635681831,
+   "abierta_en": "2026-11-30T04:19:13+00:00",
+   "revisada_hasta": 1796053200000,
+   "motivo": "tendencia long con momento (fuerza 1.8 ATR)",
+   "precio_salida": 256.68,
+   "cerrada_en": "2026-11-30T15:43:07+00:00",
+   "pnl": -114.18,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 1866.7690535125948,
- "ultima_ejecucion": "2026-11-30T04:19:13+00:00",
+ "comisiones_pagadas": 1880.961714186929,
+ "ultima_ejecucion": "2026-11-30T15:43:07+00:00",
  "ultimo_resumen": "2026-11-29",
  "pausado": false,
  "historial_patrimonio": [
@@ -9655,7 +9691,11 @@
   [
    "2026-11-30T04:19:13+00:00",
    10147.69
+  ],
+  [
+   "2026-11-30T15:43:07+00:00",
+   10028.72
   ]
  ],
- "siguiente_id": 296
+ "siguiente_id": 298
 }
