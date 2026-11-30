@@ -2803,3 +2803,14 @@
 - Abiertas: long xyz:SILVER, long xyz:TSLA, short ETH
 - Sin señal: SOL, HYPE, DOGE, WIF, TRUMP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:KR200, xyz:EUR, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-11-30 04:19 UTC · patrimonio $10.147,69 (+1.48%)
+
+- Cerrado long xyz:SILVER a 44.7882 (objetivo): +$189,70
+- Cerrado long xyz:TSLA a 405.0538 (objetivo): +$151,49
+- Cerrado short ETH a 1655.54 (stop-loss): -$108,22
+- Abierto short TRUMP 1x $2.926,42 a 0.6949 (stop 0.71901499, obj. 0.64667001)
+- Abierto long xyz:AMZN 3x $12.692,55 a 258.75 (stop 256.68, obj. 262.89)
+- Abiertas: short TRUMP, long xyz:AMZN
+- Sin señal: BTC, ETH, XRP, kPEPE, kBONK, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:MSFT, xyz:META, xyz:AMD, xyz:MSTR, xyz:KR200, xyz:GOLD, xyz:BRENTOIL, xyz:COPPER
+
