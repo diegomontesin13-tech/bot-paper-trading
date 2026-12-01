@@ -2823,3 +2823,13 @@
 - Abiertas: short TRUMP, long xyz:KR200, long xyz:TSLA
 - Sin señal: SOL, HYPE, BNB, DOGE, kPEPE, WIF, FARTCOIN, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:COPPER
 
+
+## 2026-12-01 06:10 UTC · patrimonio $10.202,15 (+2.02%)
+
+- Cerrado short TRUMP a 0.71901499 (stop-loss): -$104,53
+- Cerrado long xyz:KR200 a 826.0512 (objetivo): +$192,73
+- Abierto long xyz:GOOGL 3x $10.747,52 a 295.37 (stop 292.5637, obj. 300.9827)
+- Abierto long xyz:KR200 3x $7.643,31 a 824.37 (stop 813.3623, obj. 846.3853)
+- Abiertas: long xyz:TSLA, long xyz:GOOGL, long xyz:KR200
+- Sin señal: BTC, ETH, TRUMP, xyz:META, xyz:AMD, xyz:PLTR, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:NATGAS, xyz:COPPER
+

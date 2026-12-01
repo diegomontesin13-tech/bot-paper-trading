@@ -1,39 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1840.767877103603,
+ "efectivo": 1355.7088124671636,
  "posiciones": [
-  {
-   "id": 294,
-   "simbolo": "TRUMP",
-   "mercado": "memecoin",
-   "lado": "short",
-   "precio_entrada": 0.6949,
-   "nocional": 2926.42,
-   "apalancamiento": 1,
-   "margen": 2926.42,
-   "stop": 0.7190149942254637,
-   "objetivo": 0.6466700115490724,
-   "comision_entrada": 1.4632089546282454,
-   "abierta_en": "2026-11-30T04:19:13+00:00",
-   "revisada_hasta": 1796053200000,
-   "motivo": "tendencia short con momento (fuerza 2.0 ATR)"
-  },
-  {
-   "id": 296,
-   "simbolo": "xyz:KR200",
-   "mercado": "indice",
-   "lado": "long",
-   "precio_entrada": 805.59,
-   "nocional": 7903.13,
-   "apalancamiento": 3,
-   "margen": 2634.38,
-   "stop": 795.3593762640104,
-   "objetivo": 826.0512474719792,
-   "comision_entrada": 3.9515650354176586,
-   "abierta_en": "2026-11-30T15:43:07+00:00",
-   "revisada_hasta": 1796053387000,
-   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
-  },
   {
    "id": 297,
    "simbolo": "xyz:TSLA",
@@ -47,8 +15,40 @@
    "objetivo": 417.9488816030244,
    "comision_entrada": 3.945590838916475,
    "abierta_en": "2026-11-30T15:43:07+00:00",
-   "revisada_hasta": 1796053387000,
+   "revisada_hasta": 1796105400000,
    "motivo": "tendencia long con momento (fuerza 1.1 ATR)"
+  },
+  {
+   "id": 298,
+   "simbolo": "xyz:GOOGL",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 295.37,
+   "nocional": 10747.52,
+   "apalancamiento": 3,
+   "margen": 3582.51,
+   "stop": 292.5636559706646,
+   "objetivo": 300.9826880586708,
+   "comision_entrada": 5.373758093321279,
+   "abierta_en": "2026-12-01T06:10:40+00:00",
+   "revisada_hasta": 1796105440000,
+   "motivo": "tendencia long con momento (fuerza 3.1 ATR)"
+  },
+  {
+   "id": 299,
+   "simbolo": "xyz:KR200",
+   "mercado": "indice",
+   "lado": "long",
+   "precio_entrada": 824.37,
+   "nocional": 7643.31,
+   "apalancamiento": 3,
+   "margen": 2547.77,
+   "stop": 813.3623400973726,
+   "objetivo": 846.385319805255,
+   "comision_entrada": 3.821654323328299,
+   "abierta_en": "2026-12-01T06:10:40+00:00",
+   "revisada_hasta": 1796105440000,
+   "motivo": "tendencia long con momento (fuerza 2.2 ATR)"
   }
  ],
  "predicciones": [],
@@ -5905,10 +5905,50 @@
    "cerrada_en": "2026-11-30T15:43:07+00:00",
    "pnl": -114.18,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 294,
+   "simbolo": "TRUMP",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.6949,
+   "nocional": 2926.42,
+   "apalancamiento": 1,
+   "margen": 2926.42,
+   "stop": 0.7190149942254637,
+   "objetivo": 0.6466700115490724,
+   "comision_entrada": 1.4632089546282454,
+   "abierta_en": "2026-11-30T04:19:13+00:00",
+   "revisada_hasta": 1796105400000,
+   "motivo": "tendencia short con momento (fuerza 2.0 ATR)",
+   "precio_salida": 0.7190149942254637,
+   "cerrada_en": "2026-12-01T06:10:40+00:00",
+   "pnl": -104.53,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 296,
+   "simbolo": "xyz:KR200",
+   "mercado": "indice",
+   "lado": "long",
+   "precio_entrada": 805.59,
+   "nocional": 7903.13,
+   "apalancamiento": 3,
+   "margen": 2634.38,
+   "stop": 795.3593762640104,
+   "objetivo": 826.0512474719792,
+   "comision_entrada": 3.9515650354176586,
+   "abierta_en": "2026-11-30T15:43:07+00:00",
+   "revisada_hasta": 1796105400000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)",
+   "precio_salida": 826.0512474719792,
+   "cerrada_en": "2026-12-01T06:10:40+00:00",
+   "pnl": 192.73,
+   "razon_cierre": "objetivo"
   }
  ],
- "comisiones_pagadas": 1880.961714186929,
- "ultima_ejecucion": "2026-11-30T15:43:07+00:00",
+ "comisiones_pagadas": 1895.7230452549186,
+ "ultima_ejecucion": "2026-12-01T06:10:40+00:00",
  "ultimo_resumen": "2026-11-29",
  "pausado": false,
  "historial_patrimonio": [
@@ -9695,7 +9735,11 @@
   [
    "2026-11-30T15:43:07+00:00",
    10028.72
+  ],
+  [
+   "2026-12-01T06:10:40+00:00",
+   10202.15
   ]
  ],
- "siguiente_id": 298
+ "siguiente_id": 300
 }
