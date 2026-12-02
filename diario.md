@@ -2833,3 +2833,14 @@
 - Abiertas: long xyz:TSLA, long xyz:GOOGL, long xyz:KR200
 - Sin señal: BTC, ETH, TRUMP, xyz:META, xyz:AMD, xyz:PLTR, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-02 02:48 UTC · patrimonio $10.697,64 (+6.98%)
+
+- Cerrado long xyz:TSLA a 417.9489 (objetivo): +$192,66
+- Cerrado long xyz:GOOGL a 300.9827 (objetivo): +$193,38
+- Cerrado long xyz:KR200 a 846.3853 (objetivo): +$196,37
+- Abierto long xyz:JP225 3x $17.142,30 a 61376 (stop 60992.47, obj. 62143.06)
+- Abierto long xyz:TSLA 3x $11.441,05 a 419.52 (stop 415.5953, obj. 427.3694)
+- Abiertas: long xyz:JP225, long xyz:TSLA
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, DOGE, kPEPE, kBONK, FARTCOIN, TRUMP, xyz:NVDA, xyz:MSFT, xyz:GOOGL, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JPY, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
