@@ -1,38 +1,38 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1169.8553918834282,
+ "efectivo": 1575.9528974911982,
  "posiciones": [
   {
-   "id": 300,
-   "simbolo": "xyz:JP225",
-   "mercado": "indice",
+   "id": 302,
+   "simbolo": "xyz:BRENTOIL",
+   "mercado": "materia_prima",
    "lado": "long",
-   "precio_entrada": 61376.0,
-   "nocional": 17142.3,
+   "precio_entrada": 95.688,
+   "nocional": 13815.26,
    "apalancamiento": 3,
-   "margen": 5714.1,
-   "stop": 60992.471838074736,
-   "objetivo": 62143.05632385053,
-   "comision_entrada": 8.571151379199401,
-   "abierta_en": "2026-12-02T02:48:54+00:00",
-   "revisada_hasta": 1796179734000,
-   "motivo": "tendencia long con momento (fuerza 2.1 ATR)"
+   "margen": 4605.09,
+   "stop": 94.96286982853839,
+   "objetivo": 97.13826034292323,
+   "comision_entrada": 6.9076299571569075,
+   "abierta_en": "2026-12-03T01:07:32+00:00",
+   "revisada_hasta": 1796260052000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
   },
   {
-   "id": 301,
-   "simbolo": "xyz:TSLA",
-   "mercado": "accion",
+   "id": 303,
+   "simbolo": "xyz:CL",
+   "mercado": "materia_prima",
    "lado": "long",
-   "precio_entrada": 419.52,
-   "nocional": 11441.05,
+   "precio_entrada": 87.309,
+   "nocional": 12824.82,
    "apalancamiento": 3,
-   "margen": 3813.68,
-   "stop": 415.59529714204876,
-   "objetivo": 427.36940571590236,
-   "comision_entrada": 5.720527197433591,
-   "abierta_en": "2026-12-02T02:48:54+00:00",
-   "revisada_hasta": 1796179734000,
-   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
+   "margen": 4274.94,
+   "stop": 86.59673933590557,
+   "objetivo": 88.73352132818886,
+   "comision_entrada": 6.412407515324052,
+   "abierta_en": "2026-12-03T01:07:32+00:00",
+   "revisada_hasta": 1796260052000,
+   "motivo": "tendencia long con momento (fuerza 1.8 ATR)"
   }
  ],
  "predicciones": [],
@@ -5989,10 +5989,50 @@
    "cerrada_en": "2026-12-02T02:48:54+00:00",
    "pnl": 196.37,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 300,
+   "simbolo": "xyz:JP225",
+   "mercado": "indice",
+   "lado": "long",
+   "precio_entrada": 61376.0,
+   "nocional": 17142.3,
+   "apalancamiento": 3,
+   "margen": 5714.1,
+   "stop": 60992.471838074736,
+   "objetivo": 62143.05632385053,
+   "comision_entrada": 8.571151379199401,
+   "abierta_en": "2026-12-02T02:48:54+00:00",
+   "revisada_hasta": 1796259900000,
+   "motivo": "tendencia long con momento (fuerza 2.1 ATR)",
+   "precio_salida": 60992.471838074736,
+   "cerrada_en": "2026-12-03T01:07:32+00:00",
+   "pnl": -124.21,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 301,
+   "simbolo": "xyz:TSLA",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 419.52,
+   "nocional": 11441.05,
+   "apalancamiento": 3,
+   "margen": 3813.68,
+   "stop": 415.59529714204876,
+   "objetivo": 427.36940571590236,
+   "comision_entrada": 5.720527197433591,
+   "abierta_en": "2026-12-02T02:48:54+00:00",
+   "revisada_hasta": 1796259900000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)",
+   "precio_salida": 415.59529714204876,
+   "cerrada_en": "2026-12-03T01:07:32+00:00",
+   "pnl": -118.42,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 1923.4602285717958,
- "ultima_ejecucion": "2026-12-02T02:48:54+00:00",
+ "comisiones_pagadas": 1950.9648646059245,
+ "ultima_ejecucion": "2026-12-03T01:07:32+00:00",
  "ultimo_resumen": "2026-11-29",
  "pausado": false,
  "historial_patrimonio": [
@@ -9787,7 +9827,11 @@
   [
    "2026-12-02T02:48:54+00:00",
    10697.64
+  ],
+  [
+   "2026-12-03T01:07:32+00:00",
+   10455.98
   ]
  ],
- "siguiente_id": 302
+ "siguiente_id": 304
 }

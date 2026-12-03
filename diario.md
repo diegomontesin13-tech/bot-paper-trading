@@ -2844,3 +2844,13 @@
 - Abiertas: long xyz:JP225, long xyz:TSLA
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, DOGE, kPEPE, kBONK, FARTCOIN, TRUMP, xyz:NVDA, xyz:MSFT, xyz:GOOGL, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JPY, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-03 01:07 UTC · patrimonio $10.455,98 (+4.56%)
+
+- Cerrado long xyz:JP225 a 60992.47 (stop-loss): -$124,21
+- Cerrado long xyz:TSLA a 415.5953 (stop-loss): -$118,42
+- Abierto long xyz:BRENTOIL 3x $13.815,26 a 95.688 (stop 94.9629, obj. 97.1383)
+- Abierto long xyz:CL 3x $12.824,82 a 87.309 (stop 86.5967, obj. 88.7335)
+- Abiertas: long xyz:BRENTOIL, long xyz:CL
+- Sin señal: SOL, HYPE, BNB, DOGE, kBONK, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:JPY, xyz:COPPER
+
