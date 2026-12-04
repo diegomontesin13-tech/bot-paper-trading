@@ -1,38 +1,38 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1575.9528974911982,
+ "efectivo": 4268.241470959727,
  "posiciones": [
   {
-   "id": 302,
-   "simbolo": "xyz:BRENTOIL",
-   "mercado": "materia_prima",
-   "lado": "long",
-   "precio_entrada": 95.688,
-   "nocional": 13815.26,
+   "id": 304,
+   "simbolo": "xyz:MSFT",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 465.9,
+   "nocional": 12791.81,
    "apalancamiento": 3,
-   "margen": 4605.09,
-   "stop": 94.96286982853839,
-   "objetivo": 97.13826034292323,
-   "comision_entrada": 6.9076299571569075,
-   "abierta_en": "2026-12-03T01:07:32+00:00",
-   "revisada_hasta": 1796260052000,
-   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
+   "margen": 4263.94,
+   "stop": 469.62719999999996,
+   "objetivo": 458.44559999999996,
+   "comision_entrada": 6.395906599455579,
+   "abierta_en": "2026-12-04T02:01:52+00:00",
+   "revisada_hasta": 1796349712000,
+   "motivo": "tendencia short con momento (fuerza 2.3 ATR)"
   },
   {
-   "id": 303,
-   "simbolo": "xyz:CL",
-   "mercado": "materia_prima",
+   "id": 305,
+   "simbolo": "xyz:AMD",
+   "mercado": "accion",
    "lado": "long",
-   "precio_entrada": 87.309,
-   "nocional": 12824.82,
+   "precio_entrada": 493.26,
+   "nocional": 5077.01,
    "apalancamiento": 3,
-   "margen": 4274.94,
-   "stop": 86.59673933590557,
-   "objetivo": 88.73352132818886,
-   "comision_entrada": 6.412407515324052,
-   "abierta_en": "2026-12-03T01:07:32+00:00",
-   "revisada_hasta": 1796260052000,
-   "motivo": "tendencia long con momento (fuerza 1.8 ATR)"
+   "margen": 1692.34,
+   "stop": 483.3238421592945,
+   "objetivo": 513.132315681411,
+   "comision_entrada": 2.538505414776869,
+   "abierta_en": "2026-12-04T02:01:52+00:00",
+   "revisada_hasta": 1796349712000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
   }
  ],
  "predicciones": [],
@@ -6029,10 +6029,50 @@
    "cerrada_en": "2026-12-03T01:07:32+00:00",
    "pnl": -118.42,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 302,
+   "simbolo": "xyz:BRENTOIL",
+   "mercado": "materia_prima",
+   "lado": "long",
+   "precio_entrada": 95.688,
+   "nocional": 13815.26,
+   "apalancamiento": 3,
+   "margen": 4605.09,
+   "stop": 94.96286982853839,
+   "objetivo": 97.13826034292323,
+   "comision_entrada": 6.9076299571569075,
+   "abierta_en": "2026-12-03T01:07:32+00:00",
+   "revisada_hasta": 1796349600000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)",
+   "precio_salida": 94.96286982853839,
+   "cerrada_en": "2026-12-04T02:01:52+00:00",
+   "pnl": -118.46,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 303,
+   "simbolo": "xyz:CL",
+   "mercado": "materia_prima",
+   "lado": "long",
+   "precio_entrada": 87.309,
+   "nocional": 12824.82,
+   "apalancamiento": 3,
+   "margen": 4274.94,
+   "stop": 86.59673933590557,
+   "objetivo": 88.73352132818886,
+   "comision_entrada": 6.412407515324052,
+   "abierta_en": "2026-12-03T01:07:32+00:00",
+   "revisada_hasta": 1796349600000,
+   "motivo": "tendencia long con momento (fuerza 1.8 ATR)",
+   "precio_salida": 86.59673933590557,
+   "cerrada_en": "2026-12-04T02:01:52+00:00",
+   "pnl": -117.4,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 1950.9648646059245,
- "ultima_ejecucion": "2026-12-03T01:07:32+00:00",
+ "comisiones_pagadas": 1973.1146581417368,
+ "ultima_ejecucion": "2026-12-04T02:01:52+00:00",
  "ultimo_resumen": "2026-11-29",
  "pausado": false,
  "historial_patrimonio": [
@@ -9831,7 +9871,11 @@
   [
    "2026-12-03T01:07:32+00:00",
    10455.98
+  ],
+  [
+   "2026-12-04T02:01:52+00:00",
+   10224.52
   ]
  ],
- "siguiente_id": 304
+ "siguiente_id": 306
 }

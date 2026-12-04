@@ -2854,3 +2854,13 @@
 - Abiertas: long xyz:BRENTOIL, long xyz:CL
 - Sin señal: SOL, HYPE, BNB, DOGE, kBONK, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:JPY, xyz:COPPER
 
+
+## 2026-12-04 02:01 UTC · patrimonio $10.224,52 (+2.25%)
+
+- Cerrado long xyz:BRENTOIL a 94.9629 (stop-loss): -$118,46
+- Cerrado long xyz:CL a 86.5967 (stop-loss): -$117,40
+- Abierto short xyz:MSFT 3x $12.791,81 a 465.9 (stop 469.6272, obj. 458.4456)
+- Abierto long xyz:AMD 3x $5.077,01 a 493.26 (stop 483.3238, obj. 513.1323)
+- Abiertas: short xyz:MSFT, long xyz:AMD
+- Sin señal: ETH, SOL, HYPE, DOGE, kPEPE, kSHIB, kBONK, WIF, FARTCOIN, xyz:TSLA, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
