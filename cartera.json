@@ -1,41 +1,72 @@
 {
  "capital_inicial": 10000,
- "efectivo": 4268.241470959727,
+ "efectivo": 6973.364104761802,
  "posiciones": [
   {
-   "id": 304,
-   "simbolo": "xyz:MSFT",
-   "mercado": "accion",
+   "id": 306,
+   "simbolo": "XRP",
+   "mercado": "cripto",
    "lado": "short",
-   "precio_entrada": 465.9,
-   "nocional": 12791.81,
+   "precio_entrada": 0.8312,
+   "nocional": 3667.6,
    "apalancamiento": 3,
-   "margen": 4263.94,
-   "stop": 469.62719999999996,
-   "objetivo": 458.44559999999996,
-   "comision_entrada": 6.395906599455579,
-   "abierta_en": "2026-12-04T02:01:52+00:00",
-   "revisada_hasta": 1796349712000,
-   "motivo": "tendencia short con momento (fuerza 2.3 ATR)"
+   "margen": 1222.53,
+   "stop": 0.8545843197221119,
+   "objetivo": 0.7844313605557762,
+   "comision_entrada": 1.8338008518904358,
+   "abierta_en": "2026-12-04T13:41:29+00:00",
+   "revisada_hasta": 1796391689000,
+   "motivo": "tendencia short con momento (fuerza 2.0 ATR)"
   },
   {
-   "id": 305,
-   "simbolo": "xyz:AMD",
+   "id": 307,
+   "simbolo": "xyz:NVDA",
    "mercado": "accion",
-   "lado": "long",
-   "precio_entrada": 493.26,
-   "nocional": 5077.01,
+   "lado": "short",
+   "precio_entrada": 144.145,
+   "nocional": 6042.6,
    "apalancamiento": 3,
-   "margen": 1692.34,
-   "stop": 483.3238421592945,
-   "objetivo": 513.132315681411,
-   "comision_entrada": 2.538505414776869,
-   "abierta_en": "2026-12-04T02:01:52+00:00",
-   "revisada_hasta": 1796349712000,
-   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
+   "margen": 2014.2,
+   "stop": 146.6059317757413,
+   "objetivo": 139.22313644851738,
+   "comision_entrada": 3.0213012330103433,
+   "abierta_en": "2026-12-04T13:41:29+00:00",
+   "revisada_hasta": 1796391689000,
+   "motivo": "tendencia short con momento (fuerza 1.6 ATR)"
   }
  ],
- "predicciones": [],
+ "predicciones": [
+  {
+   "id": 308,
+   "outcome": 57562,
+   "lado_id": 1,
+   "titulo": "SP500 <= 7403.2 (04-12 21:00 UTC)",
+   "subyacente": "xyz:SP500",
+   "umbral": 7403.2,
+   "vence": "2026-12-04T21:00:00+00:00",
+   "precio_entrada": 0.68,
+   "importe": 51.57,
+   "contratos": 75.83293465351987,
+   "comision_entrada": 0.02578319778219676,
+   "abierta_en": "2026-12-04T13:41:29+00:00",
+   "motivo": "modelo 82% vs mercado 68%"
+  },
+  {
+   "id": 309,
+   "outcome": 49994,
+   "lado_id": 1,
+   "titulo": "SP500 <= 7390 (04-12 21:00 UTC)",
+   "subyacente": "xyz:SP500",
+   "umbral": 7390.0,
+   "vence": "2026-12-04T21:00:00+00:00",
+   "precio_entrada": 0.58826,
+   "importe": 51.57,
+   "contratos": 87.66029618163427,
+   "comision_entrada": 0.02578352291590409,
+   "abierta_en": "2026-12-04T13:41:29+00:00",
+   "motivo": "modelo 69% vs mercado 59%"
+  }
+ ],
  "cerradas": [
   {
    "id": 2,
@@ -6069,10 +6100,50 @@
    "cerrada_en": "2026-12-04T02:01:52+00:00",
    "pnl": -117.4,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 304,
+   "simbolo": "xyz:MSFT",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 465.9,
+   "nocional": 12791.81,
+   "apalancamiento": 3,
+   "margen": 4263.94,
+   "stop": 469.62719999999996,
+   "objetivo": 458.44559999999996,
+   "comision_entrada": 6.395906599455579,
+   "abierta_en": "2026-12-04T02:01:52+00:00",
+   "revisada_hasta": 1796391600000,
+   "motivo": "tendencia short con momento (fuerza 2.3 ATR)",
+   "precio_salida": 458.44559999999996,
+   "cerrada_en": "2026-12-04T13:41:29+00:00",
+   "pnl": 191.98,
+   "razon_cierre": "objetivo"
+  },
+  {
+   "id": 305,
+   "simbolo": "xyz:AMD",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 493.26,
+   "nocional": 5077.01,
+   "apalancamiento": 3,
+   "margen": 1692.34,
+   "stop": 483.3238421592945,
+   "objetivo": 513.132315681411,
+   "comision_entrada": 2.538505414776869,
+   "abierta_en": "2026-12-04T02:01:52+00:00",
+   "revisada_hasta": 1796391600000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)",
+   "precio_salida": 483.3238421592945,
+   "cerrada_en": "2026-12-04T13:41:29+00:00",
+   "pnl": -107.3,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 1973.1146581417368,
- "ultima_ejecucion": "2026-12-04T02:01:52+00:00",
+ "comisiones_pagadas": 1986.8022671910928,
+ "ultima_ejecucion": "2026-12-04T13:41:29+00:00",
  "ultimo_resumen": "2026-11-29",
  "pausado": false,
  "historial_patrimonio": [
@@ -9875,7 +9946,11 @@
   [
    "2026-12-04T02:01:52+00:00",
    10224.52
+  ],
+  [
+   "2026-12-04T13:41:29+00:00",
+   10312.42
   ]
  ],
- "siguiente_id": 306
+ "siguiente_id": 310
 }

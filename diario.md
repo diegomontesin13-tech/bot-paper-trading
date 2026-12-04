@@ -2864,3 +2864,15 @@
 - Abiertas: short xyz:MSFT, long xyz:AMD
 - Sin señal: ETH, SOL, HYPE, DOGE, kPEPE, kSHIB, kBONK, WIF, FARTCOIN, xyz:TSLA, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-04 13:41 UTC · patrimonio $10.312,42 (+3.12%)
+
+- Cerrado short xyz:MSFT a 458.4456 (objetivo): +$191,98
+- Cerrado long xyz:AMD a 483.3238 (stop-loss): -$107,30
+- Abierto short XRP 3x $3.667,60 a 0.8312 (stop 0.85458432, obj. 0.78443136)
+- Abierto short xyz:NVDA 3x $6.042,60 a 144.145 (stop 146.6059, obj. 139.2231)
+- Apuesta SP500 <= 7403.2 (04-12 21:00 UTC) $51,57 a 68% (modelo 82%)
+- Apuesta SP500 <= 7390 (04-12 21:00 UTC) $51,57 a 59% (modelo 69%)
+- Abiertas: short XRP, short xyz:NVDA, SP500 <= 7403.2 (04-12 21:00 UTC), SP500 <= 7390 (04-12 21:00 UTC)
+- Sin señal: BTC, ETH, HYPE, BNB, DOGE, kPEPE, kBONK, WIF, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
