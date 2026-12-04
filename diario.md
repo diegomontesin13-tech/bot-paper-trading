@@ -2876,3 +2876,15 @@
 - Abiertas: short XRP, short xyz:NVDA, SP500 <= 7403.2 (04-12 21:00 UTC), SP500 <= 7390 (04-12 21:00 UTC)
 - Sin señal: BTC, ETH, HYPE, BNB, DOGE, kPEPE, kBONK, WIF, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-04 21:41 UTC · patrimonio $10.777,19 (+7.77%)
+
+- Cerrado short XRP a 0.78443136 (objetivo): +$202,80
+- Cerrado short xyz:NVDA a 139.2231 (objetivo): +$200,39
+- Predicción SP500 <= 7403.2 (04-12 21:00 UTC): GANADA +$24,24
+- Predicción SP500 <= 7390 (04-12 21:00 UTC): GANADA +$36,06
+- Abierto short xyz:COIN 3x $3.760,80 a 91.263 (stop 93.8794, obj. 86.0303)
+- Abierto short xyz:NVDA 3x $5.105,70 a 138.175 (stop 141.0923, obj. 132.3404)
+- Abiertas: short xyz:COIN, short xyz:NVDA
+- Sin señal: BTC, SOL, XRP, BNB, kSHIB, WIF, FARTCOIN, TRUMP, xyz:TSLA, xyz:MSFT, xyz:AMD, xyz:PLTR, xyz:MSTR, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:NATGAS, xyz:COPPER
+
