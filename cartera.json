@@ -1,39 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1516.1294194451148,
+ "efectivo": 69.50218820126429,
  "posiciones": [
-  {
-   "id": 310,
-   "simbolo": "xyz:COIN",
-   "mercado": "accion",
-   "lado": "short",
-   "precio_entrada": 91.263,
-   "nocional": 3760.8,
-   "apalancamiento": 3,
-   "margen": 1253.6,
-   "stop": 93.87936702690678,
-   "objetivo": 86.03026594618645,
-   "comision_entrada": 1.8804006344257964,
-   "abierta_en": "2026-12-04T21:41:01+00:00",
-   "revisada_hasta": 1796439900000,
-   "motivo": "tendencia short con momento (fuerza 2.0 ATR)"
-  },
-  {
-   "id": 312,
-   "simbolo": "xyz:CL",
-   "mercado": "materia_prima",
-   "lado": "short",
-   "precio_entrada": 82.438,
-   "nocional": 12092.73,
-   "apalancamiento": 3,
-   "margen": 4030.91,
-   "stop": 83.20069048370534,
-   "objetivo": 80.91261903258932,
-   "comision_entrada": 6.046364777377255,
-   "abierta_en": "2026-12-05T03:08:54+00:00",
-   "revisada_hasta": 1796440134000,
-   "motivo": "tendencia short con momento (fuerza 1.8 ATR)"
-  },
   {
    "id": 313,
    "simbolo": "xyz:BRENTOIL",
@@ -47,8 +15,40 @@
    "objetivo": 89.13352210617093,
    "comision_entrada": 6.266086970358423,
    "abierta_en": "2026-12-05T03:08:54+00:00",
-   "revisada_hasta": 1796440134000,
+   "revisada_hasta": 1796472300000,
    "motivo": "tendencia short con momento (fuerza 1.6 ATR)"
+  },
+  {
+   "id": 314,
+   "simbolo": "xyz:NVDA",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 133.495,
+   "nocional": 6318.53,
+   "apalancamiento": 3,
+   "margen": 2106.18,
+   "stop": 135.81846717784433,
+   "objetivo": 128.84806564431133,
+   "comision_entrada": 3.1592646815655807,
+   "abierta_en": "2026-12-05T12:06:09+00:00",
+   "revisada_hasta": 1796472369000,
+   "motivo": "tendencia short con momento (fuerza 3.1 ATR)"
+  },
+  {
+   "id": 315,
+   "simbolo": "xyz:GOLD",
+   "mercado": "materia_prima",
+   "lado": "long",
+   "precio_entrada": 3783.15,
+   "nocional": 14131.85,
+   "apalancamiento": 3,
+   "margen": 4710.62,
+   "stop": 3760.4511,
+   "objetivo": 3828.5478000000003,
+   "comision_entrada": 7.065922549897297,
+   "abierta_en": "2026-12-05T12:06:09+00:00",
+   "revisada_hasta": 1796472369000,
+   "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
   }
  ],
  "predicciones": [],
@@ -6223,10 +6223,50 @@
    "cerrada_en": "2026-12-05T03:08:54+00:00",
    "pnl": 210.6,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 310,
+   "simbolo": "xyz:COIN",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 91.263,
+   "nocional": 3760.8,
+   "apalancamiento": 3,
+   "margen": 1253.6,
+   "stop": 93.87936702690678,
+   "objetivo": 86.03026594618645,
+   "comision_entrada": 1.8804006344257964,
+   "abierta_en": "2026-12-04T21:41:01+00:00",
+   "revisada_hasta": 1796472300000,
+   "motivo": "tendencia short con momento (fuerza 2.0 ATR)",
+   "precio_salida": 86.03026594618645,
+   "cerrada_en": "2026-12-05T12:06:09+00:00",
+   "pnl": 211.98,
+   "razon_cierre": "objetivo"
+  },
+  {
+   "id": 312,
+   "simbolo": "xyz:CL",
+   "mercado": "materia_prima",
+   "lado": "short",
+   "precio_entrada": 82.438,
+   "nocional": 12092.73,
+   "apalancamiento": 3,
+   "margen": 4030.91,
+   "stop": 83.20069048370534,
+   "objetivo": 80.91261903258932,
+   "comision_entrada": 6.046364777377255,
+   "abierta_en": "2026-12-05T03:08:54+00:00",
+   "revisada_hasta": 1796472300000,
+   "motivo": "tendencia short con momento (fuerza 1.8 ATR)",
+   "precio_salida": 83.20069048370534,
+   "cerrada_en": "2026-12-05T12:06:09+00:00",
+   "pnl": -124.03,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2010.6417783082886,
- "ultima_ejecucion": "2026-12-05T03:08:54+00:00",
+ "comisiones_pagadas": 2028.7418533740197,
+ "ultima_ejecucion": "2026-12-05T12:06:09+00:00",
  "ultimo_resumen": "2026-12-04",
  "pausado": false,
  "historial_patrimonio": [
@@ -10041,7 +10081,11 @@
   [
    "2026-12-05T03:08:54+00:00",
    11175.5
+  ],
+  [
+   "2026-12-05T12:06:09+00:00",
+   10987.12
   ]
  ],
- "siguiente_id": 314
+ "siguiente_id": 316
 }

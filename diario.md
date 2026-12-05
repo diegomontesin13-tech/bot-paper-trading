@@ -2897,3 +2897,13 @@
 - Abiertas: short xyz:COIN, short xyz:CL, short xyz:BRENTOIL
 - Sin señal: BTC, ETH, SOL, XRP, BNB, DOGE, kPEPE, kSHIB, kBONK, WIF, POPCAT, PENGU, FARTCOIN, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:KR200, xyz:EUR, xyz:JPY, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-05 12:06 UTC · patrimonio $10.987,12 (+9.87%)
+
+- Cerrado short xyz:COIN a 86.0303 (objetivo): +$211,98
+- Cerrado short xyz:CL a 83.2007 (stop-loss): -$124,03
+- Abierto short xyz:NVDA 3x $6.318,53 a 133.495 (stop 135.8185, obj. 128.8481)
+- Abierto long xyz:GOLD 3x $14.131,85 a 3783.15 (stop 3760.45, obj. 3828.55)
+- Abiertas: short xyz:BRENTOIL, short xyz:NVDA, long xyz:GOLD
+- Sin señal: BTC, ETH, SOL, BNB, DOGE, kSHIB, WIF, POPCAT, FARTCOIN, xyz:AAPL, xyz:MSFT, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:EUR, xyz:JPY, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
+
