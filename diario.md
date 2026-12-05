@@ -2907,3 +2907,10 @@
 - Abiertas: short xyz:BRENTOIL, short xyz:NVDA, long xyz:GOLD
 - Sin señal: BTC, ETH, SOL, BNB, DOGE, kSHIB, WIF, POPCAT, FARTCOIN, xyz:AAPL, xyz:MSFT, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:EUR, xyz:JPY, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
 
+
+## 2026-12-05 20:20 UTC · patrimonio $11.022,18 (+10.22%)
+
+- Abierto short xyz:MSFT 3x $84,11 a 445.78 (stop 449.3462, obj. 438.6475)
+- Abiertas: short xyz:BRENTOIL, short xyz:NVDA, long xyz:GOLD, short xyz:MSFT
+- Sin señal: HYPE, kPEPE, WIF, TRUMP, xyz:AMD, xyz:KR200, xyz:EUR, xyz:NATGAS
+

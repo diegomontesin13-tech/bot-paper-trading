@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 69.50218820126429,
+ "efectivo": 41.424751004255974,
  "posiciones": [
   {
    "id": 313,
@@ -15,7 +15,7 @@
    "objetivo": 89.13352210617093,
    "comision_entrada": 6.266086970358423,
    "abierta_en": "2026-12-05T03:08:54+00:00",
-   "revisada_hasta": 1796472300000,
+   "revisada_hasta": 1796502000000,
    "motivo": "tendencia short con momento (fuerza 1.6 ATR)"
   },
   {
@@ -31,7 +31,7 @@
    "objetivo": 128.84806564431133,
    "comision_entrada": 3.1592646815655807,
    "abierta_en": "2026-12-05T12:06:09+00:00",
-   "revisada_hasta": 1796472369000,
+   "revisada_hasta": 1796502000000,
    "motivo": "tendencia short con momento (fuerza 3.1 ATR)"
   },
   {
@@ -47,8 +47,24 @@
    "objetivo": 3828.5478000000003,
    "comision_entrada": 7.065922549897297,
    "abierta_en": "2026-12-05T12:06:09+00:00",
-   "revisada_hasta": 1796472369000,
+   "revisada_hasta": 1796502000000,
    "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
+  },
+  {
+   "id": 316,
+   "simbolo": "xyz:MSFT",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 445.78,
+   "nocional": 84.11,
+   "apalancamiento": 3,
+   "margen": 28.04,
+   "stop": 449.34623999999997,
+   "objetivo": 438.64752,
+   "comision_entrada": 0.042053076181240615,
+   "abierta_en": "2026-12-05T20:20:42+00:00",
+   "revisada_hasta": 1796502042000,
+   "motivo": "tendencia short con momento (fuerza 3.1 ATR)"
   }
  ],
  "predicciones": [],
@@ -6265,8 +6281,8 @@
    "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2028.7418533740197,
- "ultima_ejecucion": "2026-12-05T12:06:09+00:00",
+ "comisiones_pagadas": 2028.783906450201,
+ "ultima_ejecucion": "2026-12-05T20:20:42+00:00",
  "ultimo_resumen": "2026-12-04",
  "pausado": false,
  "historial_patrimonio": [
@@ -10085,7 +10101,11 @@
   [
    "2026-12-05T12:06:09+00:00",
    10987.12
+  ],
+  [
+   "2026-12-05T20:20:42+00:00",
+   11022.18
   ]
  ],
- "siguiente_id": 316
+ "siguiente_id": 317
 }
