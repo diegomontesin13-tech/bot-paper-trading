@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 7821.693202681646,
+ "efectivo": 1516.1294194451148,
  "posiciones": [
   {
    "id": 310,
@@ -15,24 +15,40 @@
    "objetivo": 86.03026594618645,
    "comision_entrada": 1.8804006344257964,
    "abierta_en": "2026-12-04T21:41:01+00:00",
-   "revisada_hasta": 1796420461000,
+   "revisada_hasta": 1796439900000,
    "motivo": "tendencia short con momento (fuerza 2.0 ATR)"
   },
   {
-   "id": 311,
-   "simbolo": "xyz:NVDA",
-   "mercado": "accion",
+   "id": 312,
+   "simbolo": "xyz:CL",
+   "mercado": "materia_prima",
    "lado": "short",
-   "precio_entrada": 138.175,
-   "nocional": 5105.7,
+   "precio_entrada": 82.438,
+   "nocional": 12092.73,
    "apalancamiento": 3,
-   "margen": 1701.9,
-   "stop": 141.09231039859066,
-   "objetivo": 132.3403792028187,
-   "comision_entrada": 2.552850489856091,
-   "abierta_en": "2026-12-04T21:41:01+00:00",
-   "revisada_hasta": 1796420461000,
-   "motivo": "tendencia short con momento (fuerza 2.0 ATR)"
+   "margen": 4030.91,
+   "stop": 83.20069048370534,
+   "objetivo": 80.91261903258932,
+   "comision_entrada": 6.046364777377255,
+   "abierta_en": "2026-12-05T03:08:54+00:00",
+   "revisada_hasta": 1796440134000,
+   "motivo": "tendencia short con momento (fuerza 1.8 ATR)"
+  },
+  {
+   "id": 313,
+   "simbolo": "xyz:BRENTOIL",
+   "mercado": "materia_prima",
+   "lado": "short",
+   "precio_entrada": 90.753,
+   "nocional": 12532.17,
+   "apalancamiento": 3,
+   "margen": 4177.39,
+   "stop": 91.56273894691454,
+   "objetivo": 89.13352210617093,
+   "comision_entrada": 6.266086970358423,
+   "abierta_en": "2026-12-05T03:08:54+00:00",
+   "revisada_hasta": 1796440134000,
+   "motivo": "tendencia short con momento (fuerza 1.6 ATR)"
   }
  ],
  "predicciones": [],
@@ -6187,10 +6203,30 @@
    "cerrada_en": "2026-12-04T21:41:01+00:00",
    "pnl": 36.06,
    "razon_cierre": "liquidada (7296.2 vs 7390)"
+  },
+  {
+   "id": 311,
+   "simbolo": "xyz:NVDA",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 138.175,
+   "nocional": 5105.7,
+   "apalancamiento": 3,
+   "margen": 1701.9,
+   "stop": 141.09231039859066,
+   "objetivo": 132.3403792028187,
+   "comision_entrada": 2.552850489856091,
+   "abierta_en": "2026-12-04T21:41:01+00:00",
+   "revisada_hasta": 1796439900000,
+   "motivo": "tendencia short con momento (fuerza 2.0 ATR)",
+   "precio_salida": 132.3403792028187,
+   "cerrada_en": "2026-12-05T03:08:54+00:00",
+   "pnl": 210.6,
+   "razon_cierre": "objetivo"
   }
  ],
- "comisiones_pagadas": 1995.8842740036655,
- "ultima_ejecucion": "2026-12-04T21:41:01+00:00",
+ "comisiones_pagadas": 2010.6417783082886,
+ "ultima_ejecucion": "2026-12-05T03:08:54+00:00",
  "ultimo_resumen": "2026-12-04",
  "pausado": false,
  "historial_patrimonio": [
@@ -10001,7 +10037,11 @@
   [
    "2026-12-04T21:41:01+00:00",
    10777.19
+  ],
+  [
+   "2026-12-05T03:08:54+00:00",
+   11175.5
   ]
  ],
- "siguiente_id": 312
+ "siguiente_id": 314
 }
