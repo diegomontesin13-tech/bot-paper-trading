@@ -1,39 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 41.424751004255974,
+ "efectivo": 50.544435151712605,
  "posiciones": [
-  {
-   "id": 313,
-   "simbolo": "xyz:BRENTOIL",
-   "mercado": "materia_prima",
-   "lado": "short",
-   "precio_entrada": 90.753,
-   "nocional": 12532.17,
-   "apalancamiento": 3,
-   "margen": 4177.39,
-   "stop": 91.56273894691454,
-   "objetivo": 89.13352210617093,
-   "comision_entrada": 6.266086970358423,
-   "abierta_en": "2026-12-05T03:08:54+00:00",
-   "revisada_hasta": 1796549100000,
-   "motivo": "tendencia short con momento (fuerza 1.6 ATR)"
-  },
-  {
-   "id": 314,
-   "simbolo": "xyz:NVDA",
-   "mercado": "accion",
-   "lado": "short",
-   "precio_entrada": 133.495,
-   "nocional": 6318.53,
-   "apalancamiento": 3,
-   "margen": 2106.18,
-   "stop": 135.81846717784433,
-   "objetivo": 128.84806564431133,
-   "comision_entrada": 3.1592646815655807,
-   "abierta_en": "2026-12-05T12:06:09+00:00",
-   "revisada_hasta": 1796549100000,
-   "motivo": "tendencia short con momento (fuerza 3.1 ATR)"
-  },
   {
    "id": 315,
    "simbolo": "xyz:GOLD",
@@ -47,24 +15,24 @@
    "objetivo": 3828.5478000000003,
    "comision_entrada": 7.065922549897297,
    "abierta_en": "2026-12-05T12:06:09+00:00",
-   "revisada_hasta": 1796549100000,
+   "revisada_hasta": 1796580300000,
    "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
   },
   {
-   "id": 316,
-   "simbolo": "xyz:MSFT",
-   "mercado": "accion",
-   "lado": "short",
-   "precio_entrada": 445.78,
-   "nocional": 84.11,
+   "id": 317,
+   "simbolo": "xyz:SILVER",
+   "mercado": "materia_prima",
+   "lado": "long",
+   "precio_entrada": 46.4775,
+   "nocional": 18179.82,
    "apalancamiento": 3,
-   "margen": 28.04,
-   "stop": 449.34623999999997,
-   "objetivo": 438.64752,
-   "comision_entrada": 0.042053076181240615,
-   "abierta_en": "2026-12-05T20:20:42+00:00",
-   "revisada_hasta": 1796549100000,
-   "motivo": "tendencia short con momento (fuerza 3.1 ATR)"
+   "margen": 6059.94,
+   "stop": 46.198634999999996,
+   "objetivo": 47.03523,
+   "comision_entrada": 9.089910296470343,
+   "abierta_en": "2026-12-06T18:08:50+00:00",
+   "revisada_hasta": 1796580530000,
+   "motivo": "tendencia long con momento (fuerza 2.2 ATR)"
   }
  ],
  "predicciones": [],
@@ -6279,10 +6247,70 @@
    "cerrada_en": "2026-12-05T12:06:09+00:00",
    "pnl": -124.03,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 313,
+   "simbolo": "xyz:BRENTOIL",
+   "mercado": "materia_prima",
+   "lado": "short",
+   "precio_entrada": 90.753,
+   "nocional": 12532.17,
+   "apalancamiento": 3,
+   "margen": 4177.39,
+   "stop": 91.56273894691454,
+   "objetivo": 89.13352210617093,
+   "comision_entrada": 6.266086970358423,
+   "abierta_en": "2026-12-05T03:08:54+00:00",
+   "revisada_hasta": 1796580300000,
+   "motivo": "tendencia short con momento (fuerza 1.6 ATR)",
+   "precio_salida": 91.573,
+   "cerrada_en": "2026-12-06T18:08:50+00:00",
+   "pnl": -125.82,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 314,
+   "simbolo": "xyz:NVDA",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 133.495,
+   "nocional": 6318.53,
+   "apalancamiento": 3,
+   "margen": 2106.18,
+   "stop": 135.81846717784433,
+   "objetivo": 128.84806564431133,
+   "comision_entrada": 3.1592646815655807,
+   "abierta_en": "2026-12-05T12:06:09+00:00",
+   "revisada_hasta": 1796580300000,
+   "motivo": "tendencia short con momento (fuerza 3.1 ATR)",
+   "precio_salida": 135.81846717784433,
+   "cerrada_en": "2026-12-06T18:08:50+00:00",
+   "pnl": -116.35,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 316,
+   "simbolo": "xyz:MSFT",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 445.78,
+   "nocional": 84.11,
+   "apalancamiento": 3,
+   "margen": 28.04,
+   "stop": 449.34623999999997,
+   "objetivo": 438.64752,
+   "comision_entrada": 0.042053076181240615,
+   "abierta_en": "2026-12-05T20:20:42+00:00",
+   "revisada_hasta": 1796580300000,
+   "motivo": "tendencia short con momento (fuerza 3.1 ATR)",
+   "precio_salida": 449.34623999999997,
+   "cerrada_en": "2026-12-06T18:08:50+00:00",
+   "pnl": -0.76,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2028.783906450201,
- "ultima_ejecucion": "2026-12-06T09:29:57+00:00",
+ "comisiones_pagadas": 2047.4531621779101,
+ "ultima_ejecucion": "2026-12-06T18:08:50+00:00",
  "ultimo_resumen": "2026-12-04",
  "pausado": false,
  "historial_patrimonio": [
@@ -10113,7 +10141,11 @@
   [
    "2026-12-06T09:29:57+00:00",
    10978.55
+  ],
+  [
+   "2026-12-06T18:08:50+00:00",
+   10898.8
   ]
  ],
- "siguiente_id": 317
+ "siguiente_id": 318
 }

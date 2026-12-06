@@ -2916,3 +2916,13 @@
 
 - 2026-12-06 01:46 UTC · sin operaciones · patrimonio $10.991,46 (+9.91%)
 - 2026-12-06 09:29 UTC · sin operaciones · patrimonio $10.978,55 (+9.79%)
+
+## 2026-12-06 18:08 UTC · patrimonio $10.898,80 (+8.99%)
+
+- Cerrado short xyz:BRENTOIL a 91.573 (stop-loss): -$125,82
+- Cerrado short xyz:NVDA a 135.8185 (stop-loss): -$116,35
+- Cerrado short xyz:MSFT a 449.3462 (stop-loss): -$0,76
+- Abierto long xyz:SILVER 3x $18.179,82 a 46.4775 (stop 46.1986, obj. 47.0352)
+- Abiertas: long xyz:GOLD, long xyz:SILVER
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:GOLD, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
+
