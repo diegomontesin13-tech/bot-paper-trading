@@ -2914,3 +2914,4 @@
 - Abiertas: short xyz:BRENTOIL, short xyz:NVDA, long xyz:GOLD, short xyz:MSFT
 - Sin señal: HYPE, kPEPE, WIF, TRUMP, xyz:AMD, xyz:KR200, xyz:EUR, xyz:NATGAS
 
+- 2026-12-06 01:46 UTC · sin operaciones · patrimonio $10.991,46 (+9.91%)
