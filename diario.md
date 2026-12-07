@@ -2944,3 +2944,15 @@
 - Abiertas: short xyz:NATGAS, short xyz:AMD, short xyz:KR200, NVDA <= 140.35 (07-12 21:00 UTC)
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, WIF, FARTCOIN, TRUMP, xyz:TSLA, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-07 22:05 UTC · patrimonio $11.249,32 (+12.49%)
+
+- Cerrado short xyz:NATGAS a 3.4355 (objetivo): +$201,44
+- Cerrado short xyz:AMD a 429.3209 (objetivo): +$208,64
+- Cerrado short xyz:KR200 a 788.9278 (objetivo): +$207,05
+- Predicción NVDA <= 140.35 (07-12 21:00 UTC): GANADA +$25,93
+- Abierto long kPEPE 1x $3.751,42 a 0.003671 (stop 0.00356087, obj. 0.00389126)
+- Abierto short xyz:AMD 3x $6.101,38 a 429.425 (stop 437.3446, obj. 413.5858)
+- Abiertas: long kPEPE, short xyz:AMD
+- Sin señal: BTC, ETH, XRP, DOGE, kSHIB, kBONK, WIF, FARTCOIN, TRUMP, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
+
