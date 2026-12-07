@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 868.0953363508943,
+ "efectivo": 330.91240808625,
  "posiciones": [
-  {
-   "id": 315,
-   "simbolo": "xyz:GOLD",
-   "mercado": "materia_prima",
-   "lado": "long",
-   "precio_entrada": 3783.15,
-   "nocional": 14131.85,
-   "apalancamiento": 3,
-   "margen": 4710.62,
-   "stop": 3760.4511,
-   "objetivo": 3828.5478000000003,
-   "comision_entrada": 7.065922549897297,
-   "abierta_en": "2026-12-05T12:06:09+00:00",
-   "revisada_hasta": 1796602500000,
-   "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
-  },
   {
    "id": 318,
    "simbolo": "xyz:NATGAS",
@@ -31,11 +15,59 @@
    "objetivo": 3.4354596973599216,
    "comision_entrada": 7.674899862597329,
    "abierta_en": "2026-12-07T00:19:49+00:00",
-   "revisada_hasta": 1796602789000,
+   "revisada_hasta": 1796632200000,
    "motivo": "tendencia short con momento (fuerza 1.0 ATR)"
+  },
+  {
+   "id": 319,
+   "simbolo": "xyz:AMD",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 443.195,
+   "nocional": 6881.32,
+   "apalancamiento": 3,
+   "margen": 2293.77,
+   "stop": 450.1320513663783,
+   "objetivo": 429.32089726724337,
+   "comision_entrada": 3.440658179087114,
+   "abierta_en": "2026-12-07T08:34:40+00:00",
+   "revisada_hasta": 1796632480000,
+   "motivo": "tendencia short con momento (fuerza 0.5 ATR)"
+  },
+  {
+   "id": 320,
+   "simbolo": "xyz:KR200",
+   "mercado": "indice",
+   "lado": "short",
+   "precio_entrada": 809.68,
+   "nocional": 8402.19,
+   "apalancamiento": 3,
+   "margen": 2800.73,
+   "stop": 820.0560834727236,
+   "objetivo": 788.9278330545527,
+   "comision_entrada": 4.201096939553148,
+   "abierta_en": "2026-12-07T08:34:40+00:00",
+   "revisada_hasta": 1796632480000,
+   "motivo": "tendencia short con momento (fuerza 0.3 ATR)"
   }
  ],
- "predicciones": [],
+ "predicciones": [
+  {
+   "id": 321,
+   "outcome": 61568,
+   "lado_id": 1,
+   "titulo": "NVDA <= 140.35 (07-12 21:00 UTC)",
+   "subyacente": "xyz:NVDA",
+   "umbral": 140.35,
+   "vence": "2026-12-07T21:00:00+00:00",
+   "precio_entrada": 0.67458,
+   "importe": 53.82,
+   "contratos": 79.77737726820205,
+   "comision_entrada": 0.026908111578791867,
+   "abierta_en": "2026-12-07T08:34:40+00:00",
+   "motivo": "modelo 80% vs mercado 67%"
+  }
+ ],
  "cerradas": [
   {
    "id": 2,
@@ -6327,10 +6359,30 @@
    "cerrada_en": "2026-12-07T00:19:49+00:00",
    "pnl": -127.2,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 315,
+   "simbolo": "xyz:GOLD",
+   "mercado": "materia_prima",
+   "lado": "long",
+   "precio_entrada": 3783.15,
+   "nocional": 14131.85,
+   "apalancamiento": 3,
+   "margen": 4710.62,
+   "stop": 3760.4511,
+   "objetivo": 3828.5478000000003,
+   "comision_entrada": 7.065922549897297,
+   "abierta_en": "2026-12-05T12:06:09+00:00",
+   "revisada_hasta": 1796632200000,
+   "motivo": "tendencia long con momento (fuerza 2.3 ATR)",
+   "precio_salida": 3760.4511,
+   "cerrada_en": "2026-12-07T08:34:40+00:00",
+   "pnl": -98.88,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2064.163432580507,
- "ultima_ejecucion": "2026-12-07T00:19:49+00:00",
+ "comisiones_pagadas": 2078.8556252607264,
+ "ultima_ejecucion": "2026-12-07T08:34:40+00:00",
  "ultimo_resumen": "2026-12-04",
  "pausado": false,
  "historial_patrimonio": [
@@ -10169,7 +10221,11 @@
   [
    "2026-12-07T00:19:49+00:00",
    10826.43
+  ],
+  [
+   "2026-12-07T08:34:40+00:00",
+   10762.64
   ]
  ],
- "siguiente_id": 319
+ "siguiente_id": 322
 }

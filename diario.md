@@ -2934,3 +2934,13 @@
 - Abiertas: long xyz:GOLD, short xyz:NATGAS
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER
 
+
+## 2026-12-07 08:34 UTC · patrimonio $10.762,64 (+7.63%)
+
+- Cerrado long xyz:GOLD a 3760.45 (stop-loss): -$98,88
+- Abierto short xyz:AMD 3x $6.881,32 a 443.195 (stop 450.1321, obj. 429.3209)
+- Abierto short xyz:KR200 3x $8.402,19 a 809.68 (stop 820.0561, obj. 788.9278)
+- Apuesta NVDA <= 140.35 (07-12 21:00 UTC) $53,82 a 67% (modelo 80%)
+- Abiertas: short xyz:NATGAS, short xyz:AMD, short xyz:KR200, NVDA <= 140.35 (07-12 21:00 UTC)
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, WIF, FARTCOIN, TRUMP, xyz:TSLA, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
