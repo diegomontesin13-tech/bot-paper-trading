@@ -2926,3 +2926,11 @@
 - Abiertas: long xyz:GOLD, long xyz:SILVER
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:GOLD, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
 
+
+## 2026-12-07 00:19 UTC · patrimonio $10.826,43 (+8.26%)
+
+- Cerrado long xyz:SILVER a 46.1986 (stop-loss): -$127,20
+- Abierto short xyz:NATGAS 3x $15.349,80 a 3.4846 (stop 3.5092, obj. 3.4355)
+- Abiertas: long xyz:GOLD, short xyz:NATGAS
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER
+
