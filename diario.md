@@ -2956,3 +2956,12 @@
 - Abiertas: long kPEPE, short xyz:AMD
 - Sin señal: BTC, ETH, XRP, DOGE, kSHIB, kBONK, WIF, FARTCOIN, TRUMP, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
 
+
+## 2026-12-08 07:35 UTC · patrimonio $11.094,13 (+10.94%)
+
+- Cerrado short xyz:AMD a 437.3446 (stop-loss): -$118,68
+- Abierto short xyz:TSLA 3x $7.971,73 a 368.96 (stop 374.0975, obj. 358.6851)
+- Abierto short PENGU 1x $3.698,66 a 0.003369 (stop 0.00347007, obj. 0.00316686)
+- Abiertas: long kPEPE, short xyz:TSLA, short PENGU
+- Sin señal: BTC, ETH, HYPE, XRP, BNB, DOGE, kSHIB, kBONK, TRUMP, xyz:NVDA, xyz:MSFT, xyz:META, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:JPY, xyz:SILVER, xyz:NATGAS, xyz:COPPER
+
