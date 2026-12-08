@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1020.5317817717778,
+ "efectivo": 1390.6148613072896,
  "posiciones": [
   {
    "id": 322,
@@ -15,24 +15,8 @@
    "objetivo": 0.00389126,
    "comision_entrada": 1.8757076189547723,
    "abierta_en": "2026-12-07T22:05:24+00:00",
-   "revisada_hasta": 1796715300000,
+   "revisada_hasta": 1796758800000,
    "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
-  },
-  {
-   "id": 324,
-   "simbolo": "xyz:TSLA",
-   "mercado": "accion",
-   "lado": "short",
-   "precio_entrada": 368.96,
-   "nocional": 7971.73,
-   "apalancamiento": 3,
-   "margen": 2657.24,
-   "stop": 374.09745788887466,
-   "objetivo": 358.68508422225057,
-   "comision_entrada": 3.985866169628647,
-   "abierta_en": "2026-12-08T07:35:40+00:00",
-   "revisada_hasta": 1796715340000,
-   "motivo": "tendencia short con momento (fuerza 3.9 ATR)"
   },
   {
    "id": 325,
@@ -47,8 +31,24 @@
    "objetivo": 0.0031668599999999996,
    "comision_entrada": 1.8493295464212147,
    "abierta_en": "2026-12-08T07:35:40+00:00",
-   "revisada_hasta": 1796715340000,
+   "revisada_hasta": 1796758800000,
    "motivo": "tendencia short con momento (fuerza 1.1 ATR)"
+  },
+  {
+   "id": 326,
+   "simbolo": "xyz:TSLA",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 361.66,
+   "nocional": 7504.59,
+   "apalancamiento": 3,
+   "margen": 2501.53,
+   "stop": 367.15621417067797,
+   "objetivo": 350.6675716586441,
+   "comision_entrada": 3.7522935623301517,
+   "abierta_en": "2026-12-08T19:44:00+00:00",
+   "revisada_hasta": 1796759040000,
+   "motivo": "tendencia short con momento (fuerza 3.4 ATR)"
   }
  ],
  "predicciones": [],
@@ -6462,10 +6462,30 @@
    "cerrada_en": "2026-12-08T07:35:40+00:00",
    "pnl": -118.68,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 324,
+   "simbolo": "xyz:TSLA",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 368.96,
+   "nocional": 7971.73,
+   "apalancamiento": 3,
+   "margen": 2657.24,
+   "stop": 374.09745788887466,
+   "objetivo": 358.68508422225057,
+   "comision_entrada": 3.985866169628647,
+   "abierta_en": "2026-12-08T07:35:40+00:00",
+   "revisada_hasta": 1796758800000,
+   "motivo": "tendencia short con momento (fuerza 3.9 ATR)",
+   "precio_salida": 358.68508422225057,
+   "cerrada_en": "2026-12-08T19:44:00+00:00",
+   "pnl": 214.14,
+   "razon_cierre": "objetivo"
   }
  ],
- "comisiones_pagadas": 2107.717100825189,
- "ultima_ejecucion": "2026-12-08T07:35:40+00:00",
+ "comisiones_pagadas": 2115.344259747513,
+ "ultima_ejecucion": "2026-12-08T19:44:00+00:00",
  "ultimo_resumen": "2026-12-07",
  "pausado": false,
  "historial_patrimonio": [
@@ -10316,7 +10336,11 @@
   [
    "2026-12-08T07:35:40+00:00",
    11094.13
+  ],
+  [
+   "2026-12-08T19:44:00+00:00",
+   11401.11
   ]
  ],
- "siguiente_id": 326
+ "siguiente_id": 327
 }

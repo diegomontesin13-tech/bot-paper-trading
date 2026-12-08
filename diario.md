@@ -2965,3 +2965,11 @@
 - Abiertas: long kPEPE, short xyz:TSLA, short PENGU
 - Sin señal: BTC, ETH, HYPE, XRP, BNB, DOGE, kSHIB, kBONK, TRUMP, xyz:NVDA, xyz:MSFT, xyz:META, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:JPY, xyz:SILVER, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-08 19:44 UTC · patrimonio $11.401,11 (+14.01%)
+
+- Cerrado short xyz:TSLA a 358.6851 (objetivo): +$214,14
+- Abierto short xyz:TSLA 3x $7.504,59 a 361.66 (stop 367.1562, obj. 350.6676)
+- Abiertas: long kPEPE, short PENGU, short xyz:TSLA
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, PENGU, TRUMP, xyz:MSFT, xyz:GOOGL, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL
+
