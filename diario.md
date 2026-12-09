@@ -2973,3 +2973,4 @@
 - Abiertas: long kPEPE, short PENGU, short xyz:TSLA
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, PENGU, TRUMP, xyz:MSFT, xyz:GOOGL, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL
 
+- 2026-12-09 04:20 UTC · sin operaciones · patrimonio $11.465,44 (+14.65%)
