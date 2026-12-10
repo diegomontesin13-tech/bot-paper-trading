@@ -2975,3 +2975,15 @@
 
 - 2026-12-09 04:20 UTC · sin operaciones · patrimonio $11.465,44 (+14.65%)
 - 2026-12-09 18:01 UTC · sin operaciones · patrimonio $11.531,89 (+15.32%)
+
+## 2026-12-10 07:36 UTC · patrimonio $11.342,45 (+13.42%)
+
+- Cerrado long kPEPE a 0.00356087 (stop-loss): -$116,24
+- Cerrado short PENGU a 0.003457 (tendencia rota): -$100,36
+- Cerrado short xyz:TSLA a 350.6676 (objetivo): +$220,71
+- Abierto short xyz:TSLA 3x $10.673,25 a 351.88 (stop 355.6232, obj. 344.3937)
+- Abierto long HYPE 3x $5.173,48 a 62.99 (stop 61.6083, obj. 65.7535)
+- Apuesta CL <= 82 (10-12 08:00 UTC) $56,73 a 85% (modelo 100%)
+- Abiertas: short xyz:TSLA, long HYPE, CL <= 82 (10-12 08:00 UTC)
+- Sin señal: BTC, SOL, BNB, DOGE, kPEPE, WIF, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:COPPER
+
