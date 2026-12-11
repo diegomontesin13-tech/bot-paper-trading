@@ -2998,3 +2998,13 @@
 - Abiertas: short xyz:EUR, short xyz:TSLA
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:GOLD, xyz:SILVER, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-11 15:40 UTC · patrimonio $10.929,17 (+9.29%)
+
+- Cerrado short xyz:EUR a 1.0796 (stop-loss): -$62,24
+- Cerrado short xyz:TSLA a 349.7196 (stop-loss): -$119,75
+- Abierto short xyz:MSFT 3x $11.855,11 a 440.155 (stop 444.2164, obj. 432.0322)
+- Abierto short xyz:GOOGL 3x $7.599,58 a 265.69 (stop 269.5123, obj. 258.0454)
+- Abiertas: short xyz:MSFT, short xyz:GOOGL
+- Sin señal: BTC, ETH, XRP, kPEPE, kSHIB, TRUMP, xyz:META, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:JPY, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
+
