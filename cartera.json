@@ -1,57 +1,41 @@
 {
  "capital_inicial": 10000,
- "efectivo": 6006.888663123053,
+ "efectivo": 1573.240550539646,
  "posiciones": [
   {
-   "id": 327,
+   "id": 330,
+   "simbolo": "xyz:EUR",
+   "mercado": "forex",
+   "lado": "short",
+   "precio_entrada": 1.07735,
+   "nocional": 20017.6,
+   "apalancamiento": 3,
+   "margen": 6672.53,
+   "stop": 1.0796210454861355,
+   "objetivo": 1.0728079090277294,
+   "comision_entrada": 10.008802352421311,
+   "abierta_en": "2026-12-11T00:33:36+00:00",
+   "revisada_hasta": 1796949216000,
+   "motivo": "tendencia short con momento (fuerza 2.0 ATR)"
+  },
+  {
+   "id": 331,
    "simbolo": "xyz:TSLA",
    "mercado": "accion",
    "lado": "short",
-   "precio_entrada": 351.88,
-   "nocional": 10673.25,
+   "precio_entrada": 345.25,
+   "nocional": 8582.45,
    "apalancamiento": 3,
-   "margen": 3557.75,
-   "stop": 355.62317101384986,
-   "objetivo": 344.3936579723003,
-   "comision_entrada": 5.336624784593169,
-   "abierta_en": "2026-12-10T07:36:13+00:00",
-   "revisada_hasta": 1796888173000,
-   "motivo": "tendencia short con momento (fuerza 2.6 ATR)"
-  },
-  {
-   "id": 328,
-   "simbolo": "HYPE",
-   "mercado": "cripto",
-   "lado": "long",
-   "precio_entrada": 62.99,
-   "nocional": 5173.48,
-   "apalancamiento": 3,
-   "margen": 1724.49,
-   "stop": 61.608260011313824,
-   "objetivo": 65.75347997737236,
-   "comision_entrada": 2.5867405001315564,
-   "abierta_en": "2026-12-10T07:36:13+00:00",
-   "revisada_hasta": 1796888173000,
-   "motivo": "tendencia long con momento (fuerza 1.1 ATR)"
+   "margen": 2860.82,
+   "stop": 349.7196228018275,
+   "objetivo": 336.31075439634515,
+   "comision_entrada": 4.291224036221774,
+   "abierta_en": "2026-12-11T00:33:36+00:00",
+   "revisada_hasta": 1796949216000,
+   "motivo": "tendencia short con momento (fuerza 1.8 ATR)"
   }
  ],
- "predicciones": [
-  {
-   "id": 329,
-   "outcome": 66073,
-   "lado_id": 1,
-   "titulo": "CL <= 82 (10-12 08:00 UTC)",
-   "subyacente": "xyz:CL",
-   "umbral": 82.0,
-   "vence": "2026-12-10T08:00:00+00:00",
-   "precio_entrada": 0.8504,
-   "importe": 56.73,
-   "contratos": 66.70911606385172,
-   "comision_entrada": 0.028364716150349755,
-   "abierta_en": "2026-12-10T07:36:13+00:00",
-   "motivo": "modelo 100% vs mercado 85%"
-  }
- ],
+ "predicciones": [],
  "cerradas": [
   {
    "id": 2,
@@ -6542,10 +6526,69 @@
    "cerrada_en": "2026-12-10T07:36:13+00:00",
    "pnl": 220.71,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 327,
+   "simbolo": "xyz:TSLA",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 351.88,
+   "nocional": 10673.25,
+   "apalancamiento": 3,
+   "margen": 3557.75,
+   "stop": 355.62317101384986,
+   "objetivo": 344.3936579723003,
+   "comision_entrada": 5.336624784593169,
+   "abierta_en": "2026-12-10T07:36:13+00:00",
+   "revisada_hasta": 1796949000000,
+   "motivo": "tendencia short con momento (fuerza 2.6 ATR)",
+   "precio_salida": 355.62317101384986,
+   "cerrada_en": "2026-12-11T00:33:36+00:00",
+   "pnl": -124.27,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 328,
+   "simbolo": "HYPE",
+   "mercado": "cripto",
+   "lado": "long",
+   "precio_entrada": 62.99,
+   "nocional": 5173.48,
+   "apalancamiento": 3,
+   "margen": 1724.49,
+   "stop": 61.608260011313824,
+   "objetivo": 65.75347997737236,
+   "comision_entrada": 2.5867405001315564,
+   "abierta_en": "2026-12-10T07:36:13+00:00",
+   "revisada_hasta": 1796949000000,
+   "motivo": "tendencia long con momento (fuerza 1.1 ATR)",
+   "precio_salida": 61.608260011313824,
+   "cerrada_en": "2026-12-11T00:33:36+00:00",
+   "pnl": -118.6,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 329,
+   "outcome": 66073,
+   "lado_id": 1,
+   "titulo": "CL <= 82 (10-12 08:00 UTC)",
+   "subyacente": "xyz:CL",
+   "umbral": 82.0,
+   "vence": "2026-12-10T08:00:00+00:00",
+   "precio_entrada": 0.8504,
+   "importe": 56.73,
+   "contratos": 66.70911606385172,
+   "comision_entrada": 0.028364716150349755,
+   "abierta_en": "2026-12-10T07:36:13+00:00",
+   "motivo": "modelo 100% vs mercado 85%",
+   "precio_salida": 1.0,
+   "cerrada_en": "2026-12-11T00:33:36+00:00",
+   "pnl": 9.95,
+   "razon_cierre": "liquidada (81.526 vs 82)"
   }
  ],
- "comisiones_pagadas": 2130.651310244507,
- "ultima_ejecucion": "2026-12-10T07:36:13+00:00",
+ "comisiones_pagadas": 2152.874728328818,
+ "ultima_ejecucion": "2026-12-11T00:33:36+00:00",
  "ultimo_resumen": "2026-12-07",
  "pausado": false,
  "historial_patrimonio": [
@@ -10412,7 +10455,11 @@
   [
    "2026-12-10T07:36:13+00:00",
    11342.45
+  ],
+  [
+   "2026-12-11T00:33:36+00:00",
+   11106.59
   ]
  ],
- "siguiente_id": 330
+ "siguiente_id": 332
 }

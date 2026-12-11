@@ -2987,3 +2987,14 @@
 - Abiertas: short xyz:TSLA, long HYPE, CL <= 82 (10-12 08:00 UTC)
 - Sin señal: BTC, SOL, BNB, DOGE, kPEPE, WIF, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:COPPER
 
+
+## 2026-12-11 00:33 UTC · patrimonio $11.106,59 (+11.07%)
+
+- Cerrado short xyz:TSLA a 355.6232 (stop-loss): -$124,27
+- Cerrado long HYPE a 61.6083 (stop-loss): -$118,60
+- Predicción CL <= 82 (10-12 08:00 UTC): GANADA +$9,95
+- Abierto short xyz:EUR 3x $20.017,60 a 1.0774 (stop 1.0796, obj. 1.0728)
+- Abierto short xyz:TSLA 3x $8.582,45 a 345.25 (stop 349.7196, obj. 336.3108)
+- Abiertas: short xyz:EUR, short xyz:TSLA
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:GOLD, xyz:SILVER, xyz:NATGAS, xyz:COPPER
+
