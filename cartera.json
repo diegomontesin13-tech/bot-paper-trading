@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 4444.283492794761,
+ "efectivo": 47.24857409566175,
  "posiciones": [
   {
    "id": 332,
@@ -15,24 +15,40 @@
    "objetivo": 432.0322327587939,
    "comision_entrada": 5.927555181723438,
    "abierta_en": "2026-12-11T15:40:24+00:00",
-   "revisada_hasta": 1797003624000,
+   "revisada_hasta": 1797061800000,
    "motivo": "tendencia short con momento (fuerza 2.3 ATR)"
   },
   {
-   "id": 333,
-   "simbolo": "xyz:GOOGL",
-   "mercado": "accion",
+   "id": 334,
+   "simbolo": "xyz:BRENTOIL",
+   "mercado": "materia_prima",
    "lado": "short",
-   "precio_entrada": 265.69,
-   "nocional": 7599.58,
+   "precio_entrada": 82.9255,
+   "nocional": 16326.07,
    "apalancamiento": 3,
-   "margen": 2533.19,
-   "stop": 269.51229296830024,
-   "objetivo": 258.04541406339956,
-   "comision_entrada": 3.799790745291669,
-   "abierta_en": "2026-12-11T15:40:24+00:00",
-   "revisada_hasta": 1797003624000,
-   "motivo": "tendencia short con momento (fuerza 1.9 ATR)"
+   "margen": 5442.02,
+   "stop": 83.47237617594473,
+   "objetivo": 81.83174764811051,
+   "comision_entrada": 8.163036116039942,
+   "abierta_en": "2026-12-12T07:52:43+00:00",
+   "revisada_hasta": 1797061963000,
+   "motivo": "tendencia short con momento (fuerza 4.5 ATR)"
+  },
+  {
+   "id": 335,
+   "simbolo": "xyz:CL",
+   "mercado": "materia_prima",
+   "lado": "short",
+   "precio_entrada": 76.475,
+   "nocional": 4094.42,
+   "apalancamiento": 3,
+   "margen": 1364.81,
+   "stop": 77.01448239284103,
+   "objetivo": 75.39603521431792,
+   "comision_entrada": 2.047209586602399,
+   "abierta_en": "2026-12-12T07:52:43+00:00",
+   "revisada_hasta": 1797061963000,
+   "motivo": "tendencia short con momento (fuerza 3.9 ATR)"
   }
  ],
  "predicciones": [],
@@ -6625,10 +6641,30 @@
    "cerrada_en": "2026-12-11T15:40:24+00:00",
    "pnl": -119.75,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 333,
+   "simbolo": "xyz:GOOGL",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 265.69,
+   "nocional": 7599.58,
+   "apalancamiento": 3,
+   "margen": 2533.19,
+   "stop": 269.51229296830024,
+   "objetivo": 258.04541406339956,
+   "comision_entrada": 3.799790745291669,
+   "abierta_en": "2026-12-11T15:40:24+00:00",
+   "revisada_hasta": 1797061800000,
+   "motivo": "tendencia short con momento (fuerza 1.9 ATR)",
+   "precio_salida": 269.51229296830024,
+   "cerrada_en": "2026-12-12T07:52:43+00:00",
+   "pnl": -116.98,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2176.978752130467,
- "ultima_ejecucion": "2026-12-11T15:40:24+00:00",
+ "comisiones_pagadas": 2191.0434527079565,
+ "ultima_ejecucion": "2026-12-12T07:52:43+00:00",
  "ultimo_resumen": "2026-12-07",
  "pausado": false,
  "historial_patrimonio": [
@@ -10503,7 +10539,11 @@
   [
    "2026-12-11T15:40:24+00:00",
    10929.17
+  ],
+  [
+   "2026-12-12T07:52:43+00:00",
+   10756.49
   ]
  ],
- "siguiente_id": 334
+ "siguiente_id": 336
 }

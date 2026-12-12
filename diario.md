@@ -3008,3 +3008,12 @@
 - Abiertas: short xyz:MSFT, short xyz:GOOGL
 - Sin señal: BTC, ETH, XRP, kPEPE, kSHIB, TRUMP, xyz:META, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:JPY, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
 
+
+## 2026-12-12 07:52 UTC · patrimonio $10.756,49 (+7.56%)
+
+- Cerrado short xyz:GOOGL a 269.5123 (stop-loss): -$116,98
+- Abierto short xyz:BRENTOIL 3x $16.326,07 a 82.9255 (stop 83.4724, obj. 81.8317)
+- Abierto short xyz:CL 3x $4.094,42 a 76.475 (stop 77.0145, obj. 75.396)
+- Abiertas: short xyz:MSFT, short xyz:BRENTOIL, short xyz:CL
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, DOGE, xyz:NVDA, xyz:TSLA, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:GOLD, xyz:SILVER
+
