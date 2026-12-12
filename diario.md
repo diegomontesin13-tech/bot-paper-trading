@@ -3017,3 +3017,4 @@
 - Abiertas: short xyz:MSFT, short xyz:BRENTOIL, short xyz:CL
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, DOGE, xyz:NVDA, xyz:TSLA, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:GOLD, xyz:SILVER
 
+- 2026-12-12 23:56 UTC · sin operaciones · patrimonio $10.750,72 (+7.51%)
