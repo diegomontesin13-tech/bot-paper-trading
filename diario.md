@@ -3019,3 +3019,14 @@
 
 - 2026-12-12 23:56 UTC · sin operaciones · patrimonio $10.750,72 (+7.51%)
 - 2026-12-13 13:06 UTC · sin operaciones · patrimonio $10.726,64 (+7.27%)
+
+## 2026-12-14 04:20 UTC · patrimonio $10.623,43 (+6.23%)
+
+- Cerrado short xyz:MSFT a 440.76 (más de 48 h abierta): -$28,16
+- Cerrado short xyz:BRENTOIL a 83.4724 (stop-loss): -$124,05
+- Cerrado short xyz:CL a 77.0145 (stop-loss): -$32,99
+- Abierto long xyz:META 3x $13.295,90 a 694.22 (stop 688.6662, obj. 705.3275)
+- Abierto short xyz:MSFT 3x $13.287,59 a 440.76 (stop 444.2861, obj. 433.7078)
+- Abiertas: long xyz:META, short xyz:MSFT
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kBONK, WIF, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:COPPER
+
