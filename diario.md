@@ -3030,3 +3030,13 @@
 - Abiertas: long xyz:META, short xyz:MSFT
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kBONK, WIF, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:COPPER
 
+
+## 2026-12-14 21:11 UTC · patrimonio $10.704,27 (+7.04%)
+
+- Cerrado long xyz:META a 688.6662 (stop-loss): -$119,61
+- Cerrado short xyz:MSFT a 433.7078 (objetivo): +$199,42
+- Abierto short xyz:GOLD 3x $17.860,89 a 3665.65 (stop 3687.64, obj. 3621.66)
+- Abierto short xyz:COIN 3x $6.662,34 a 94.939 (stop 96.4648, obj. 91.8873)
+- Abiertas: short xyz:GOLD, short xyz:COIN
+- Sin señal: XRP, kSHIB, WIF, FARTCOIN, TRUMP, xyz:AAPL, xyz:MSFT, xyz:META, xyz:AMZN, xyz:EUR, xyz:SILVER, xyz:CL, xyz:COPPER
+
