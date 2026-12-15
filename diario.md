@@ -3040,3 +3040,14 @@
 - Abiertas: short xyz:GOLD, short xyz:COIN
 - Sin señal: XRP, kSHIB, WIF, FARTCOIN, TRUMP, xyz:AAPL, xyz:MSFT, xyz:META, xyz:AMZN, xyz:EUR, xyz:SILVER, xyz:CL, xyz:COPPER
 
+
+## 2026-12-15 15:27 UTC · patrimonio $10.793,85 (+7.94%)
+
+- Cerrado short xyz:GOLD a 3687.64 (stop-loss): -$125,08
+- Cerrado short xyz:COIN a 91.8873 (objetivo): +$207,60
+- Abierto short xyz:COIN 3x $5.823,55 a 91.36 (stop 93.0542, obj. 87.9717)
+- Abierto short DOGE 1x $3.598,71 a 0.04466 (stop 0.0459998, obj. 0.0419804)
+- Apuesta ANT > 127 (15-12 16:00 UTC) $53,97 a 89% (modelo 100%)
+- Abiertas: short xyz:COIN, short DOGE, ANT > 127 (15-12 16:00 UTC)
+- Sin señal: BNB, kPEPE, kSHIB, WIF, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:AAPL, xyz:META, xyz:PLTR, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:NATGAS, xyz:COPPER
+

@@ -1,41 +1,57 @@
 {
  "capital_inicial": 10000,
- "efectivo": 2529.862383763444,
+ "efectivo": 5200.446915102393,
  "posiciones": [
   {
-   "id": 338,
-   "simbolo": "xyz:GOLD",
-   "mercado": "materia_prima",
-   "lado": "short",
-   "precio_entrada": 3665.65,
-   "nocional": 17860.89,
-   "apalancamiento": 3,
-   "margen": 5953.63,
-   "stop": 3687.6439,
-   "objetivo": 3621.6622,
-   "comision_entrada": 8.930445902644015,
-   "abierta_en": "2026-12-14T21:11:55+00:00",
-   "revisada_hasta": 1797282715000,
-   "motivo": "tendencia short con momento (fuerza 1.5 ATR)"
-  },
-  {
-   "id": 339,
+   "id": 340,
    "simbolo": "xyz:COIN",
    "mercado": "accion",
    "lado": "short",
-   "precio_entrada": 94.939,
-   "nocional": 6662.34,
+   "precio_entrada": 91.36,
+   "nocional": 5823.55,
    "apalancamiento": 3,
-   "margen": 2220.78,
-   "stop": 96.46484377161399,
-   "objetivo": 91.887312456772,
-   "comision_entrada": 3.331170721533778,
-   "abierta_en": "2026-12-14T21:11:55+00:00",
-   "revisada_hasta": 1797282715000,
-   "motivo": "tendencia short con momento (fuerza 1.3 ATR)"
+   "margen": 1941.18,
+   "stop": 93.05415920575723,
+   "objetivo": 87.97168158848555,
+   "comision_entrada": 2.9117726717394103,
+   "abierta_en": "2026-12-15T15:27:14+00:00",
+   "revisada_hasta": 1797348434000,
+   "motivo": "tendencia short con momento (fuerza 1.8 ATR)"
+  },
+  {
+   "id": 341,
+   "simbolo": "DOGE",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.04466,
+   "nocional": 3598.71,
+   "apalancamiento": 1,
+   "margen": 3598.71,
+   "stop": 0.0459998,
+   "objetivo": 0.041980399999999994,
+   "comision_entrada": 1.7993562337673215,
+   "abierta_en": "2026-12-15T15:27:14+00:00",
+   "revisada_hasta": 1797348434000,
+   "motivo": "tendencia short con momento (fuerza 1.7 ATR)"
   }
  ],
- "predicciones": [],
+ "predicciones": [
+  {
+   "id": 342,
+   "outcome": 73247,
+   "lado_id": 0,
+   "titulo": "ANT > 127 (15-12 16:00 UTC)",
+   "subyacente": "xyz:ANT",
+   "umbral": 127.0,
+   "vence": "2026-12-15T16:00:00+00:00",
+   "precio_entrada": 0.89252,
+   "importe": 53.97,
+   "contratos": 60.471113133798234,
+   "comision_entrada": 0.026985838947088798,
+   "abierta_en": "2026-12-15T15:27:14+00:00",
+   "motivo": "modelo 100% vs mercado 89%"
+  }
+ ],
  "cerradas": [
   {
    "id": 2,
@@ -6745,10 +6761,50 @@
    "cerrada_en": "2026-12-14T21:11:55+00:00",
    "pnl": 199.42,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 338,
+   "simbolo": "xyz:GOLD",
+   "mercado": "materia_prima",
+   "lado": "short",
+   "precio_entrada": 3665.65,
+   "nocional": 17860.89,
+   "apalancamiento": 3,
+   "margen": 5953.63,
+   "stop": 3687.6439,
+   "objetivo": 3621.6622,
+   "comision_entrada": 8.930445902644015,
+   "abierta_en": "2026-12-14T21:11:55+00:00",
+   "revisada_hasta": 1797348300000,
+   "motivo": "tendencia short con momento (fuerza 1.5 ATR)",
+   "precio_salida": 3687.6439,
+   "cerrada_en": "2026-12-15T15:27:14+00:00",
+   "pnl": -125.08,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 339,
+   "simbolo": "xyz:COIN",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 94.939,
+   "nocional": 6662.34,
+   "apalancamiento": 3,
+   "margen": 2220.78,
+   "stop": 96.46484377161399,
+   "objetivo": 91.887312456772,
+   "comision_entrada": 3.331170721533778,
+   "abierta_en": "2026-12-14T21:11:55+00:00",
+   "revisada_hasta": 1797348300000,
+   "motivo": "tendencia short con momento (fuerza 1.3 ATR)",
+   "precio_salida": 91.887312456772,
+   "cerrada_en": "2026-12-15T15:27:14+00:00",
+   "pnl": 207.6,
+   "razon_cierre": "objetivo"
   }
  ],
- "comisiones_pagadas": 2245.943298717482,
- "ultima_ejecucion": "2026-12-14T21:11:55+00:00",
+ "comisiones_pagadas": 2262.8895351147735,
+ "ultima_ejecucion": "2026-12-15T15:27:14+00:00",
  "ultimo_resumen": "2026-12-14",
  "pausado": false,
  "historial_patrimonio": [
@@ -10643,7 +10699,11 @@
   [
    "2026-12-14T21:11:55+00:00",
    10704.27
+  ],
+  [
+   "2026-12-15T15:27:14+00:00",
+   10793.85
   ]
  ],
- "siguiente_id": 340
+ "siguiente_id": 343
 }
