@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 688.3402776023167,
+ "efectivo": 483.35890779760894,
  "posiciones": [
-  {
-   "id": 340,
-   "simbolo": "xyz:COIN",
-   "mercado": "accion",
-   "lado": "short",
-   "precio_entrada": 91.36,
-   "nocional": 5823.55,
-   "apalancamiento": 3,
-   "margen": 1941.18,
-   "stop": 93.05415920575723,
-   "objetivo": 87.97168158848555,
-   "comision_entrada": 2.9117726717394103,
-   "abierta_en": "2026-12-15T15:27:14+00:00",
-   "revisada_hasta": 1797405900000,
-   "motivo": "tendencia short con momento (fuerza 1.8 ATR)"
-  },
   {
    "id": 341,
    "simbolo": "DOGE",
@@ -31,24 +15,40 @@
    "objetivo": 0.041980399999999994,
    "comision_entrada": 1.7993562337673215,
    "abierta_en": "2026-12-15T15:27:14+00:00",
-   "revisada_hasta": 1797405900000,
+   "revisada_hasta": 1797444900000,
    "motivo": "tendencia short con momento (fuerza 1.7 ATR)"
   },
   {
-   "id": 343,
+   "id": 344,
    "simbolo": "xyz:AAPL",
    "mercado": "accion",
    "lado": "short",
-   "precio_entrada": 328.785,
-   "nocional": 13697.19,
+   "precio_entrada": 326.44,
+   "nocional": 14215.82,
    "apalancamiento": 3,
-   "margen": 4565.73,
-   "stop": 331.41528000000005,
-   "objetivo": 323.52444,
-   "comision_entrada": 6.848593735347791,
-   "abierta_en": "2026-12-16T07:27:01+00:00",
-   "revisada_hasta": 1797406021000,
-   "motivo": "tendencia short con momento (fuerza 2.4 ATR)"
+   "margen": 4738.61,
+   "stop": 329.05152,
+   "objetivo": 321.21696,
+   "comision_entrada": 7.107910008662666,
+   "abierta_en": "2026-12-16T18:16:46+00:00",
+   "revisada_hasta": 1797445006000,
+   "motivo": "tendencia short con momento (fuerza 1.7 ATR)"
+  },
+  {
+   "id": 345,
+   "simbolo": "xyz:NVDA",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 120.185,
+   "nocional": 7164.56,
+   "apalancamiento": 3,
+   "margen": 2388.19,
+   "stop": 122.09156240314998,
+   "objetivo": 116.37187519370008,
+   "comision_entrada": 3.5822819030921234,
+   "abierta_en": "2026-12-16T18:16:46+00:00",
+   "revisada_hasta": 1797445006000,
+   "motivo": "tendencia short con momento (fuerza 1.1 ATR)"
   }
  ],
  "predicciones": [],
@@ -6820,10 +6820,50 @@
    "cerrada_en": "2026-12-16T07:27:01+00:00",
    "pnl": 6.47,
    "razon_cierre": "liquidada (128.46 vs 127)"
+  },
+  {
+   "id": 340,
+   "simbolo": "xyz:COIN",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 91.36,
+   "nocional": 5823.55,
+   "apalancamiento": 3,
+   "margen": 1941.18,
+   "stop": 93.05415920575723,
+   "objetivo": 87.97168158848555,
+   "comision_entrada": 2.9117726717394103,
+   "abierta_en": "2026-12-15T15:27:14+00:00",
+   "revisada_hasta": 1797444900000,
+   "motivo": "tendencia short con momento (fuerza 1.8 ATR)",
+   "precio_salida": 87.97168158848555,
+   "cerrada_en": "2026-12-16T18:16:46+00:00",
+   "pnl": 210.27,
+   "razon_cierre": "objetivo"
+  },
+  {
+   "id": 343,
+   "simbolo": "xyz:AAPL",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 328.785,
+   "nocional": 13697.19,
+   "apalancamiento": 3,
+   "margen": 4565.73,
+   "stop": 331.41528000000005,
+   "objetivo": 323.52444,
+   "comision_entrada": 6.848593735347791,
+   "abierta_en": "2026-12-16T07:27:01+00:00",
+   "revisada_hasta": 1797444900000,
+   "motivo": "tendencia short con momento (fuerza 2.4 ATR)",
+   "precio_salida": 323.52444,
+   "cerrada_en": "2026-12-16T18:16:46+00:00",
+   "pnl": 205.57,
+   "razon_cierre": "objetivo"
   }
  ],
- "comisiones_pagadas": 2269.7381288501215,
- "ultima_ejecucion": "2026-12-16T07:27:01+00:00",
+ "comisiones_pagadas": 2289.971122645962,
+ "ultima_ejecucion": "2026-12-16T18:16:46+00:00",
  "ultimo_resumen": "2026-12-14",
  "pausado": false,
  "historial_patrimonio": [
@@ -10726,7 +10766,11 @@
   [
    "2026-12-16T07:27:01+00:00",
    10950.9
+  ],
+  [
+   "2026-12-16T18:16:46+00:00",
+   11361.97
   ]
  ],
- "siguiente_id": 344
+ "siguiente_id": 346
 }

@@ -3059,3 +3059,13 @@
 - Abiertas: short xyz:COIN, short DOGE, short xyz:AAPL
 - Sin señal: kPEPE, kBONK, WIF, xyz:NVDA, xyz:META, xyz:AMD, xyz:PLTR, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-16 18:16 UTC · patrimonio $11.361,97 (+13.62%)
+
+- Cerrado short xyz:COIN a 87.9717 (objetivo): +$210,27
+- Cerrado short xyz:AAPL a 323.5244 (objetivo): +$205,57
+- Abierto short xyz:AAPL 3x $14.215,82 a 326.44 (stop 329.0515, obj. 321.217)
+- Abierto short xyz:NVDA 3x $7.164,56 a 120.185 (stop 122.0916, obj. 116.3719)
+- Abiertas: short DOGE, short xyz:AAPL, short xyz:NVDA
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, WIF, TRUMP, xyz:TSLA, xyz:META, xyz:GOOGL, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:EUR, xyz:GOLD, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
+
