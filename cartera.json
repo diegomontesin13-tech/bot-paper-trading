@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 5200.446915102393,
+ "efectivo": 688.3402776023167,
  "posiciones": [
   {
    "id": 340,
@@ -15,7 +15,7 @@
    "objetivo": 87.97168158848555,
    "comision_entrada": 2.9117726717394103,
    "abierta_en": "2026-12-15T15:27:14+00:00",
-   "revisada_hasta": 1797348434000,
+   "revisada_hasta": 1797405900000,
    "motivo": "tendencia short con momento (fuerza 1.8 ATR)"
   },
   {
@@ -31,27 +31,27 @@
    "objetivo": 0.041980399999999994,
    "comision_entrada": 1.7993562337673215,
    "abierta_en": "2026-12-15T15:27:14+00:00",
-   "revisada_hasta": 1797348434000,
+   "revisada_hasta": 1797405900000,
    "motivo": "tendencia short con momento (fuerza 1.7 ATR)"
-  }
- ],
- "predicciones": [
+  },
   {
-   "id": 342,
-   "outcome": 73247,
-   "lado_id": 0,
-   "titulo": "ANT > 127 (15-12 16:00 UTC)",
-   "subyacente": "xyz:ANT",
-   "umbral": 127.0,
-   "vence": "2026-12-15T16:00:00+00:00",
-   "precio_entrada": 0.89252,
-   "importe": 53.97,
-   "contratos": 60.471113133798234,
-   "comision_entrada": 0.026985838947088798,
-   "abierta_en": "2026-12-15T15:27:14+00:00",
-   "motivo": "modelo 100% vs mercado 89%"
+   "id": 343,
+   "simbolo": "xyz:AAPL",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 328.785,
+   "nocional": 13697.19,
+   "apalancamiento": 3,
+   "margen": 4565.73,
+   "stop": 331.41528000000005,
+   "objetivo": 323.52444,
+   "comision_entrada": 6.848593735347791,
+   "abierta_en": "2026-12-16T07:27:01+00:00",
+   "revisada_hasta": 1797406021000,
+   "motivo": "tendencia short con momento (fuerza 2.4 ATR)"
   }
  ],
+ "predicciones": [],
  "cerradas": [
   {
    "id": 2,
@@ -6801,10 +6801,29 @@
    "cerrada_en": "2026-12-15T15:27:14+00:00",
    "pnl": 207.6,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 342,
+   "outcome": 73247,
+   "lado_id": 0,
+   "titulo": "ANT > 127 (15-12 16:00 UTC)",
+   "subyacente": "xyz:ANT",
+   "umbral": 127.0,
+   "vence": "2026-12-15T16:00:00+00:00",
+   "precio_entrada": 0.89252,
+   "importe": 53.97,
+   "contratos": 60.471113133798234,
+   "comision_entrada": 0.026985838947088798,
+   "abierta_en": "2026-12-15T15:27:14+00:00",
+   "motivo": "modelo 100% vs mercado 89%",
+   "precio_salida": 1.0,
+   "cerrada_en": "2026-12-16T07:27:01+00:00",
+   "pnl": 6.47,
+   "razon_cierre": "liquidada (128.46 vs 127)"
   }
  ],
- "comisiones_pagadas": 2262.8895351147735,
- "ultima_ejecucion": "2026-12-15T15:27:14+00:00",
+ "comisiones_pagadas": 2269.7381288501215,
+ "ultima_ejecucion": "2026-12-16T07:27:01+00:00",
  "ultimo_resumen": "2026-12-14",
  "pausado": false,
  "historial_patrimonio": [
@@ -10703,7 +10722,11 @@
   [
    "2026-12-15T15:27:14+00:00",
    10793.85
+  ],
+  [
+   "2026-12-16T07:27:01+00:00",
+   10950.9
   ]
  ],
- "siguiente_id": 343
+ "siguiente_id": 344
 }

@@ -3051,3 +3051,11 @@
 - Abiertas: short xyz:COIN, short DOGE, ANT > 127 (15-12 16:00 UTC)
 - Sin señal: BNB, kPEPE, kSHIB, WIF, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:AAPL, xyz:META, xyz:PLTR, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-16 07:27 UTC · patrimonio $10.950,90 (+9.51%)
+
+- Predicción ANT > 127 (15-12 16:00 UTC): GANADA +$6,47
+- Abierto short xyz:AAPL 3x $13.697,19 a 328.785 (stop 331.4153, obj. 323.5244)
+- Abiertas: short xyz:COIN, short DOGE, short xyz:AAPL
+- Sin señal: kPEPE, kBONK, WIF, xyz:NVDA, xyz:META, xyz:AMD, xyz:PLTR, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
