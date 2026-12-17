@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 591.8800761189345,
+ "efectivo": 17.031506620985056,
  "posiciones": [
-  {
-   "id": 341,
-   "simbolo": "DOGE",
-   "mercado": "memecoin",
-   "lado": "short",
-   "precio_entrada": 0.04466,
-   "nocional": 3598.71,
-   "apalancamiento": 1,
-   "margen": 3598.71,
-   "stop": 0.0459998,
-   "objetivo": 0.041980399999999994,
-   "comision_entrada": 1.7993562337673215,
-   "abierta_en": "2026-12-15T15:27:14+00:00",
-   "revisada_hasta": 1797466200000,
-   "motivo": "tendencia short con momento (fuerza 1.7 ATR)"
-  },
   {
    "id": 344,
    "simbolo": "xyz:AAPL",
@@ -31,24 +15,24 @@
    "objetivo": 321.21696,
    "comision_entrada": 7.107910008662666,
    "abierta_en": "2026-12-16T18:16:46+00:00",
-   "revisada_hasta": 1797466200000,
+   "revisada_hasta": 1797486900000,
    "motivo": "tendencia short con momento (fuerza 1.7 ATR)"
   },
   {
-   "id": 346,
-   "simbolo": "xyz:COIN",
-   "mercado": "accion",
+   "id": 348,
+   "simbolo": "xyz:EUR",
+   "mercado": "forex",
    "lado": "short",
-   "precio_entrada": 87.645,
-   "nocional": 6310.88,
+   "precio_entrada": 1.0683,
+   "nocional": 18336.55,
    "apalancamiento": 3,
-   "margen": 2103.63,
-   "stop": 89.18879167404529,
-   "objetivo": 84.55741665190939,
-   "comision_entrada": 3.1554396571581473,
-   "abierta_en": "2026-12-17T00:13:18+00:00",
-   "revisada_hasta": 1797466398000,
-   "motivo": "tendencia short con momento (fuerza 2.2 ATR)"
+   "margen": 6112.18,
+   "stop": 1.0704366,
+   "objetivo": 1.0640268,
+   "comision_entrada": 9.168275858206002,
+   "abierta_en": "2026-12-17T05:59:34+00:00",
+   "revisada_hasta": 1797487174000,
+   "motivo": "tendencia short con momento (fuerza 3.2 ATR)"
   }
  ],
  "predicciones": [
@@ -6896,10 +6880,50 @@
    "cerrada_en": "2026-12-17T00:13:18+00:00",
    "pnl": -120.88,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 341,
+   "simbolo": "DOGE",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.04466,
+   "nocional": 3598.71,
+   "apalancamiento": 1,
+   "margen": 3598.71,
+   "stop": 0.0459998,
+   "objetivo": 0.041980399999999994,
+   "comision_entrada": 1.7993562337673215,
+   "abierta_en": "2026-12-15T15:27:14+00:00",
+   "revisada_hasta": 1797486900000,
+   "motivo": "tendencia short con momento (fuerza 1.7 ATR)",
+   "precio_salida": 0.045152,
+   "cerrada_en": "2026-12-17T05:59:34+00:00",
+   "pnl": -43.26,
+   "razon_cierre": "tendencia rota"
+  },
+  {
+   "id": 346,
+   "simbolo": "xyz:COIN",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 87.645,
+   "nocional": 6310.88,
+   "apalancamiento": 3,
+   "margen": 2103.63,
+   "stop": 89.18879167404529,
+   "objetivo": 84.55741665190939,
+   "comision_entrada": 3.1554396571581473,
+   "abierta_en": "2026-12-17T00:13:18+00:00",
+   "revisada_hasta": 1797486900000,
+   "motivo": "tendencia short con momento (fuerza 2.2 ATR)",
+   "precio_salida": 89.18879167404529,
+   "cerrada_en": "2026-12-17T05:59:34+00:00",
+   "pnl": -117.53,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2296.7934523350627,
- "ultima_ejecucion": "2026-12-17T00:13:18+00:00",
+ "comisiones_pagadas": 2310.991926288306,
+ "ultima_ejecucion": "2026-12-17T05:59:34+00:00",
  "ultimo_resumen": "2026-12-14",
  "pausado": false,
  "historial_patrimonio": [
@@ -10810,7 +10834,11 @@
   [
    "2026-12-17T00:13:18+00:00",
    11112.77
+  ],
+  [
+   "2026-12-17T05:59:34+00:00",
+   10841.62
   ]
  ],
- "siguiente_id": 348
+ "siguiente_id": 349
 }
