@@ -3087,3 +3087,15 @@
 - Abiertas: short xyz:AAPL, short xyz:EUR, ANT > 125 (18-12 21:00 UTC)
 - Sin señal: BTC, ETH, SOL, XRP, BNB, DOGE, kPEPE, kSHIB, kBONK, WIF, FARTCOIN, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:KR200, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:COPPER
 
+
+## 2026-12-17 12:49 UTC · patrimonio $10.761,72 (+7.62%)
+
+- Cerrado short xyz:AAPL a 329.0515 (stop-loss): -$128,00
+- Cerrado short xyz:EUR a 1.0704 (stop-loss): -$55,03
+- Abierto long HYPE 3x $5.159,02 a 65.5085 (stop 64.1409, obj. 68.2437)
+- Abierto long kPEPE 1x $3.589,20 a 0.003862 (stop 0.00374614, obj. 0.00409372)
+- Apuesta NVDA > 125 (18-12 21:00 UTC) $53,83 a 74% (modelo 87%)
+- Apuesta NVDA <= 135 (18-12 21:00 UTC) $53,82 a 80% (modelo 91%)
+- Abiertas: long HYPE, long kPEPE, ANT > 125 (18-12 21:00 UTC), NVDA > 125 (18-12 21:00 UTC), NVDA <= 135 (18-12 21:00 UTC)
+- Sin señal: BTC, ETH, SOL, XRP, BNB, DOGE, kSHIB, kBONK, WIF, FARTCOIN, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+

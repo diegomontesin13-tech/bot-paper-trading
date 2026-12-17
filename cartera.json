@@ -1,38 +1,38 @@
 {
  "capital_inicial": 10000,
- "efectivo": 17.031506620985056,
+ "efectivo": 5280.121181618526,
  "posiciones": [
   {
-   "id": 344,
-   "simbolo": "xyz:AAPL",
-   "mercado": "accion",
-   "lado": "short",
-   "precio_entrada": 326.44,
-   "nocional": 14215.82,
+   "id": 349,
+   "simbolo": "HYPE",
+   "mercado": "cripto",
+   "lado": "long",
+   "precio_entrada": 65.5085,
+   "nocional": 5159.02,
    "apalancamiento": 3,
-   "margen": 4738.61,
-   "stop": 329.05152,
-   "objetivo": 321.21696,
-   "comision_entrada": 7.107910008662666,
-   "abierta_en": "2026-12-16T18:16:46+00:00",
-   "revisada_hasta": 1797486900000,
-   "motivo": "tendencia short con momento (fuerza 1.7 ATR)"
+   "margen": 1719.67,
+   "stop": 64.14091835532996,
+   "objetivo": 68.24366328934008,
+   "comision_entrada": 2.579510651948027,
+   "abierta_en": "2026-12-17T12:49:06+00:00",
+   "revisada_hasta": 1797511746000,
+   "motivo": "tendencia long con momento (fuerza 1.3 ATR)"
   },
   {
-   "id": 348,
-   "simbolo": "xyz:EUR",
-   "mercado": "forex",
-   "lado": "short",
-   "precio_entrada": 1.0683,
-   "nocional": 18336.55,
-   "apalancamiento": 3,
-   "margen": 6112.18,
-   "stop": 1.0704366,
-   "objetivo": 1.0640268,
-   "comision_entrada": 9.168275858206002,
-   "abierta_en": "2026-12-17T05:59:34+00:00",
-   "revisada_hasta": 1797487174000,
-   "motivo": "tendencia short con momento (fuerza 3.2 ATR)"
+   "id": 350,
+   "simbolo": "kPEPE",
+   "mercado": "memecoin",
+   "lado": "long",
+   "precio_entrada": 0.003862,
+   "nocional": 3589.2,
+   "apalancamiento": 1,
+   "margen": 3589.2,
+   "stop": 0.00374614,
+   "objetivo": 0.00409372,
+   "comision_entrada": 1.7945993198330312,
+   "abierta_en": "2026-12-17T12:49:06+00:00",
+   "revisada_hasta": 1797511746000,
+   "motivo": "tendencia long con momento (fuerza 1.2 ATR)"
   }
  ],
  "predicciones": [
@@ -50,6 +50,36 @@
    "comision_entrada": 0.02778230497484505,
    "abierta_en": "2026-12-17T00:13:18+00:00",
    "motivo": "modelo 79% vs mercado 69%"
+  },
+  {
+   "id": 351,
+   "outcome": 68279,
+   "lado_id": 0,
+   "titulo": "NVDA > 125 (18-12 21:00 UTC)",
+   "subyacente": "xyz:NVDA",
+   "umbral": 125.0,
+   "vence": "2026-12-18T21:00:00+00:00",
+   "precio_entrada": 0.73838,
+   "importe": 53.83,
+   "contratos": 72.9015051871143,
+   "comision_entrada": 0.02691450670003073,
+   "abierta_en": "2026-12-17T12:49:06+00:00",
+   "motivo": "modelo 87% vs mercado 74%"
+  },
+  {
+   "id": 352,
+   "outcome": 68278,
+   "lado_id": 1,
+   "titulo": "NVDA <= 135 (18-12 21:00 UTC)",
+   "subyacente": "xyz:NVDA",
+   "umbral": 135.0,
+   "vence": "2026-12-18T21:00:00+00:00",
+   "precio_entrada": 0.8003,
+   "importe": 53.82,
+   "contratos": 67.24968724247574,
+   "comision_entrada": 0.02690996235007667,
+   "abierta_en": "2026-12-17T12:49:06+00:00",
+   "motivo": "modelo 91% vs mercado 80%"
   }
  ],
  "cerradas": [
@@ -6920,10 +6950,50 @@
    "cerrada_en": "2026-12-17T05:59:34+00:00",
    "pnl": -117.53,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 344,
+   "simbolo": "xyz:AAPL",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 326.44,
+   "nocional": 14215.82,
+   "apalancamiento": 3,
+   "margen": 4738.61,
+   "stop": 329.05152,
+   "objetivo": 321.21696,
+   "comision_entrada": 7.107910008662666,
+   "abierta_en": "2026-12-16T18:16:46+00:00",
+   "revisada_hasta": 1797511500000,
+   "motivo": "tendencia short con momento (fuerza 1.7 ATR)",
+   "precio_salida": 329.05152,
+   "cerrada_en": "2026-12-17T12:49:06+00:00",
+   "pnl": -128.0,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 348,
+   "simbolo": "xyz:EUR",
+   "mercado": "forex",
+   "lado": "short",
+   "precio_entrada": 1.0683,
+   "nocional": 18336.55,
+   "apalancamiento": 3,
+   "margen": 6112.18,
+   "stop": 1.0704366,
+   "objetivo": 1.0640268,
+   "comision_entrada": 9.168275858206002,
+   "abierta_en": "2026-12-17T05:59:34+00:00",
+   "revisada_hasta": 1797511500000,
+   "motivo": "tendencia short con momento (fuerza 3.2 ATR)",
+   "precio_salida": 1.0704366,
+   "cerrada_en": "2026-12-17T12:49:06+00:00",
+   "pnl": -55.03,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2310.991926288306,
- "ultima_ejecucion": "2026-12-17T05:59:34+00:00",
+ "comisiones_pagadas": 2331.7712455591377,
+ "ultima_ejecucion": "2026-12-17T12:49:06+00:00",
  "ultimo_resumen": "2026-12-14",
  "pausado": false,
  "historial_patrimonio": [
@@ -10838,7 +10908,11 @@
   [
    "2026-12-17T05:59:34+00:00",
    10841.62
+  ],
+  [
+   "2026-12-17T12:49:06+00:00",
+   10761.72
   ]
  ],
- "siguiente_id": 349
+ "siguiente_id": 353
 }
