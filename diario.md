@@ -3106,3 +3106,12 @@
 - Abiertas: long HYPE, long kPEPE, long FARTCOIN, ANT > 125 (18-12 21:00 UTC), NVDA > 125 (18-12 21:00 UTC), NVDA <= 135 (18-12 21:00 UTC)
 - Sin señal: BTC, ETH, SOL, XRP, BNB, DOGE, kBONK, WIF, TRUMP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-17 21:58 UTC · patrimonio $10.698,34 (+6.98%)
+
+- Cerrado long HYPE a 64.1409 (stop-loss): -$112,81
+- Abierto long xyz:AMD 3x $5.093,98 a 493.285 (stop 482.9188, obj. 514.0174)
+- Abierto short xyz:NATGAS 3x $7.878,77 a 3.1562 (stop 3.1991, obj. 3.0705)
+- Abiertas: long kPEPE, long FARTCOIN, long xyz:AMD, short xyz:NATGAS, ANT > 125 (18-12 21:00 UTC), NVDA > 125 (18-12 21:00 UTC), NVDA <= 135 (18-12 21:00 UTC)
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kBONK, TRUMP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:CL, xyz:BRENTOIL, xyz:COPPER
+
