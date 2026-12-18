@@ -3133,3 +3133,14 @@
 - Abiertas: long FARTCOIN, short xyz:NATGAS, long xyz:NVDA, long WIF, ANT > 125 (18-12 21:00 UTC), NVDA > 125 (18-12 21:00 UTC), NVDA <= 135 (18-12 21:00 UTC)
 - Sin señal: BTC, SOL, BNB, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:JPY, xyz:SILVER
 
+
+## 2026-12-18 22:10 UTC · patrimonio $11.056,20 (+10.56%)
+
+- Cerrado long xyz:NVDA a 140.0871 (objetivo): +$206,73
+- Predicción ANT > 125 (18-12 21:00 UTC): GANADA +$25,12
+- Predicción NVDA > 125 (18-12 21:00 UTC): GANADA +$19,04
+- Predicción NVDA <= 135 (18-12 21:00 UTC): perdida -$53,85
+- Abierto long SOL 3x $6.032,55 a 58.1825 (stop 57.1159, obj. 60.3158)
+- Abiertas: long FARTCOIN, short xyz:NATGAS, long WIF, long SOL
+- Sin señal: BTC, ETH, BNB, DOGE, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JPY, xyz:SILVER
+

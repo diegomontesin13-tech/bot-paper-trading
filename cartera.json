@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 29.46369176339067,
+ "efectivo": 184.24813010328785,
  "posiciones": [
   {
    "id": 353,
@@ -15,7 +15,7 @@
    "objetivo": 0.07449118693666307,
    "comision_entrada": 1.2098756341736436,
    "abierta_en": "2026-12-17T18:05:45+00:00",
-   "revisada_hasta": 1797617700000,
+   "revisada_hasta": 1797631800000,
    "motivo": "tendencia long con momento (fuerza 1.5 ATR)"
   },
   {
@@ -31,24 +31,8 @@
    "objetivo": 3.0705029655752396,
    "comision_entrada": 3.9393841895659265,
    "abierta_en": "2026-12-17T21:58:02+00:00",
-   "revisada_hasta": 1797617700000,
+   "revisada_hasta": 1797631800000,
    "motivo": "tendencia short con momento (fuerza 2.2 ATR)"
-  },
-  {
-   "id": 356,
-   "simbolo": "xyz:NVDA",
-   "mercado": "accion",
-   "lado": "long",
-   "precio_entrada": 134.805,
-   "nocional": 5416.84,
-   "apalancamiento": 3,
-   "margen": 1805.61,
-   "stop": 132.16395551054126,
-   "objetivo": 140.08708897891748,
-   "comision_entrada": 2.708420874337945,
-   "abierta_en": "2026-12-18T01:21:21+00:00",
-   "revisada_hasta": 1797617700000,
-   "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
   },
   {
    "id": 357,
@@ -63,57 +47,27 @@
    "objetivo": 0.1214124,
    "comision_entrada": 1.8437266690085512,
    "abierta_en": "2026-12-18T18:19:41+00:00",
-   "revisada_hasta": 1797617981000,
+   "revisada_hasta": 1797631800000,
    "motivo": "tendencia long con momento (fuerza 1.2 ATR)"
-  }
- ],
- "predicciones": [
-  {
-   "id": 347,
-   "outcome": 68260,
-   "lado_id": 0,
-   "titulo": "ANT > 125 (18-12 21:00 UTC)",
-   "subyacente": "xyz:ANT",
-   "umbral": 125.0,
-   "vence": "2026-12-18T21:00:00+00:00",
-   "precio_entrada": 0.6885,
-   "importe": 55.56,
-   "contratos": 80.70386339824269,
-   "comision_entrada": 0.02778230497484505,
-   "abierta_en": "2026-12-17T00:13:18+00:00",
-   "motivo": "modelo 79% vs mercado 69%"
   },
   {
-   "id": 351,
-   "outcome": 68279,
-   "lado_id": 0,
-   "titulo": "NVDA > 125 (18-12 21:00 UTC)",
-   "subyacente": "xyz:NVDA",
-   "umbral": 125.0,
-   "vence": "2026-12-18T21:00:00+00:00",
-   "precio_entrada": 0.73838,
-   "importe": 53.83,
-   "contratos": 72.9015051871143,
-   "comision_entrada": 0.02691450670003073,
-   "abierta_en": "2026-12-17T12:49:06+00:00",
-   "motivo": "modelo 87% vs mercado 74%"
-  },
-  {
-   "id": 352,
-   "outcome": 68278,
-   "lado_id": 1,
-   "titulo": "NVDA <= 135 (18-12 21:00 UTC)",
-   "subyacente": "xyz:NVDA",
-   "umbral": 135.0,
-   "vence": "2026-12-18T21:00:00+00:00",
-   "precio_entrada": 0.8003,
-   "importe": 53.82,
-   "contratos": 67.24968724247574,
-   "comision_entrada": 0.02690996235007667,
-   "abierta_en": "2026-12-17T12:49:06+00:00",
-   "motivo": "modelo 91% vs mercado 80%"
+   "id": 358,
+   "simbolo": "SOL",
+   "mercado": "cripto",
+   "lado": "long",
+   "precio_entrada": 58.1825,
+   "nocional": 6032.55,
+   "apalancamiento": 3,
+   "margen": 2010.85,
+   "stop": 57.11586454392872,
+   "objetivo": 60.31577091214255,
+   "comision_entrada": 3.016273717195057,
+   "abierta_en": "2026-12-18T22:10:55+00:00",
+   "revisada_hasta": 1797631855000,
+   "motivo": "tendencia long con momento (fuerza 0.6 ATR)"
   }
  ],
+ "predicciones": [],
  "cerradas": [
   {
    "id": 2,
@@ -7082,11 +7036,88 @@
    "cerrada_en": "2026-12-18T18:19:41+00:00",
    "pnl": 208.9,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 356,
+   "simbolo": "xyz:NVDA",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 134.805,
+   "nocional": 5416.84,
+   "apalancamiento": 3,
+   "margen": 1805.61,
+   "stop": 132.16395551054126,
+   "objetivo": 140.08708897891748,
+   "comision_entrada": 2.708420874337945,
+   "abierta_en": "2026-12-18T01:21:21+00:00",
+   "revisada_hasta": 1797631800000,
+   "motivo": "tendencia long con momento (fuerza 2.3 ATR)",
+   "precio_salida": 140.08708897891748,
+   "cerrada_en": "2026-12-18T22:10:55+00:00",
+   "pnl": 206.73,
+   "razon_cierre": "objetivo"
+  },
+  {
+   "id": 347,
+   "outcome": 68260,
+   "lado_id": 0,
+   "titulo": "ANT > 125 (18-12 21:00 UTC)",
+   "subyacente": "xyz:ANT",
+   "umbral": 125.0,
+   "vence": "2026-12-18T21:00:00+00:00",
+   "precio_entrada": 0.6885,
+   "importe": 55.56,
+   "contratos": 80.70386339824269,
+   "comision_entrada": 0.02778230497484505,
+   "abierta_en": "2026-12-17T00:13:18+00:00",
+   "motivo": "modelo 79% vs mercado 69%",
+   "precio_salida": 1.0,
+   "cerrada_en": "2026-12-18T22:10:55+00:00",
+   "pnl": 25.12,
+   "razon_cierre": "liquidada (152.67 vs 125)"
+  },
+  {
+   "id": 351,
+   "outcome": 68279,
+   "lado_id": 0,
+   "titulo": "NVDA > 125 (18-12 21:00 UTC)",
+   "subyacente": "xyz:NVDA",
+   "umbral": 125.0,
+   "vence": "2026-12-18T21:00:00+00:00",
+   "precio_entrada": 0.73838,
+   "importe": 53.83,
+   "contratos": 72.9015051871143,
+   "comision_entrada": 0.02691450670003073,
+   "abierta_en": "2026-12-17T12:49:06+00:00",
+   "motivo": "modelo 87% vs mercado 74%",
+   "precio_salida": 1.0,
+   "cerrada_en": "2026-12-18T22:10:55+00:00",
+   "pnl": 19.04,
+   "razon_cierre": "liquidada (141.39 vs 125)"
+  },
+  {
+   "id": 352,
+   "outcome": 68278,
+   "lado_id": 1,
+   "titulo": "NVDA <= 135 (18-12 21:00 UTC)",
+   "subyacente": "xyz:NVDA",
+   "umbral": 135.0,
+   "vence": "2026-12-18T21:00:00+00:00",
+   "precio_entrada": 0.8003,
+   "importe": 53.82,
+   "contratos": 67.24968724247574,
+   "comision_entrada": 0.02690996235007667,
+   "abierta_en": "2026-12-17T12:49:06+00:00",
+   "motivo": "modelo 91% vs mercado 80%",
+   "precio_salida": 0.0,
+   "cerrada_en": "2026-12-18T22:10:55+00:00",
+   "pnl": -53.85,
+   "razon_cierre": "liquidada (141.39 vs 135)"
   }
  ],
- "comisiones_pagadas": 2350.940101454235,
- "ultima_ejecucion": "2026-12-18T18:19:41+00:00",
- "ultimo_resumen": "2026-12-17",
+ "comisiones_pagadas": 2356.7709196878222,
+ "ultima_ejecucion": "2026-12-18T22:10:55+00:00",
+ "ultimo_resumen": "2026-12-18",
  "pausado": false,
  "historial_patrimonio": [
   [
@@ -11028,7 +11059,11 @@
   [
    "2026-12-18T18:19:41+00:00",
    11060.51
+  ],
+  [
+   "2026-12-18T22:10:55+00:00",
+   11056.2
   ]
  ],
- "siguiente_id": 358
+ "siguiente_id": 359
 }
