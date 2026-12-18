@@ -3115,3 +3115,11 @@
 - Abiertas: long kPEPE, long FARTCOIN, long xyz:AMD, short xyz:NATGAS, ANT > 125 (18-12 21:00 UTC), NVDA > 125 (18-12 21:00 UTC), NVDA <= 135 (18-12 21:00 UTC)
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kBONK, TRUMP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:CL, xyz:BRENTOIL, xyz:COPPER
 
+
+## 2026-12-18 01:21 UTC · patrimonio $10.609,74 (+6.10%)
+
+- Cerrado long kPEPE a 0.00374614 (stop-loss): -$111,21
+- Abierto long xyz:NVDA 3x $5.416,84 a 134.805 (stop 132.164, obj. 140.0871)
+- Abiertas: long FARTCOIN, long xyz:AMD, short xyz:NATGAS, long xyz:NVDA, ANT > 125 (18-12 21:00 UTC), NVDA > 125 (18-12 21:00 UTC), NVDA <= 135 (18-12 21:00 UTC)
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, TRUMP, xyz:TSLA, xyz:AAPL, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:KR200, xyz:EUR, xyz:JPY, xyz:GOLD
+
