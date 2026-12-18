@@ -15,7 +15,7 @@
    "objetivo": 0.07449118693666307,
    "comision_entrada": 1.2098756341736436,
    "abierta_en": "2026-12-17T18:05:45+00:00",
-   "revisada_hasta": 1797576300000,
+   "revisada_hasta": 1797600300000,
    "motivo": "tendencia long con momento (fuerza 1.5 ATR)"
   },
   {
@@ -31,7 +31,7 @@
    "objetivo": 514.0174354908975,
    "comision_entrada": 2.546989140380745,
    "abierta_en": "2026-12-17T21:58:02+00:00",
-   "revisada_hasta": 1797576300000,
+   "revisada_hasta": 1797600300000,
    "motivo": "tendencia long con momento (fuerza 3.1 ATR)"
   },
   {
@@ -47,7 +47,7 @@
    "objetivo": 3.0705029655752396,
    "comision_entrada": 3.9393841895659265,
    "abierta_en": "2026-12-17T21:58:02+00:00",
-   "revisada_hasta": 1797576300000,
+   "revisada_hasta": 1797600300000,
    "motivo": "tendencia short con momento (fuerza 2.2 ATR)"
   },
   {
@@ -63,7 +63,7 @@
    "objetivo": 140.08708897891748,
    "comision_entrada": 2.708420874337945,
    "abierta_en": "2026-12-18T01:21:21+00:00",
-   "revisada_hasta": 1797576300000,
+   "revisada_hasta": 1797600300000,
    "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
   }
  ],
@@ -7065,7 +7065,7 @@
   }
  ],
  "comisiones_pagadas": 2346.4423365152184,
- "ultima_ejecucion": "2026-12-18T06:46:30+00:00",
+ "ultima_ejecucion": "2026-12-18T13:27:04+00:00",
  "ultimo_resumen": "2026-12-17",
  "pausado": false,
  "historial_patrimonio": [
@@ -11000,6 +11000,10 @@
   [
    "2026-12-18T06:46:30+00:00",
    10556.28
+  ],
+  [
+   "2026-12-18T13:27:04+00:00",
+   10734.15
   ]
  ],
  "siguiente_id": 357
