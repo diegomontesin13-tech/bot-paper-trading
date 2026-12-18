@@ -3123,3 +3123,4 @@
 - Abiertas: long FARTCOIN, long xyz:AMD, short xyz:NATGAS, long xyz:NVDA, ANT > 125 (18-12 21:00 UTC), NVDA > 125 (18-12 21:00 UTC), NVDA <= 135 (18-12 21:00 UTC)
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, TRUMP, xyz:TSLA, xyz:AAPL, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:KR200, xyz:EUR, xyz:JPY, xyz:GOLD
 
+- 2026-12-18 06:46 UTC · sin operaciones · patrimonio $10.556,28 (+5.56%)
