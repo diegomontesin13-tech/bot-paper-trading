@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1809.328254703248,
+ "efectivo": 29.46369176339067,
  "posiciones": [
   {
    "id": 353,
@@ -15,24 +15,8 @@
    "objetivo": 0.07449118693666307,
    "comision_entrada": 1.2098756341736436,
    "abierta_en": "2026-12-17T18:05:45+00:00",
-   "revisada_hasta": 1797600300000,
+   "revisada_hasta": 1797617700000,
    "motivo": "tendencia long con momento (fuerza 1.5 ATR)"
-  },
-  {
-   "id": 354,
-   "simbolo": "xyz:AMD",
-   "mercado": "accion",
-   "lado": "long",
-   "precio_entrada": 493.285,
-   "nocional": 5093.98,
-   "apalancamiento": 3,
-   "margen": 1697.99,
-   "stop": 482.91878225455133,
-   "objetivo": 514.0174354908975,
-   "comision_entrada": 2.546989140380745,
-   "abierta_en": "2026-12-17T21:58:02+00:00",
-   "revisada_hasta": 1797600300000,
-   "motivo": "tendencia long con momento (fuerza 3.1 ATR)"
   },
   {
    "id": 355,
@@ -47,7 +31,7 @@
    "objetivo": 3.0705029655752396,
    "comision_entrada": 3.9393841895659265,
    "abierta_en": "2026-12-17T21:58:02+00:00",
-   "revisada_hasta": 1797600300000,
+   "revisada_hasta": 1797617700000,
    "motivo": "tendencia short con momento (fuerza 2.2 ATR)"
   },
   {
@@ -63,8 +47,24 @@
    "objetivo": 140.08708897891748,
    "comision_entrada": 2.708420874337945,
    "abierta_en": "2026-12-18T01:21:21+00:00",
-   "revisada_hasta": 1797600300000,
+   "revisada_hasta": 1797617700000,
    "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
+  },
+  {
+   "id": 357,
+   "simbolo": "WIF",
+   "mercado": "memecoin",
+   "lado": "long",
+   "precio_entrada": 0.11454,
+   "nocional": 3687.45,
+   "apalancamiento": 1,
+   "margen": 3687.45,
+   "stop": 0.1111038,
+   "objetivo": 0.1214124,
+   "comision_entrada": 1.8437266690085512,
+   "abierta_en": "2026-12-18T18:19:41+00:00",
+   "revisada_hasta": 1797617981000,
+   "motivo": "tendencia long con momento (fuerza 1.2 ATR)"
   }
  ],
  "predicciones": [
@@ -7062,10 +7062,30 @@
    "cerrada_en": "2026-12-18T01:21:21+00:00",
    "pnl": -111.21,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 354,
+   "simbolo": "xyz:AMD",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 493.285,
+   "nocional": 5093.98,
+   "apalancamiento": 3,
+   "margen": 1697.99,
+   "stop": 482.91878225455133,
+   "objetivo": 514.0174354908975,
+   "comision_entrada": 2.546989140380745,
+   "abierta_en": "2026-12-17T21:58:02+00:00",
+   "revisada_hasta": 1797617700000,
+   "motivo": "tendencia long con momento (fuerza 3.1 ATR)",
+   "precio_salida": 514.0174354908975,
+   "cerrada_en": "2026-12-18T18:19:41+00:00",
+   "pnl": 208.9,
+   "razon_cierre": "objetivo"
   }
  ],
- "comisiones_pagadas": 2346.4423365152184,
- "ultima_ejecucion": "2026-12-18T13:27:04+00:00",
+ "comisiones_pagadas": 2350.940101454235,
+ "ultima_ejecucion": "2026-12-18T18:19:41+00:00",
  "ultimo_resumen": "2026-12-17",
  "pausado": false,
  "historial_patrimonio": [
@@ -11004,7 +11024,11 @@
   [
    "2026-12-18T13:27:04+00:00",
    10734.15
+  ],
+  [
+   "2026-12-18T18:19:41+00:00",
+   11060.51
   ]
  ],
- "siguiente_id": 357
+ "siguiente_id": 358
 }

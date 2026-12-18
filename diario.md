@@ -3125,3 +3125,11 @@
 
 - 2026-12-18 06:46 UTC · sin operaciones · patrimonio $10.556,28 (+5.56%)
 - 2026-12-18 13:27 UTC · sin operaciones · patrimonio $10.734,15 (+7.34%)
+
+## 2026-12-18 18:19 UTC · patrimonio $11.060,51 (+10.61%)
+
+- Cerrado long xyz:AMD a 514.0174 (objetivo): +$208,90
+- Abierto long WIF 1x $3.687,45 a 0.11454 (stop 0.1111038, obj. 0.1214124)
+- Abiertas: long FARTCOIN, short xyz:NATGAS, long xyz:NVDA, long WIF, ANT > 125 (18-12 21:00 UTC), NVDA > 125 (18-12 21:00 UTC), NVDA <= 135 (18-12 21:00 UTC)
+- Sin señal: BTC, SOL, BNB, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:JPY, xyz:SILVER
+
