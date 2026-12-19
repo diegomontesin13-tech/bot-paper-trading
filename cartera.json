@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 373.0294835679056,
+ "efectivo": 60.70490616265124,
  "posiciones": [
-  {
-   "id": 353,
-   "simbolo": "FARTCOIN",
-   "mercado": "memecoin",
-   "lado": "long",
-   "precio_entrada": 0.06837,
-   "nocional": 2419.75,
-   "apalancamiento": 1,
-   "margen": 2419.75,
-   "stop": 0.06530940653166846,
-   "objetivo": 0.07449118693666307,
-   "comision_entrada": 1.2098756341736436,
-   "abierta_en": "2026-12-17T18:05:45+00:00",
-   "revisada_hasta": 1797701400000,
-   "motivo": "tendencia long con momento (fuerza 1.5 ATR)"
-  },
   {
    "id": 355,
    "simbolo": "xyz:NATGAS",
@@ -31,7 +15,7 @@
    "objetivo": 3.0705029655752396,
    "comision_entrada": 3.9393841895659265,
    "abierta_en": "2026-12-17T21:58:02+00:00",
-   "revisada_hasta": 1797700500000,
+   "revisada_hasta": 1797711600000,
    "motivo": "tendencia short con momento (fuerza 2.2 ATR)"
   },
   {
@@ -47,7 +31,7 @@
    "objetivo": 523.9242821538222,
    "comision_entrada": 5.2051249637188555,
    "abierta_en": "2026-12-19T06:52:33+00:00",
-   "revisada_hasta": 1797701400000,
+   "revisada_hasta": 1797711300000,
    "motivo": "tendencia long con momento (fuerza 3.9 ATR)"
   },
   {
@@ -63,8 +47,24 @@
    "objetivo": 0.8177143695163049,
    "comision_entrada": 3.7018179220105014,
    "abierta_en": "2026-12-19T06:52:33+00:00",
-   "revisada_hasta": 1797701400000,
+   "revisada_hasta": 1797711900000,
    "motivo": "tendencia long con momento (fuerza 1.2 ATR)"
+  },
+  {
+   "id": 361,
+   "simbolo": "SOL",
+   "mercado": "cripto",
+   "lado": "long",
+   "precio_entrada": 59.8135,
+   "nocional": 8110.39,
+   "apalancamiento": 3,
+   "margen": 2703.46,
+   "stop": 58.9760125253013,
+   "objetivo": 61.48847494939739,
+   "comision_entrada": 4.0551937171239025,
+   "abierta_en": "2026-12-19T20:27:53+00:00",
+   "revisada_hasta": 1797712073000,
+   "motivo": "tendencia long con momento (fuerza 2.1 ATR)"
   }
  ],
  "predicciones": [],
@@ -7153,10 +7153,30 @@
    "cerrada_en": "2026-12-19T06:52:33+00:00",
    "pnl": 215.04,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 353,
+   "simbolo": "FARTCOIN",
+   "mercado": "memecoin",
+   "lado": "long",
+   "precio_entrada": 0.06837,
+   "nocional": 2419.75,
+   "apalancamiento": 1,
+   "margen": 2419.75,
+   "stop": 0.06530940653166846,
+   "objetivo": 0.07449118693666307,
+   "comision_entrada": 1.2098756341736436,
+   "abierta_en": "2026-12-17T18:05:45+00:00",
+   "revisada_hasta": 1797711900000,
+   "motivo": "tendencia long con momento (fuerza 1.5 ATR)",
+   "precio_salida": 0.06771,
+   "cerrada_en": "2026-12-19T20:27:53+00:00",
+   "pnl": -25.77,
+   "razon_cierre": "más de 48 h abierta"
   }
  ],
- "comisiones_pagadas": 2370.7590782914954,
- "ultima_ejecucion": "2026-12-19T17:32:02+00:00",
+ "comisiones_pagadas": 2376.0124676536393,
+ "ultima_ejecucion": "2026-12-19T20:27:53+00:00",
  "ultimo_resumen": "2026-12-18",
  "pausado": false,
  "historial_patrimonio": [
@@ -11119,7 +11139,11 @@
   [
    "2026-12-19T17:32:02+00:00",
    11317.2
+  ],
+  [
+   "2026-12-19T20:27:53+00:00",
+   11351.82
   ]
  ],
- "siguiente_id": 361
+ "siguiente_id": 362
 }
