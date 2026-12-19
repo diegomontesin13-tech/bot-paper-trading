@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 60.70490616265124,
+ "efectivo": 49.67146861384845,
  "posiciones": [
-  {
-   "id": 355,
-   "simbolo": "xyz:NATGAS",
-   "mercado": "materia_prima",
-   "lado": "short",
-   "precio_entrada": 3.15625,
-   "nocional": 7878.77,
-   "apalancamiento": 3,
-   "margen": 2626.26,
-   "stop": 3.19912351721238,
-   "objetivo": 3.0705029655752396,
-   "comision_entrada": 3.9393841895659265,
-   "abierta_en": "2026-12-17T21:58:02+00:00",
-   "revisada_hasta": 1797711600000,
-   "motivo": "tendencia short con momento (fuerza 2.2 ATR)"
-  },
   {
    "id": 359,
    "simbolo": "xyz:AMD",
@@ -31,7 +15,7 @@
    "objetivo": 523.9242821538222,
    "comision_entrada": 5.2051249637188555,
    "abierta_en": "2026-12-19T06:52:33+00:00",
-   "revisada_hasta": 1797711300000,
+   "revisada_hasta": 1797722400000,
    "motivo": "tendencia long con momento (fuerza 3.9 ATR)"
   },
   {
@@ -47,7 +31,7 @@
    "objetivo": 0.8177143695163049,
    "comision_entrada": 3.7018179220105014,
    "abierta_en": "2026-12-19T06:52:33+00:00",
-   "revisada_hasta": 1797711900000,
+   "revisada_hasta": 1797722400000,
    "motivo": "tendencia long con momento (fuerza 1.2 ATR)"
   },
   {
@@ -63,8 +47,24 @@
    "objetivo": 61.48847494939739,
    "comision_entrada": 4.0551937171239025,
    "abierta_en": "2026-12-19T20:27:53+00:00",
-   "revisada_hasta": 1797712073000,
+   "revisada_hasta": 1797722400000,
    "motivo": "tendencia long con momento (fuerza 2.1 ATR)"
+  },
+  {
+   "id": 362,
+   "simbolo": "ETH",
+   "mercado": "cripto",
+   "lado": "long",
+   "precio_entrada": 1561.45,
+   "nocional": 8130.62,
+   "apalancamiento": 3,
+   "margen": 2710.21,
+   "stop": 1539.4742145028806,
+   "objetivo": 1605.4015709942387,
+   "comision_entrada": 4.065311227185911,
+   "abierta_en": "2026-12-19T23:22:49+00:00",
+   "revisada_hasta": 1797722569000,
+   "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
   }
  ],
  "predicciones": [],
@@ -7173,11 +7173,31 @@
    "cerrada_en": "2026-12-19T20:27:53+00:00",
    "pnl": -25.77,
    "razon_cierre": "más de 48 h abierta"
+  },
+  {
+   "id": 355,
+   "simbolo": "xyz:NATGAS",
+   "mercado": "materia_prima",
+   "lado": "short",
+   "precio_entrada": 3.15625,
+   "nocional": 7878.77,
+   "apalancamiento": 3,
+   "margen": 2626.26,
+   "stop": 3.19912351721238,
+   "objetivo": 3.0705029655752396,
+   "comision_entrada": 3.9393841895659265,
+   "abierta_en": "2026-12-17T21:58:02+00:00",
+   "revisada_hasta": 1797720900000,
+   "motivo": "tendencia short con momento (fuerza 2.2 ATR)",
+   "precio_salida": 3.12385,
+   "cerrada_en": "2026-12-19T23:22:49+00:00",
+   "pnl": 73.04,
+   "razon_cierre": "más de 48 h abierta"
   }
  ],
- "comisiones_pagadas": 2376.0124676536393,
- "ultima_ejecucion": "2026-12-19T20:27:53+00:00",
- "ultimo_resumen": "2026-12-18",
+ "comisiones_pagadas": 2383.976724728667,
+ "ultima_ejecucion": "2026-12-19T23:22:49+00:00",
+ "ultimo_resumen": "2026-12-19",
  "pausado": false,
  "historial_patrimonio": [
   [
@@ -11143,7 +11163,11 @@
   [
    "2026-12-19T20:27:53+00:00",
    11351.82
+  ],
+  [
+   "2026-12-19T23:22:49+00:00",
+   11438.94
   ]
  ],
- "siguiente_id": 362
+ "siguiente_id": 363
 }

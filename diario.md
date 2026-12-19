@@ -3165,3 +3165,11 @@
 - Abiertas: short xyz:NATGAS, long xyz:AMD, long XRP, long SOL
 - Sin señal: ETH, XRP, kBONK, WIF, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:AMD, xyz:PLTR, xyz:SILVER, xyz:NATGAS
 
+
+## 2026-12-19 23:22 UTC · patrimonio $11.438,94 (+14.39%)
+
+- Cerrado short xyz:NATGAS a 3.1239 (más de 48 h abierta): +$73,04
+- Abierto long ETH 3x $8.130,62 a 1561.45 (stop 1539.47, obj. 1605.4)
+- Abiertas: long xyz:AMD, long XRP, long SOL, long ETH
+- Sin señal: WIF, TRUMP, xyz:NVDA, xyz:PLTR, xyz:SILVER, xyz:NATGAS
+
