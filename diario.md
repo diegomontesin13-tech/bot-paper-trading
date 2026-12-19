@@ -3155,3 +3155,4 @@
 - Abiertas: long FARTCOIN, short xyz:NATGAS, long xyz:AMD, long XRP
 - Sin señal: ETH, SOL, BNB, DOGE, kPEPE, kBONK, WIF, PENGU, FARTCOIN, TRUMP, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:GOLD, xyz:SILVER
 
+- 2026-12-19 13:04 UTC · sin operaciones · patrimonio $11.472,76 (+14.73%)
