@@ -3145,3 +3145,13 @@
 - Sin señal: BTC, ETH, BNB, DOGE, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JPY, xyz:SILVER
 
 - 2026-12-19 01:22 UTC · sin operaciones · patrimonio $11.212,60 (+12.13%)
+
+## 2026-12-19 06:52 UTC · patrimonio $11.453,85 (+14.54%)
+
+- Cerrado long WIF a 0.1214124 (objetivo): +$217,45
+- Cerrado long SOL a 60.3158 (objetivo): +$215,04
+- Abierto long xyz:AMD 3x $10.410,25 a 512.635 (stop 506.9904, obj. 523.9243)
+- Abierto long XRP 3x $7.403,64 a 0.793165 (stop 0.78089032, obj. 0.81771437)
+- Abiertas: long FARTCOIN, short xyz:NATGAS, long xyz:AMD, long XRP
+- Sin señal: ETH, SOL, BNB, DOGE, kPEPE, kBONK, WIF, PENGU, FARTCOIN, TRUMP, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:GOLD, xyz:SILVER
+
