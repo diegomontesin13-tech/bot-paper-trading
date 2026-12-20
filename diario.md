@@ -3173,3 +3173,4 @@
 - Abiertas: long xyz:AMD, long XRP, long SOL, long ETH
 - Sin señal: WIF, TRUMP, xyz:NVDA, xyz:PLTR, xyz:SILVER, xyz:NATGAS
 
+- 2026-12-20 02:15 UTC · sin operaciones · patrimonio $11.271,14 (+12.71%)
