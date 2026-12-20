@@ -3174,3 +3174,14 @@
 - Sin señal: WIF, TRUMP, xyz:NVDA, xyz:PLTR, xyz:SILVER, xyz:NATGAS
 
 - 2026-12-20 02:15 UTC · sin operaciones · patrimonio $11.271,14 (+12.71%)
+
+## 2026-12-20 08:16 UTC · patrimonio $10.994,97 (+9.95%)
+
+- Cerrado long XRP a 0.78089032 (stop-loss): -$121,92
+- Cerrado long SOL a 58.976 (stop-loss): -$121,61
+- Cerrado long ETH a 1539.47 (stop-loss): -$122,50
+- Abierto long xyz:PLTR 3x $13.757,84 a 204.925 (stop 203.2856, obj. 208.2038)
+- Abierto long xyz:SP500 3x $8.830,09 a 7310.4 (stop 7273.85, obj. 7383.5)
+- Abiertas: long xyz:AMD, long xyz:PLTR, long xyz:SP500
+- Sin señal: BTC, ETH, SOL, XRP, BNB, WIF, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:COPPER
+
