@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 46.976275138039,
+ "efectivo": 39.74155035704962,
  "posiciones": [
   {
    "id": 363,
@@ -15,7 +15,7 @@
    "objetivo": 208.2038,
    "comision_entrada": 6.878917662130625,
    "abierta_en": "2026-12-20T08:16:59+00:00",
-   "revisada_hasta": 1797792300000,
+   "revisada_hasta": 1797803700000,
    "motivo": "tendencia long con momento (fuerza 8.2 ATR)"
   },
   {
@@ -31,24 +31,24 @@
    "objetivo": 7383.504,
    "comision_entrada": 4.415046350489682,
    "abierta_en": "2026-12-20T08:16:59+00:00",
-   "revisada_hasta": 1797792300000,
+   "revisada_hasta": 1797803700000,
    "motivo": "tendencia long con momento (fuerza 6.3 ATR)"
   },
   {
-   "id": 365,
-   "simbolo": "xyz:BRENTOIL",
-   "mercado": "materia_prima",
+   "id": 366,
+   "simbolo": "xyz:MSFT",
+   "mercado": "accion",
    "lado": "long",
-   "precio_entrada": 88.0565,
-   "nocional": 10004.19,
+   "precio_entrada": 453.85,
+   "nocional": 9908.82,
    "apalancamiento": 3,
-   "margen": 3334.73,
-   "stop": 87.528161,
-   "objetivo": 89.113178,
-   "comision_entrada": 5.002093357216092,
-   "abierta_en": "2026-12-20T14:36:26+00:00",
-   "revisada_hasta": 1797792300000,
-   "motivo": "tendencia long con momento (fuerza 3.6 ATR)"
+   "margen": 3302.94,
+   "stop": 450.2192,
+   "objetivo": 461.1116,
+   "comision_entrada": 4.9544075097366225,
+   "abierta_en": "2026-12-20T21:57:11+00:00",
+   "revisada_hasta": 1797803831000,
+   "motivo": "tendencia long con momento (fuerza 3.5 ATR)"
   }
  ],
  "predicciones": [],
@@ -7257,11 +7257,31 @@
    "cerrada_en": "2026-12-20T14:36:26+00:00",
    "pnl": -124.98,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 365,
+   "simbolo": "xyz:BRENTOIL",
+   "mercado": "materia_prima",
+   "lado": "long",
+   "precio_entrada": 88.0565,
+   "nocional": 10004.19,
+   "apalancamiento": 3,
+   "margen": 3334.73,
+   "stop": 87.528161,
+   "objetivo": 89.113178,
+   "comision_entrada": 5.002093357216092,
+   "abierta_en": "2026-12-20T14:36:26+00:00",
+   "revisada_hasta": 1797803700000,
+   "motivo": "tendencia long con momento (fuerza 3.6 ATR)",
+   "precio_salida": 87.8005,
+   "cerrada_en": "2026-12-20T21:57:11+00:00",
+   "pnl": -39.07,
+   "razon_cierre": "tendencia rota"
   }
  ],
- "comisiones_pagadas": 2417.0716360807205,
- "ultima_ejecucion": "2026-12-20T18:47:17+00:00",
- "ultimo_resumen": "2026-12-19",
+ "comisiones_pagadas": 2427.013596378127,
+ "ultima_ejecucion": "2026-12-20T21:57:11+00:00",
+ "ultimo_resumen": "2026-12-20",
  "pausado": false,
  "historial_patrimonio": [
   [
@@ -11247,7 +11267,11 @@
   [
    "2026-12-20T18:47:17+00:00",
    10872.89
+  ],
+  [
+   "2026-12-20T21:57:11+00:00",
+   10827.3
   ]
  ],
- "siguiente_id": 366
+ "siguiente_id": 367
 }

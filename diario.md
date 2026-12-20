@@ -3194,3 +3194,11 @@
 - Sin señal: BTC, ETH, HYPE, XRP, BNB, DOGE, kPEPE, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:GOLD, xyz:NATGAS
 
 - 2026-12-20 18:47 UTC · sin operaciones · patrimonio $10.872,89 (+8.73%)
+
+## 2026-12-20 21:57 UTC · patrimonio $10.827,30 (+8.27%)
+
+- Cerrado long xyz:BRENTOIL a 87.8005 (tendencia rota): -$39,07
+- Abierto long xyz:MSFT 3x $9.908,82 a 453.85 (stop 450.2192, obj. 461.1116)
+- Abiertas: long xyz:PLTR, long xyz:SP500, long xyz:MSFT
+- Sin señal: BTC, ETH, SOL, XRP, BNB, DOGE, kPEPE, kSHIB, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:META, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
+
