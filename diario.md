@@ -3202,3 +3202,4 @@
 - Abiertas: long xyz:PLTR, long xyz:SP500, long xyz:MSFT
 - Sin señal: BTC, ETH, SOL, XRP, BNB, DOGE, kPEPE, kSHIB, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:META, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS
 
+- 2026-12-21 01:04 UTC · sin operaciones · patrimonio $10.801,54 (+8.02%)
