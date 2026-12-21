@@ -3204,3 +3204,13 @@
 
 - 2026-12-21 01:04 UTC · sin operaciones · patrimonio $10.801,54 (+8.02%)
 - 2026-12-21 07:07 UTC · sin operaciones · patrimonio $11.156,58 (+11.57%)
+
+## 2026-12-21 16:48 UTC · patrimonio $11.245,52 (+12.46%)
+
+- Cerrado long xyz:PLTR a 208.2038 (objetivo): +$206,26
+- Cerrado long xyz:MSFT a 461.1116 (objetivo): +$148,55
+- Abierto long xyz:MSFT 3x $14.069,96 a 463.49 (stop 459.7821, obj. 470.9058)
+- Abierto long xyz:COIN 3x $6.848,03 a 98.039 (stop 96.4286, obj. 101.2599)
+- Abiertas: long xyz:SP500, long xyz:MSFT, long xyz:COIN
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, kBONK, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:EUR, xyz:SILVER, xyz:NATGAS, xyz:COPPER
+
