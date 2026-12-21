@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1312.1529880745584,
+ "efectivo": 125.95887122207205,
  "posiciones": [
   {
    "id": 364,
@@ -15,40 +15,40 @@
    "objetivo": 7383.504,
    "comision_entrada": 4.415046350489682,
    "abierta_en": "2026-12-20T08:16:59+00:00",
-   "revisada_hasta": 1797871500000,
+   "revisada_hasta": 1797894900000,
    "motivo": "tendencia long con momento (fuerza 6.3 ATR)"
   },
   {
-   "id": 367,
+   "id": 369,
+   "simbolo": "XRP",
+   "mercado": "cripto",
+   "lado": "short",
+   "precio_entrada": 0.753995,
+   "nocional": 9926.8,
+   "apalancamiento": 3,
+   "margen": 3308.93,
+   "stop": 0.7623891225905446,
+   "objetivo": 0.7372067548189105,
+   "comision_entrada": 4.963399918776066,
+   "abierta_en": "2026-12-21T23:16:51+00:00",
+   "revisada_hasta": 1797895011000,
+   "motivo": "tendencia short con momento (fuerza 1.7 ATR)"
+  },
+  {
+   "id": 370,
    "simbolo": "xyz:MSFT",
    "mercado": "accion",
    "lado": "long",
-   "precio_entrada": 463.49,
-   "nocional": 14069.96,
+   "precio_entrada": 461.11,
+   "nocional": 13808.0,
    "apalancamiento": 3,
-   "margen": 4689.99,
-   "stop": 459.78208,
-   "objetivo": 470.90584,
-   "comision_entrada": 7.034980333139437,
-   "abierta_en": "2026-12-21T16:48:21+00:00",
-   "revisada_hasta": 1797871701000,
-   "motivo": "tendencia long con momento (fuerza 1.8 ATR)"
-  },
-  {
-   "id": 368,
-   "simbolo": "xyz:COIN",
-   "mercado": "accion",
-   "lado": "long",
-   "precio_entrada": 98.039,
-   "nocional": 6848.03,
-   "apalancamiento": 3,
-   "margen": 2282.68,
-   "stop": 96.42855941218218,
-   "objetivo": 101.25988117563563,
-   "comision_entrada": 3.4240148625707336,
-   "abierta_en": "2026-12-21T16:48:21+00:00",
-   "revisada_hasta": 1797871701000,
-   "motivo": "tendencia long con momento (fuerza 0.1 ATR)"
+   "margen": 4602.67,
+   "stop": 457.42112000000003,
+   "objetivo": 468.48776000000004,
+   "comision_entrada": 6.9040018713743905,
+   "abierta_en": "2026-12-21T23:16:51+00:00",
+   "revisada_hasta": 1797895011000,
+   "motivo": "tendencia long con momento (fuerza 1.5 ATR)"
   }
  ],
  "predicciones": [],
@@ -7317,11 +7317,51 @@
    "cerrada_en": "2026-12-21T16:48:21+00:00",
    "pnl": 148.55,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 367,
+   "simbolo": "xyz:MSFT",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 463.49,
+   "nocional": 14069.96,
+   "apalancamiento": 3,
+   "margen": 4689.99,
+   "stop": 459.78208,
+   "objetivo": 470.90584,
+   "comision_entrada": 7.034980333139437,
+   "abierta_en": "2026-12-21T16:48:21+00:00",
+   "revisada_hasta": 1797894900000,
+   "motivo": "tendencia long con momento (fuerza 1.8 ATR)",
+   "precio_salida": 459.78208,
+   "cerrada_en": "2026-12-21T23:16:51+00:00",
+   "pnl": -126.57,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 368,
+   "simbolo": "xyz:COIN",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 98.039,
+   "nocional": 6848.03,
+   "apalancamiento": 3,
+   "margen": 2282.68,
+   "stop": 96.42855941218218,
+   "objetivo": 101.25988117563563,
+   "comision_entrada": 3.4240148625707336,
+   "abierta_en": "2026-12-21T16:48:21+00:00",
+   "revisada_hasta": 1797894900000,
+   "motivo": "tendencia long con momento (fuerza 0.1 ATR)",
+   "precio_salida": 96.42855941218218,
+   "cerrada_en": "2026-12-21T23:16:51+00:00",
+   "pnl": -119.28,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2449.4952548538377,
- "ultima_ejecucion": "2026-12-21T16:48:21+00:00",
- "ultimo_resumen": "2026-12-20",
+ "comisiones_pagadas": 2471.709127118411,
+ "ultima_ejecucion": "2026-12-21T23:16:51+00:00",
+ "ultimo_resumen": "2026-12-21",
  "pausado": false,
  "historial_patrimonio": [
   [
@@ -11323,7 +11363,11 @@
   [
    "2026-12-21T16:48:21+00:00",
    11245.52
+  ],
+  [
+   "2026-12-21T23:16:51+00:00",
+   11039.5
   ]
  ],
- "siguiente_id": 369
+ "siguiente_id": 371
 }

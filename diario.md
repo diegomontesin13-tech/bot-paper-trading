@@ -3214,3 +3214,13 @@
 - Abiertas: long xyz:SP500, long xyz:MSFT, long xyz:COIN
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, kBONK, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:EUR, xyz:SILVER, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-21 23:16 UTC · patrimonio $11.039,50 (+10.40%)
+
+- Cerrado long xyz:MSFT a 459.7821 (stop-loss): -$126,57
+- Cerrado long xyz:COIN a 96.4286 (stop-loss): -$119,28
+- Abierto short XRP 3x $9.926,80 a 0.753995 (stop 0.76238912, obj. 0.73720675)
+- Abierto long xyz:MSFT 3x $13.808,00 a 461.11 (stop 457.4211, obj. 468.4878)
+- Abiertas: long xyz:SP500, short XRP, long xyz:MSFT
+- Sin señal: ETH, SOL, HYPE, BNB, DOGE, kPEPE, kBONK, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:META, xyz:AMD, xyz:PLTR, xyz:MSTR, xyz:EUR, xyz:JPY, xyz:NATGAS
+
