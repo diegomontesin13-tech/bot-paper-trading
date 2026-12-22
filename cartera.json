@@ -1,38 +1,38 @@
 {
  "capital_inicial": 10000,
- "efectivo": 3651.218579105952,
+ "efectivo": 1778.7330761489739,
  "posiciones": [
   {
-   "id": 372,
-   "simbolo": "WIF",
-   "mercado": "memecoin",
-   "lado": "short",
-   "precio_entrada": 0.103585,
-   "nocional": 3654.26,
-   "apalancamiento": 1,
-   "margen": 3654.26,
-   "stop": 0.10669255,
-   "objetivo": 0.0973699,
-   "comision_entrada": 1.8271313098739626,
-   "abierta_en": "2026-12-22T18:00:36+00:00",
-   "revisada_hasta": 1797962436000,
-   "motivo": "tendencia short con momento (fuerza 2.5 ATR)"
+   "id": 374,
+   "simbolo": "xyz:META",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 732.24,
+   "nocional": 13420.16,
+   "apalancamiento": 3,
+   "margen": 4473.39,
+   "stop": 726.38208,
+   "objetivo": 743.95584,
+   "comision_entrada": 6.71007981590997,
+   "abierta_en": "2026-12-22T22:55:23+00:00",
+   "revisada_hasta": 1797980123000,
+   "motivo": "tendencia long con momento (fuerza 1.2 ATR)"
   },
   {
-   "id": 373,
-   "simbolo": "kBONK",
-   "mercado": "memecoin",
-   "lado": "short",
-   "precio_entrada": 0.001856,
-   "nocional": 3653.65,
-   "apalancamiento": 1,
-   "margen": 3653.65,
-   "stop": 0.00191168,
-   "objetivo": 0.00174464,
-   "comision_entrada": 1.8268263513643295,
-   "abierta_en": "2026-12-22T18:00:36+00:00",
-   "revisada_hasta": 1797962436000,
-   "motivo": "tendencia short con momento (fuerza 1.8 ATR)"
+   "id": 375,
+   "simbolo": "xyz:GOOGL",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 291.665,
+   "nocional": 13411.78,
+   "apalancamiento": 3,
+   "margen": 4470.59,
+   "stop": 289.33168,
+   "objetivo": 296.33164000000005,
+   "comision_entrada": 6.705888176062539,
+   "abierta_en": "2026-12-22T22:55:23+00:00",
+   "revisada_hasta": 1797980123000,
+   "motivo": "tendencia long con momento (fuerza 0.3 ATR)"
   }
  ],
  "predicciones": [],
@@ -7421,11 +7421,51 @@
    "cerrada_en": "2026-12-22T18:00:36+00:00",
    "pnl": -126.04,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 372,
+   "simbolo": "WIF",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.103585,
+   "nocional": 3654.26,
+   "apalancamiento": 1,
+   "margen": 3654.26,
+   "stop": 0.10669255,
+   "objetivo": 0.0973699,
+   "comision_entrada": 1.8271313098739626,
+   "abierta_en": "2026-12-22T18:00:36+00:00",
+   "revisada_hasta": 1797980100000,
+   "motivo": "tendencia short con momento (fuerza 2.5 ATR)",
+   "precio_salida": 0.10669255,
+   "cerrada_en": "2026-12-22T22:55:23+00:00",
+   "pnl": -113.34,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 373,
+   "simbolo": "kBONK",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.001856,
+   "nocional": 3653.65,
+   "apalancamiento": 1,
+   "margen": 3653.65,
+   "stop": 0.00191168,
+   "objetivo": 0.00174464,
+   "comision_entrada": 1.8268263513643295,
+   "abierta_en": "2026-12-22T18:00:36+00:00",
+   "revisada_hasta": 1797979800000,
+   "motivo": "tendencia short con momento (fuerza 1.8 ATR)",
+   "precio_salida": 0.00191168,
+   "cerrada_en": "2026-12-22T22:55:23+00:00",
+   "pnl": -113.32,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2505.4409569428026,
- "ultima_ejecucion": "2026-12-22T18:00:36+00:00",
- "ultimo_resumen": "2026-12-21",
+ "comisiones_pagadas": 2522.620498584775,
+ "ultima_ejecucion": "2026-12-22T22:55:23+00:00",
+ "ultimo_resumen": "2026-12-22",
  "pausado": false,
  "historial_patrimonio": [
   [
@@ -11443,7 +11483,11 @@
   [
    "2026-12-22T18:00:36+00:00",
    10959.13
+  ],
+  [
+   "2026-12-22T22:55:23+00:00",
+   10722.71
   ]
  ],
- "siguiente_id": 374
+ "siguiente_id": 376
 }

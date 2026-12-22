@@ -3244,3 +3244,13 @@
 - Abiertas: short WIF, short kBONK
 - Sin señal: HYPE, DOGE, kPEPE, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:GOOGL, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:JPY, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-22 22:55 UTC · patrimonio $10.722,71 (+7.23%)
+
+- Cerrado short WIF a 0.10669255 (stop-loss): -$113,34
+- Cerrado short kBONK a 0.00191168 (stop-loss): -$113,32
+- Abierto long xyz:META 3x $13.420,16 a 732.24 (stop 726.3821, obj. 743.9558)
+- Abierto long xyz:GOOGL 3x $13.411,78 a 291.665 (stop 289.3317, obj. 296.3316)
+- Abiertas: long xyz:META, long xyz:GOOGL
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, kBONK, WIF, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
