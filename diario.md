@@ -3225,3 +3225,12 @@
 - Sin señal: ETH, SOL, HYPE, BNB, DOGE, kPEPE, kBONK, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:META, xyz:AMD, xyz:PLTR, xyz:MSTR, xyz:EUR, xyz:JPY, xyz:NATGAS
 
 - 2026-12-22 03:57 UTC · sin operaciones · patrimonio $11.008,48 (+10.08%)
+
+## 2026-12-22 11:18 UTC · patrimonio $11.201,38 (+12.01%)
+
+- Cerrado long xyz:SP500 a 7321.55 (tendencia rota): +$4,63
+- Cerrado short XRP a 0.73720675 (objetivo): +$211,21
+- Abierto long xyz:AAPL 3x $14.010,48 a 344.275 (stop 341.5208, obj. 349.7834)
+- Abiertas: long xyz:MSFT, long xyz:AAPL
+- Sin señal: BTC, ETH, SOL, HYPE, BNB, DOGE, kPEPE, WIF, TRUMP, xyz:NVDA, xyz:TSLA, xyz:GOOGL, xyz:AMD, xyz:PLTR, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:EUR, xyz:NATGAS, xyz:COPPER
+
