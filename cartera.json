@@ -1,38 +1,38 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1926.303665323776,
+ "efectivo": 3651.218579105952,
  "posiciones": [
   {
-   "id": 370,
-   "simbolo": "xyz:MSFT",
-   "mercado": "accion",
-   "lado": "long",
-   "precio_entrada": 461.11,
-   "nocional": 13808.0,
-   "apalancamiento": 3,
-   "margen": 4602.67,
-   "stop": 457.42112000000003,
-   "objetivo": 468.48776000000004,
-   "comision_entrada": 6.9040018713743905,
-   "abierta_en": "2026-12-21T23:16:51+00:00",
-   "revisada_hasta": 1797938100000,
-   "motivo": "tendencia long con momento (fuerza 1.5 ATR)"
+   "id": 372,
+   "simbolo": "WIF",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.103585,
+   "nocional": 3654.26,
+   "apalancamiento": 1,
+   "margen": 3654.26,
+   "stop": 0.10669255,
+   "objetivo": 0.0973699,
+   "comision_entrada": 1.8271313098739626,
+   "abierta_en": "2026-12-22T18:00:36+00:00",
+   "revisada_hasta": 1797962436000,
+   "motivo": "tendencia short con momento (fuerza 2.5 ATR)"
   },
   {
-   "id": 371,
-   "simbolo": "xyz:AAPL",
-   "mercado": "accion",
-   "lado": "long",
-   "precio_entrada": 344.275,
-   "nocional": 14010.48,
-   "apalancamiento": 3,
-   "margen": 4670.16,
-   "stop": 341.52079999999995,
-   "objetivo": 349.7834,
-   "comision_entrada": 7.005240847608459,
-   "abierta_en": "2026-12-22T11:18:32+00:00",
-   "revisada_hasta": 1797938312000,
-   "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
+   "id": 373,
+   "simbolo": "kBONK",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.001856,
+   "nocional": 3653.65,
+   "apalancamiento": 1,
+   "margen": 3653.65,
+   "stop": 0.00191168,
+   "objetivo": 0.00174464,
+   "comision_entrada": 1.8268263513643295,
+   "abierta_en": "2026-12-22T18:00:36+00:00",
+   "revisada_hasta": 1797962436000,
+   "motivo": "tendencia short con momento (fuerza 1.8 ATR)"
   }
  ],
  "predicciones": [],
@@ -7381,10 +7381,50 @@
    "cerrada_en": "2026-12-22T11:18:32+00:00",
    "pnl": 211.21,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 370,
+   "simbolo": "xyz:MSFT",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 461.11,
+   "nocional": 13808.0,
+   "apalancamiento": 3,
+   "margen": 4602.67,
+   "stop": 457.42112000000003,
+   "objetivo": 468.48776000000004,
+   "comision_entrada": 6.9040018713743905,
+   "abierta_en": "2026-12-21T23:16:51+00:00",
+   "revisada_hasta": 1797962400000,
+   "motivo": "tendencia long con momento (fuerza 1.5 ATR)",
+   "precio_salida": 457.42112000000003,
+   "cerrada_en": "2026-12-22T18:00:36+00:00",
+   "pnl": -124.22,
+   "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 371,
+   "simbolo": "xyz:AAPL",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 344.275,
+   "nocional": 14010.48,
+   "apalancamiento": 3,
+   "margen": 4670.16,
+   "stop": 341.52079999999995,
+   "objetivo": 349.7834,
+   "comision_entrada": 7.005240847608459,
+   "abierta_en": "2026-12-22T11:18:32+00:00",
+   "revisada_hasta": 1797962400000,
+   "motivo": "tendencia long con momento (fuerza 2.3 ATR)",
+   "precio_salida": 341.52079999999995,
+   "cerrada_en": "2026-12-22T18:00:36+00:00",
+   "pnl": -126.04,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2487.989033201565,
- "ultima_ejecucion": "2026-12-22T11:18:32+00:00",
+ "comisiones_pagadas": 2505.4409569428026,
+ "ultima_ejecucion": "2026-12-22T18:00:36+00:00",
  "ultimo_resumen": "2026-12-21",
  "pausado": false,
  "historial_patrimonio": [
@@ -11399,7 +11439,11 @@
   [
    "2026-12-22T11:18:32+00:00",
    11201.38
+  ],
+  [
+   "2026-12-22T18:00:36+00:00",
+   10959.13
   ]
  ],
- "siguiente_id": 372
+ "siguiente_id": 374
 }

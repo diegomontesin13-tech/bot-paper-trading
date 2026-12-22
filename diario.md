@@ -3234,3 +3234,13 @@
 - Abiertas: long xyz:MSFT, long xyz:AAPL
 - Sin señal: BTC, ETH, SOL, HYPE, BNB, DOGE, kPEPE, WIF, TRUMP, xyz:NVDA, xyz:TSLA, xyz:GOOGL, xyz:AMD, xyz:PLTR, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:EUR, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-22 18:00 UTC · patrimonio $10.959,13 (+9.59%)
+
+- Cerrado long xyz:MSFT a 457.4211 (stop-loss): -$124,22
+- Cerrado long xyz:AAPL a 341.5208 (stop-loss): -$126,04
+- Abierto short WIF 1x $3.654,26 a 0.103585 (stop 0.10669255, obj. 0.0973699)
+- Abierto short kBONK 1x $3.653,65 a 0.001856 (stop 0.00191168, obj. 0.00174464)
+- Abiertas: short WIF, short kBONK
+- Sin señal: HYPE, DOGE, kPEPE, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:GOOGL, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:JPY, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
