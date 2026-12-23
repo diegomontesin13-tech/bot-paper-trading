@@ -3261,3 +3261,11 @@
 - Abiertas: long xyz:META, long xyz:GOOGL, long xyz:CL
 - Sin señal: SOL, HYPE, XRP, BNB, kPEPE, kSHIB, kBONK, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:PLTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-23 10:16 UTC · patrimonio $10.681,43 (+6.81%)
+
+- Cerrado long xyz:CL a 83.4419 (stop-loss): -$44,20
+- Abierto long xyz:MSTR 3x $4.223,68 a 62.198 (stop 60.6247, obj. 65.3445)
+- Abiertas: long xyz:META, long xyz:GOOGL, long xyz:MSTR
+- Sin señal: XRP, kBONK, WIF, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:COPPER
+

@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 71.50551304346232,
+ "efectivo": 324.5217518806903,
  "posiciones": [
   {
    "id": 374,
@@ -15,7 +15,7 @@
    "objetivo": 743.95584,
    "comision_entrada": 6.71007981590997,
    "abierta_en": "2026-12-22T22:55:23+00:00",
-   "revisada_hasta": 1797995400000,
+   "revisada_hasta": 1798020600000,
    "motivo": "tendencia long con momento (fuerza 1.2 ATR)"
   },
   {
@@ -31,24 +31,24 @@
    "objetivo": 296.33164000000005,
    "comision_entrada": 6.705888176062539,
    "abierta_en": "2026-12-22T22:55:23+00:00",
-   "revisada_hasta": 1797995400000,
+   "revisada_hasta": 1798020900000,
    "motivo": "tendencia long con momento (fuerza 0.3 ATR)"
   },
   {
-   "id": 376,
-   "simbolo": "xyz:CL",
-   "mercado": "materia_prima",
+   "id": 377,
+   "simbolo": "xyz:MSTR",
+   "mercado": "accion",
    "lado": "long",
-   "precio_entrada": 84.085,
-   "nocional": 5114.01,
+   "precio_entrada": 62.198,
+   "nocional": 4223.68,
    "apalancamiento": 3,
-   "margen": 1704.67,
-   "stop": 83.4419490850488,
-   "objetivo": 85.37110182990237,
-   "comision_entrada": 2.5570058359044108,
-   "abierta_en": "2026-12-23T03:14:47+00:00",
-   "revisada_hasta": 1797995687000,
-   "motivo": "tendencia long con momento (fuerza 2.4 ATR)"
+   "margen": 1407.89,
+   "stop": 60.624739443058054,
+   "objetivo": 65.3445211138839,
+   "comision_entrada": 2.1118416247920795,
+   "abierta_en": "2026-12-23T10:16:06+00:00",
+   "revisada_hasta": 1798020966000,
+   "motivo": "tendencia long con momento (fuerza 0.9 ATR)"
   }
  ],
  "predicciones": [],
@@ -7477,10 +7477,30 @@
    "cerrada_en": "2026-12-22T22:55:23+00:00",
    "pnl": -113.32,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 376,
+   "simbolo": "xyz:CL",
+   "mercado": "materia_prima",
+   "lado": "long",
+   "precio_entrada": 84.085,
+   "nocional": 5114.01,
+   "apalancamiento": 3,
+   "margen": 1704.67,
+   "stop": 83.4419490850488,
+   "objetivo": 85.37110182990237,
+   "comision_entrada": 2.5570058359044108,
+   "abierta_en": "2026-12-23T03:14:47+00:00",
+   "revisada_hasta": 1798020900000,
+   "motivo": "tendencia long con momento (fuerza 2.4 ATR)",
+   "precio_salida": 83.4419490850488,
+   "cerrada_en": "2026-12-23T10:16:06+00:00",
+   "pnl": -44.2,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2525.1775044206793,
- "ultima_ejecucion": "2026-12-23T03:14:47+00:00",
+ "comisiones_pagadas": 2529.8267960189532,
+ "ultima_ejecucion": "2026-12-23T10:16:06+00:00",
  "ultimo_resumen": "2026-12-22",
  "pausado": false,
  "historial_patrimonio": [
@@ -11507,7 +11527,11 @@
   [
    "2026-12-23T03:14:47+00:00",
    10646.09
+  ],
+  [
+   "2026-12-23T10:16:06+00:00",
+   10681.43
   ]
  ],
- "siguiente_id": 377
+ "siguiente_id": 378
 }
