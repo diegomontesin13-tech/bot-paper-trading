@@ -3280,3 +3280,12 @@
 - Abiertas: short xyz:EUR, short kPEPE
 - Sin señal: BTC, ETH, SOL, XRP, BNB, DOGE, WIF, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:XYZ100, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-23 22:06 UTC · patrimonio $10.275,26 (+2.75%)
+
+- Cerrado short kPEPE a 0.003909 (tendencia rota): -$45,37
+- Abierto long BTC 3x $7.428,19 a 47165.5 (stop 46512.68, obj. 48471.14)
+- Abierto long xyz:PLTR 3x $4.793,62 a 207.535 (stop 205.8087, obj. 210.9876)
+- Abiertas: short xyz:EUR, long BTC, long xyz:PLTR
+- Sin señal: XRP, kPEPE, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:META, xyz:AMD, xyz:SP500, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:COPPER
+

@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 681.3769090248688,
+ "efectivo": 1.0929035200306316,
  "posiciones": [
   {
    "id": 378,
@@ -15,24 +15,40 @@
    "objetivo": 1.0633794,
    "comision_entrada": 9.305580377012502,
    "abierta_en": "2026-12-23T17:23:56+00:00",
-   "revisada_hasta": 1798046636000,
+   "revisada_hasta": 1798063500000,
    "motivo": "tendencia short con momento (fuerza 0.7 ATR)"
   },
   {
-   "id": 379,
-   "simbolo": "kPEPE",
-   "mercado": "memecoin",
-   "lado": "short",
-   "precio_entrada": 0.003862,
-   "nocional": 3443.41,
-   "apalancamiento": 1,
-   "margen": 3443.41,
-   "stop": 0.00397786,
-   "objetivo": 0.0036302799999999996,
-   "comision_entrada": 1.7217046534195724,
-   "abierta_en": "2026-12-23T17:23:56+00:00",
-   "revisada_hasta": 1798046636000,
-   "motivo": "tendencia short con momento (fuerza 0.7 ATR)"
+   "id": 380,
+   "simbolo": "BTC",
+   "mercado": "cripto",
+   "lado": "long",
+   "precio_entrada": 47165.5,
+   "nocional": 7428.19,
+   "apalancamiento": 3,
+   "margen": 2476.06,
+   "stop": 46512.68116780732,
+   "objetivo": 48471.137664385365,
+   "comision_entrada": 3.7140936330119487,
+   "abierta_en": "2026-12-23T22:06:21+00:00",
+   "revisada_hasta": 1798063581000,
+   "motivo": "tendencia long con momento (fuerza 0.9 ATR)"
+  },
+  {
+   "id": 381,
+   "simbolo": "xyz:PLTR",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 207.535,
+   "nocional": 4793.62,
+   "apalancamiento": 3,
+   "margen": 1597.87,
+   "stop": 205.8086895467717,
+   "objetivo": 210.98762090645658,
+   "comision_entrada": 2.3968083081265834,
+   "abierta_en": "2026-12-23T22:06:21+00:00",
+   "revisada_hasta": 1798063581000,
+   "motivo": "tendencia long con momento (fuerza 0.7 ATR)"
   }
  ],
  "predicciones": [],
@@ -7541,11 +7557,31 @@
    "cerrada_en": "2026-12-23T17:23:56+00:00",
    "pnl": -111.01,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 379,
+   "simbolo": "kPEPE",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.003862,
+   "nocional": 3443.41,
+   "apalancamiento": 1,
+   "margen": 3443.41,
+   "stop": 0.00397786,
+   "objetivo": 0.0036302799999999996,
+   "comision_entrada": 1.7217046534195724,
+   "abierta_en": "2026-12-23T17:23:56+00:00",
+   "revisada_hasta": 1798063500000,
+   "motivo": "tendencia short con momento (fuerza 0.7 ATR)",
+   "precio_salida": 0.003909,
+   "cerrada_en": "2026-12-23T22:06:21+00:00",
+   "pnl": -45.37,
+   "razon_cierre": "tendencia rota"
   }
  ],
- "comisiones_pagadas": 2556.221145581829,
- "ultima_ejecucion": "2026-12-23T17:23:56+00:00",
- "ultimo_resumen": "2026-12-22",
+ "comisiones_pagadas": 2564.0747054320823,
+ "ultima_ejecucion": "2026-12-23T22:06:21+00:00",
+ "ultimo_resumen": "2026-12-23",
  "pausado": false,
  "historial_patrimonio": [
   [
@@ -11579,7 +11615,11 @@
   [
    "2026-12-23T17:23:56+00:00",
    10328.51
+  ],
+  [
+   "2026-12-23T22:06:21+00:00",
+   10275.26
   ]
  ],
- "siguiente_id": 380
+ "siguiente_id": 382
 }
