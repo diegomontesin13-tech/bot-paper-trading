@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 8.630666159493785,
+ "efectivo": 518.4982181921646,
  "posiciones": [
-  {
-   "id": 380,
-   "simbolo": "BTC",
-   "mercado": "cripto",
-   "lado": "long",
-   "precio_entrada": 47165.5,
-   "nocional": 7428.19,
-   "apalancamiento": 3,
-   "margen": 2476.06,
-   "stop": 46512.68116780732,
-   "objetivo": 48471.137664385365,
-   "comision_entrada": 3.7140936330119487,
-   "abierta_en": "2026-12-23T22:06:21+00:00",
-   "revisada_hasta": 1798103400000,
-   "motivo": "tendencia long con momento (fuerza 0.9 ATR)"
-  },
   {
    "id": 381,
    "simbolo": "xyz:PLTR",
@@ -31,7 +15,7 @@
    "objetivo": 210.98762090645658,
    "comision_entrada": 2.3968083081265834,
    "abierta_en": "2026-12-23T22:06:21+00:00",
-   "revisada_hasta": 1798103100000,
+   "revisada_hasta": 1798129800000,
    "motivo": "tendencia long con momento (fuerza 0.7 ATR)"
   },
   {
@@ -47,7 +31,7 @@
    "objetivo": 277.77948,
    "comision_entrada": 6.391073655380719,
    "abierta_en": "2026-12-24T02:27:38+00:00",
-   "revisada_hasta": 1798103400000,
+   "revisada_hasta": 1798129800000,
    "motivo": "tendencia long con momento (fuerza 1.4 ATR)"
   },
   {
@@ -63,7 +47,23 @@
    "objetivo": 7449.3055,
    "comision_entrada": 2.827016507049937,
    "abierta_en": "2026-12-24T02:27:38+00:00",
-   "revisada_hasta": 1798103400000,
+   "revisada_hasta": 1798129800000,
+   "motivo": "tendencia long con momento (fuerza 1.3 ATR)"
+  },
+  {
+   "id": 384,
+   "simbolo": "HYPE",
+   "mercado": "cripto",
+   "lado": "long",
+   "precio_entrada": 69.3325,
+   "nocional": 6494.27,
+   "apalancamiento": 3,
+   "margen": 2164.76,
+   "stop": 68.21084248050752,
+   "objetivo": 71.57581503898493,
+   "comision_entrada": 3.2471338831435506,
+   "abierta_en": "2026-12-24T16:34:26+00:00",
+   "revisada_hasta": 1798130066000,
    "motivo": "tendencia long con momento (fuerza 1.3 ATR)"
   }
  ],
@@ -7613,10 +7613,30 @@
    "cerrada_en": "2026-12-24T02:27:38+00:00",
    "pnl": -50.88,
    "razon_cierre": "tendencia rota"
+  },
+  {
+   "id": 380,
+   "simbolo": "BTC",
+   "mercado": "cripto",
+   "lado": "long",
+   "precio_entrada": 47165.5,
+   "nocional": 7428.19,
+   "apalancamiento": 3,
+   "margen": 2476.06,
+   "stop": 46512.68116780732,
+   "objetivo": 48471.137664385365,
+   "comision_entrada": 3.7140936330119487,
+   "abierta_en": "2026-12-23T22:06:21+00:00",
+   "revisada_hasta": 1798129800000,
+   "motivo": "tendencia long con momento (fuerza 0.9 ATR)",
+   "precio_salida": 48471.137664385365,
+   "cerrada_en": "2026-12-24T16:34:26+00:00",
+   "pnl": 198.1,
+   "razon_cierre": "objetivo"
   }
  ],
- "comisiones_pagadas": 2582.6145000950514,
- "ultima_ejecucion": "2026-12-24T09:13:53+00:00",
+ "comisiones_pagadas": 2589.6785427365803,
+ "ultima_ejecucion": "2026-12-24T16:34:26+00:00",
  "ultimo_resumen": "2026-12-23",
  "pausado": false,
  "historial_patrimonio": [
@@ -11663,7 +11683,11 @@
   [
    "2026-12-24T09:13:53+00:00",
    10405.78
+  ],
+  [
+   "2026-12-24T16:34:26+00:00",
+   10503.15
   ]
  ],
- "siguiente_id": 384
+ "siguiente_id": 385
 }

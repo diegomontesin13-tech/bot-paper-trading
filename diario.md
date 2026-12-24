@@ -3299,3 +3299,11 @@
 - Sin señal: XRP, kPEPE, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:META, xyz:GOOGL, xyz:AMD, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
 - 2026-12-24 09:13 UTC · sin operaciones · patrimonio $10.405,78 (+4.06%)
+
+## 2026-12-24 16:34 UTC · patrimonio $10.503,15 (+5.03%)
+
+- Cerrado long BTC a 48471.14 (objetivo): +$198,10
+- Abierto long HYPE 3x $6.494,27 a 69.3325 (stop 68.2108, obj. 71.5758)
+- Abiertas: long xyz:PLTR, long xyz:AMZN, long xyz:SP500, long HYPE
+- Sin señal: BTC, ETH, SOL, XRP, BNB, kPEPE, kBONK, WIF, PENGU, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:GOOGL, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:EUR, xyz:GOLD, xyz:SILVER
+
