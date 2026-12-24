@@ -3307,3 +3307,11 @@
 - Abiertas: long xyz:PLTR, long xyz:AMZN, long xyz:SP500, long HYPE
 - Sin señal: BTC, ETH, SOL, XRP, BNB, kPEPE, kBONK, WIF, PENGU, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:GOOGL, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JP225, xyz:EUR, xyz:GOLD, xyz:SILVER
 
+
+## 2026-12-24 21:26 UTC · patrimonio $10.359,72 (+3.60%)
+
+- Cerrado long HYPE a 68.2108 (stop-loss): -$111,51
+- Abierto long BTC 3x $7.094,46 a 48479.5 (stop 47771.33, obj. 49895.83)
+- Abiertas: long xyz:PLTR, long xyz:AMZN, long xyz:SP500, long BTC
+- Sin señal: ETH, SOL, BNB, DOGE, kSHIB, kBONK, WIF, PENGU, FARTCOIN, TRUMP, xyz:TSLA, xyz:AMZN, xyz:PLTR, xyz:SP500, xyz:JP225, xyz:GOLD
+
