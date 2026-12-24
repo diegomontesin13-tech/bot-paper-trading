@@ -3289,3 +3289,12 @@
 - Abiertas: short xyz:EUR, long BTC, long xyz:PLTR
 - Sin señal: XRP, kPEPE, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:META, xyz:AMD, xyz:SP500, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:COPPER
 
+
+## 2026-12-24 02:27 UTC · patrimonio $10.216,51 (+2.17%)
+
+- Cerrado short xyz:EUR a 1.0695 (tendencia rota): -$50,88
+- Abierto long xyz:AMZN 3x $12.782,15 a 273.405 (stop 271.2178, obj. 277.7795)
+- Abierto long xyz:SP500 3x $5.654,03 a 7375.55 (stop 7338.67, obj. 7449.31)
+- Abiertas: long BTC, long xyz:PLTR, long xyz:AMZN, long xyz:SP500
+- Sin señal: XRP, kPEPE, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:META, xyz:GOOGL, xyz:AMD, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
