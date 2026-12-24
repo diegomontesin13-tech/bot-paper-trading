@@ -3298,3 +3298,4 @@
 - Abiertas: long BTC, long xyz:PLTR, long xyz:AMZN, long xyz:SP500
 - Sin señal: XRP, kPEPE, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:META, xyz:GOOGL, xyz:AMD, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+- 2026-12-24 09:13 UTC · sin operaciones · patrimonio $10.405,78 (+4.06%)
