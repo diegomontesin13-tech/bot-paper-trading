@@ -3315,3 +3315,4 @@
 - Abiertas: long xyz:PLTR, long xyz:AMZN, long xyz:SP500, long BTC
 - Sin señal: ETH, SOL, BNB, DOGE, kSHIB, kBONK, WIF, PENGU, FARTCOIN, TRUMP, xyz:TSLA, xyz:AMZN, xyz:PLTR, xyz:SP500, xyz:JP225, xyz:GOLD
 
+- 2026-12-25 01:40 UTC · sin operaciones · patrimonio $10.510,71 (+5.11%)
