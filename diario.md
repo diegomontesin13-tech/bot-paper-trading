@@ -3316,3 +3316,11 @@
 - Sin señal: ETH, SOL, BNB, DOGE, kSHIB, kBONK, WIF, PENGU, FARTCOIN, TRUMP, xyz:TSLA, xyz:AMZN, xyz:PLTR, xyz:SP500, xyz:JP225, xyz:GOLD
 
 - 2026-12-25 01:40 UTC · sin operaciones · patrimonio $10.510,71 (+5.11%)
+
+## 2026-12-25 08:09 UTC · patrimonio $10.536,59 (+5.37%)
+
+- Cerrado long BTC a 49895.83 (objetivo): +$200,07
+- Abierto long XRP 3x $7.720,72 a 0.819615 (stop 0.80842548, obj. 0.84199405)
+- Abiertas: long xyz:PLTR, long xyz:AMZN, long xyz:SP500, long XRP
+- Sin señal: BTC, kPEPE, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:MSTR, xyz:XYZ100, xyz:JPY, xyz:BRENTOIL
+

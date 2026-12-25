@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 206.6332139973124,
+ "efectivo": 197.63423923339133,
  "posiciones": [
   {
    "id": 381,
@@ -15,7 +15,7 @@
    "objetivo": 210.98762090645658,
    "comision_entrada": 2.3968083081265834,
    "abierta_en": "2026-12-23T22:06:21+00:00",
-   "revisada_hasta": 1798162500000,
+   "revisada_hasta": 1798185300000,
    "motivo": "tendencia long con momento (fuerza 0.7 ATR)"
   },
   {
@@ -31,7 +31,7 @@
    "objetivo": 277.77948,
    "comision_entrada": 6.391073655380719,
    "abierta_en": "2026-12-24T02:27:38+00:00",
-   "revisada_hasta": 1798162800000,
+   "revisada_hasta": 1798185900000,
    "motivo": "tendencia long con momento (fuerza 1.4 ATR)"
   },
   {
@@ -47,24 +47,24 @@
    "objetivo": 7449.3055,
    "comision_entrada": 2.827016507049937,
    "abierta_en": "2026-12-24T02:27:38+00:00",
-   "revisada_hasta": 1798162800000,
+   "revisada_hasta": 1798185900000,
    "motivo": "tendencia long con momento (fuerza 1.3 ATR)"
   },
   {
-   "id": 385,
-   "simbolo": "BTC",
+   "id": 386,
+   "simbolo": "XRP",
    "mercado": "cripto",
    "lado": "long",
-   "precio_entrada": 48479.5,
-   "nocional": 7094.46,
+   "precio_entrada": 0.819615,
+   "nocional": 7720.72,
    "apalancamiento": 3,
-   "margen": 2364.82,
-   "stop": 47771.33338993694,
-   "objetivo": 49895.83322012612,
-   "comision_entrada": 3.547228823448431,
-   "abierta_en": "2026-12-24T21:26:48+00:00",
-   "revisada_hasta": 1798162800000,
-   "motivo": "tendencia long con momento (fuerza 1.6 ATR)"
+   "margen": 2573.57,
+   "stop": 0.8084254770382822,
+   "objetivo": 0.8419940459234356,
+   "comision_entrada": 3.8603596178803943,
+   "abierta_en": "2026-12-25T08:09:25+00:00",
+   "revisada_hasta": 1798186165000,
+   "motivo": "tendencia long con momento (fuerza 1.9 ATR)"
   }
  ],
  "predicciones": [],
@@ -7653,10 +7653,30 @@
    "cerrada_en": "2026-12-24T21:26:48+00:00",
    "pnl": -111.51,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 385,
+   "simbolo": "BTC",
+   "mercado": "cripto",
+   "lado": "long",
+   "precio_entrada": 48479.5,
+   "nocional": 7094.46,
+   "apalancamiento": 3,
+   "margen": 2364.82,
+   "stop": 47771.33338993694,
+   "objetivo": 49895.83322012612,
+   "comision_entrada": 3.547228823448431,
+   "abierta_en": "2026-12-24T21:26:48+00:00",
+   "revisada_hasta": 1798185900000,
+   "motivo": "tendencia long con momento (fuerza 1.6 ATR)",
+   "precio_salida": 49895.83322012612,
+   "cerrada_en": "2026-12-25T08:09:25+00:00",
+   "pnl": 200.07,
+   "razon_cierre": "objetivo"
   }
  ],
- "comisiones_pagadas": 2596.42037458167,
- "ultima_ejecucion": "2026-12-25T01:40:39+00:00",
+ "comisiones_pagadas": 2603.9315968626024,
+ "ultima_ejecucion": "2026-12-25T08:09:25+00:00",
  "ultimo_resumen": "2026-12-24",
  "pausado": false,
  "historial_patrimonio": [
@@ -11715,7 +11735,11 @@
   [
    "2026-12-25T01:40:39+00:00",
    10510.71
+  ],
+  [
+   "2026-12-25T08:09:25+00:00",
+   10536.59
   ]
  ],
- "siguiente_id": 386
+ "siguiente_id": 387
 }
