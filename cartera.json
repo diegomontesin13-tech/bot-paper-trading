@@ -1,39 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 197.63423923339133,
+ "efectivo": 2700.6413297876725,
  "posiciones": [
-  {
-   "id": 381,
-   "simbolo": "xyz:PLTR",
-   "mercado": "accion",
-   "lado": "long",
-   "precio_entrada": 207.535,
-   "nocional": 4793.62,
-   "apalancamiento": 3,
-   "margen": 1597.87,
-   "stop": 205.8086895467717,
-   "objetivo": 210.98762090645658,
-   "comision_entrada": 2.3968083081265834,
-   "abierta_en": "2026-12-23T22:06:21+00:00",
-   "revisada_hasta": 1798185300000,
-   "motivo": "tendencia long con momento (fuerza 0.7 ATR)"
-  },
-  {
-   "id": 382,
-   "simbolo": "xyz:AMZN",
-   "mercado": "accion",
-   "lado": "long",
-   "precio_entrada": 273.405,
-   "nocional": 12782.15,
-   "apalancamiento": 3,
-   "margen": 4260.72,
-   "stop": 271.21776,
-   "objetivo": 277.77948,
-   "comision_entrada": 6.391073655380719,
-   "abierta_en": "2026-12-24T02:27:38+00:00",
-   "revisada_hasta": 1798185900000,
-   "motivo": "tendencia long con momento (fuerza 1.4 ATR)"
-  },
   {
    "id": 383,
    "simbolo": "xyz:SP500",
@@ -47,24 +15,24 @@
    "objetivo": 7449.3055,
    "comision_entrada": 2.827016507049937,
    "abierta_en": "2026-12-24T02:27:38+00:00",
-   "revisada_hasta": 1798185900000,
+   "revisada_hasta": 1798213500000,
    "motivo": "tendencia long con momento (fuerza 1.3 ATR)"
   },
   {
-   "id": 386,
-   "simbolo": "XRP",
-   "mercado": "cripto",
+   "id": 387,
+   "simbolo": "xyz:GOLD",
+   "mercado": "materia_prima",
    "lado": "long",
-   "precio_entrada": 0.819615,
-   "nocional": 7720.72,
+   "precio_entrada": 3644.15,
+   "nocional": 17296.38,
    "apalancamiento": 3,
-   "margen": 2573.57,
-   "stop": 0.8084254770382822,
-   "objetivo": 0.8419940459234356,
-   "comision_entrada": 3.8603596178803943,
-   "abierta_en": "2026-12-25T08:09:25+00:00",
-   "revisada_hasta": 1798186165000,
-   "motivo": "tendencia long con momento (fuerza 1.9 ATR)"
+   "margen": 5765.46,
+   "stop": 3622.2851,
+   "objetivo": 3687.8798,
+   "comision_entrada": 8.648189442030077,
+   "abierta_en": "2026-12-25T15:46:37+00:00",
+   "revisada_hasta": 1798213597000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
   }
  ],
  "predicciones": [],
@@ -7673,10 +7641,70 @@
    "cerrada_en": "2026-12-25T08:09:25+00:00",
    "pnl": 200.07,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 381,
+   "simbolo": "xyz:PLTR",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 207.535,
+   "nocional": 4793.62,
+   "apalancamiento": 3,
+   "margen": 1597.87,
+   "stop": 205.8086895467717,
+   "objetivo": 210.98762090645658,
+   "comision_entrada": 2.3968083081265834,
+   "abierta_en": "2026-12-23T22:06:21+00:00",
+   "revisada_hasta": 1798213500000,
+   "motivo": "tendencia long con momento (fuerza 0.7 ATR)",
+   "precio_salida": 206.74,
+   "cerrada_en": "2026-12-25T15:46:37+00:00",
+   "pnl": -23.15,
+   "razon_cierre": "tendencia rota"
+  },
+  {
+   "id": 382,
+   "simbolo": "xyz:AMZN",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 273.405,
+   "nocional": 12782.15,
+   "apalancamiento": 3,
+   "margen": 4260.72,
+   "stop": 271.21776,
+   "objetivo": 277.77948,
+   "comision_entrada": 6.391073655380719,
+   "abierta_en": "2026-12-24T02:27:38+00:00",
+   "revisada_hasta": 1798213500000,
+   "motivo": "tendencia long con momento (fuerza 1.4 ATR)",
+   "precio_salida": 273.005,
+   "cerrada_en": "2026-12-25T15:46:37+00:00",
+   "pnl": -31.47,
+   "razon_cierre": "tendencia rota"
+  },
+  {
+   "id": 386,
+   "simbolo": "XRP",
+   "mercado": "cripto",
+   "lado": "long",
+   "precio_entrada": 0.819615,
+   "nocional": 7720.72,
+   "apalancamiento": 3,
+   "margen": 2573.57,
+   "stop": 0.8084254770382822,
+   "objetivo": 0.8419940459234356,
+   "comision_entrada": 3.8603596178803943,
+   "abierta_en": "2026-12-25T08:09:25+00:00",
+   "revisada_hasta": 1798213500000,
+   "motivo": "tendencia long con momento (fuerza 1.9 ATR)",
+   "precio_salida": 0.8084254770382822,
+   "cerrada_en": "2026-12-25T15:46:37+00:00",
+   "pnl": -113.07,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2603.9315968626024,
- "ultima_ejecucion": "2026-12-25T08:09:25+00:00",
+ "comisiones_pagadas": 2625.1567972641205,
+ "ultima_ejecucion": "2026-12-25T15:46:37+00:00",
  "ultimo_resumen": "2026-12-24",
  "pausado": false,
  "historial_patrimonio": [
@@ -11739,7 +11767,11 @@
   [
    "2026-12-25T08:09:25+00:00",
    10536.59
+  ],
+  [
+   "2026-12-25T15:46:37+00:00",
+   10369.18
   ]
  ],
- "siguiente_id": 387
+ "siguiente_id": 388
 }

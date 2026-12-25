@@ -3324,3 +3324,13 @@
 - Abiertas: long xyz:PLTR, long xyz:AMZN, long xyz:SP500, long XRP
 - Sin señal: BTC, kPEPE, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:MSTR, xyz:XYZ100, xyz:JPY, xyz:BRENTOIL
 
+
+## 2026-12-25 15:46 UTC · patrimonio $10.369,18 (+3.69%)
+
+- Cerrado long xyz:PLTR a 206.74 (tendencia rota): -$23,15
+- Cerrado long xyz:AMZN a 273.005 (tendencia rota): -$31,47
+- Cerrado long XRP a 0.80842548 (stop-loss): -$113,07
+- Abierto long xyz:GOLD 3x $17.296,38 a 3644.15 (stop 3622.29, obj. 3687.88)
+- Abiertas: long xyz:SP500, long xyz:GOLD
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:JPY, xyz:CL, xyz:BRENTOIL
+
