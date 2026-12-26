@@ -3344,3 +3344,4 @@
 - Abiertas: long xyz:GOLD, long xyz:SILVER
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, WIF, FARTCOIN, TRUMP, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JPY, xyz:CL, xyz:COPPER
 
+- 2026-12-26 14:14 UTC · sin operaciones · patrimonio $10.362,37 (+3.62%)
