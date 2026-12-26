@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 2700.6413297876725,
+ "efectivo": 1.1835811865339565,
  "posiciones": [
-  {
-   "id": 383,
-   "simbolo": "xyz:SP500",
-   "mercado": "indice",
-   "lado": "long",
-   "precio_entrada": 7375.55,
-   "nocional": 5654.03,
-   "apalancamiento": 3,
-   "margen": 1884.68,
-   "stop": 7338.6722500000005,
-   "objetivo": 7449.3055,
-   "comision_entrada": 2.827016507049937,
-   "abierta_en": "2026-12-24T02:27:38+00:00",
-   "revisada_hasta": 1798246800000,
-   "motivo": "tendencia long con momento (fuerza 1.3 ATR)"
-  },
   {
    "id": 387,
    "simbolo": "xyz:GOLD",
@@ -31,8 +15,24 @@
    "objetivo": 3687.8798,
    "comision_entrada": 8.648189442030077,
    "abierta_en": "2026-12-25T15:46:37+00:00",
-   "revisada_hasta": 1798246800000,
+   "revisada_hasta": 1798268700000,
    "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
+  },
+  {
+   "id": 388,
+   "simbolo": "xyz:SILVER",
+   "mercado": "materia_prima",
+   "lado": "long",
+   "precio_entrada": 42.6955,
+   "nocional": 13770.4,
+   "apalancamiento": 3,
+   "margen": 4590.13,
+   "stop": 42.439327000000006,
+   "objetivo": 43.207846,
+   "comision_entrada": 6.885199187491862,
+   "abierta_en": "2026-12-26T07:08:05+00:00",
+   "revisada_hasta": 1798268885000,
+   "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
   }
  ],
  "predicciones": [],
@@ -7701,10 +7701,30 @@
    "cerrada_en": "2026-12-25T15:46:37+00:00",
    "pnl": -113.07,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 383,
+   "simbolo": "xyz:SP500",
+   "mercado": "indice",
+   "lado": "long",
+   "precio_entrada": 7375.55,
+   "nocional": 5654.03,
+   "apalancamiento": 3,
+   "margen": 1884.68,
+   "stop": 7338.6722500000005,
+   "objetivo": 7449.3055,
+   "comision_entrada": 2.827016507049937,
+   "abierta_en": "2026-12-24T02:27:38+00:00",
+   "revisada_hasta": 1798268700000,
+   "motivo": "tendencia long con momento (fuerza 1.3 ATR)",
+   "precio_salida": 7396.05,
+   "cerrada_en": "2026-12-26T07:08:05+00:00",
+   "pnl": 10.05,
+   "razon_cierre": "tendencia rota"
   }
  ],
- "comisiones_pagadas": 2625.1567972641205,
- "ultima_ejecucion": "2026-12-26T01:01:46+00:00",
+ "comisiones_pagadas": 2634.8768690090146,
+ "ultima_ejecucion": "2026-12-26T07:08:05+00:00",
  "ultimo_resumen": "2026-12-24",
  "pausado": false,
  "historial_patrimonio": [
@@ -11779,7 +11799,11 @@
   [
    "2026-12-26T01:01:46+00:00",
    10355.42
+  ],
+  [
+   "2026-12-26T07:08:05+00:00",
+   10348.7
   ]
  ],
- "siguiente_id": 388
+ "siguiente_id": 389
 }
