@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1435.2676051094877,
+ "efectivo": 2512.4364564046605,
  "posiciones": [
-  {
-   "id": 388,
-   "simbolo": "xyz:SILVER",
-   "mercado": "materia_prima",
-   "lado": "long",
-   "precio_entrada": 42.6955,
-   "nocional": 13770.4,
-   "apalancamiento": 3,
-   "margen": 4590.13,
-   "stop": 42.439327000000006,
-   "objetivo": 43.207846,
-   "comision_entrada": 6.885199187491862,
-   "abierta_en": "2026-12-26T07:08:05+00:00",
-   "revisada_hasta": 1798401300000,
-   "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
-  },
   {
    "id": 389,
    "simbolo": "xyz:NVDA",
@@ -31,8 +15,24 @@
    "objetivo": 144.38884000000002,
    "comision_entrada": 6.556801523958318,
    "abierta_en": "2026-12-27T19:58:50+00:00",
-   "revisada_hasta": 1798401530000,
+   "revisada_hasta": 1798414800000,
    "motivo": "tendencia long con momento (fuerza 1.6 ATR)"
+  },
+  {
+   "id": 390,
+   "simbolo": "kPEPE",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.003736,
+   "nocional": 3447.29,
+   "apalancamiento": 1,
+   "margen": 3447.29,
+   "stop": 0.0038480800000000003,
+   "objetivo": 0.00351184,
+   "comision_entrada": 1.723646889982969,
+   "abierta_en": "2026-12-27T23:40:08+00:00",
+   "revisada_hasta": 1798414808000,
+   "motivo": "tendencia short con momento (fuerza 0.9 ATR)"
   }
  ],
  "predicciones": [],
@@ -7741,11 +7741,31 @@
    "cerrada_en": "2026-12-27T19:58:50+00:00",
    "pnl": 37.73,
    "razon_cierre": "más de 48 h abierta"
+  },
+  {
+   "id": 388,
+   "simbolo": "xyz:SILVER",
+   "mercado": "materia_prima",
+   "lado": "long",
+   "precio_entrada": 42.6955,
+   "nocional": 13770.4,
+   "apalancamiento": 3,
+   "margen": 4590.13,
+   "stop": 42.439327000000006,
+   "objetivo": 43.207846,
+   "comision_entrada": 6.885199187491862,
+   "abierta_en": "2026-12-26T07:08:05+00:00",
+   "revisada_hasta": 1798414800000,
+   "motivo": "tendencia long con momento (fuerza 2.3 ATR)",
+   "precio_salida": 42.5185,
+   "cerrada_en": "2026-12-27T23:40:08+00:00",
+   "pnl": -70.83,
+   "razon_cierre": "tendencia rota"
   }
  ],
- "comisiones_pagadas": 2650.1093893130724,
- "ultima_ejecucion": "2026-12-27T19:58:50+00:00",
- "ultimo_resumen": "2026-12-26",
+ "comisiones_pagadas": 2658.6896926703644,
+ "ultima_ejecucion": "2026-12-27T23:40:08+00:00",
+ "ultimo_resumen": "2026-12-27",
  "pausado": false,
  "historial_patrimonio": [
   [
@@ -11851,7 +11871,11 @@
   [
    "2026-12-27T19:58:50+00:00",
    10484.32
+  ],
+  [
+   "2026-12-27T23:40:08+00:00",
+   10340.15
   ]
  ],
- "siguiente_id": 390
+ "siguiente_id": 391
 }

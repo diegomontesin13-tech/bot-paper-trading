@@ -3358,3 +3358,11 @@
 - Abiertas: long xyz:SILVER, long xyz:NVDA
 - Sin señal: DOGE, kPEPE, kSHIB, kBONK, xyz:TSLA, xyz:META, xyz:COIN, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:COPPER
 
+
+## 2026-12-27 23:40 UTC · patrimonio $10.340,15 (+3.40%)
+
+- Cerrado long xyz:SILVER a 42.5185 (tendencia rota): -$70,83
+- Abierto short kPEPE 1x $3.447,29 a 0.003736 (stop 0.00384808, obj. 0.00351184)
+- Abiertas: long xyz:NVDA, short kPEPE
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, kBONK, WIF, FARTCOIN, TRUMP, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
