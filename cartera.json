@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1.1835811865339565,
+ "efectivo": 1435.2676051094877,
  "posiciones": [
-  {
-   "id": 387,
-   "simbolo": "xyz:GOLD",
-   "mercado": "materia_prima",
-   "lado": "long",
-   "precio_entrada": 3644.15,
-   "nocional": 17296.38,
-   "apalancamiento": 3,
-   "margen": 5765.46,
-   "stop": 3622.2851,
-   "objetivo": 3687.8798,
-   "comision_entrada": 8.648189442030077,
-   "abierta_en": "2026-12-25T15:46:37+00:00",
-   "revisada_hasta": 1798385700000,
-   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
-  },
   {
    "id": 388,
    "simbolo": "xyz:SILVER",
@@ -31,8 +15,24 @@
    "objetivo": 43.207846,
    "comision_entrada": 6.885199187491862,
    "abierta_en": "2026-12-26T07:08:05+00:00",
-   "revisada_hasta": 1798385700000,
+   "revisada_hasta": 1798401300000,
    "motivo": "tendencia long con momento (fuerza 2.3 ATR)"
+  },
+  {
+   "id": 389,
+   "simbolo": "xyz:NVDA",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 142.115,
+   "nocional": 13113.6,
+   "apalancamiento": 3,
+   "margen": 4371.2,
+   "stop": 140.97808,
+   "objetivo": 144.38884000000002,
+   "comision_entrada": 6.556801523958318,
+   "abierta_en": "2026-12-27T19:58:50+00:00",
+   "revisada_hasta": 1798401530000,
+   "motivo": "tendencia long con momento (fuerza 1.6 ATR)"
   }
  ],
  "predicciones": [],
@@ -7721,10 +7721,30 @@
    "cerrada_en": "2026-12-26T07:08:05+00:00",
    "pnl": 10.05,
    "razon_cierre": "tendencia rota"
+  },
+  {
+   "id": 387,
+   "simbolo": "xyz:GOLD",
+   "mercado": "materia_prima",
+   "lado": "long",
+   "precio_entrada": 3644.15,
+   "nocional": 17296.38,
+   "apalancamiento": 3,
+   "margen": 5765.46,
+   "stop": 3622.2851,
+   "objetivo": 3687.8798,
+   "comision_entrada": 8.648189442030077,
+   "abierta_en": "2026-12-25T15:46:37+00:00",
+   "revisada_hasta": 1798401300000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)",
+   "precio_salida": 3655.75,
+   "cerrada_en": "2026-12-27T19:58:50+00:00",
+   "pnl": 37.73,
+   "razon_cierre": "más de 48 h abierta"
   }
  ],
- "comisiones_pagadas": 2634.8768690090146,
- "ultima_ejecucion": "2026-12-27T15:36:56+00:00",
+ "comisiones_pagadas": 2650.1093893130724,
+ "ultima_ejecucion": "2026-12-27T19:58:50+00:00",
  "ultimo_resumen": "2026-12-26",
  "pausado": false,
  "historial_patrimonio": [
@@ -11827,7 +11847,11 @@
   [
    "2026-12-27T15:36:56+00:00",
    10409.56
+  ],
+  [
+   "2026-12-27T19:58:50+00:00",
+   10484.32
   ]
  ],
- "siguiente_id": 389
+ "siguiente_id": 390
 }
