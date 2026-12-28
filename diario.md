@@ -3366,3 +3366,11 @@
 - Abiertas: long xyz:NVDA, short kPEPE
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, kBONK, WIF, FARTCOIN, TRUMP, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-28 03:23 UTC · patrimonio $10.225,20 (+2.25%)
+
+- Cerrado long xyz:NVDA a 140.9781 (stop-loss): -$117,97
+- Abierto short DOGE 1x $3.408,97 a 0.047592 (stop 0.04901976, obj. 0.04473648)
+- Abiertas: short kPEPE, short DOGE
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, kSHIB, kBONK, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:NATGAS, xyz:COPPER
+

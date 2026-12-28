@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 2512.4364564046605,
+ "efectivo": 3361.5537989211134,
  "posiciones": [
-  {
-   "id": 389,
-   "simbolo": "xyz:NVDA",
-   "mercado": "accion",
-   "lado": "long",
-   "precio_entrada": 142.115,
-   "nocional": 13113.6,
-   "apalancamiento": 3,
-   "margen": 4371.2,
-   "stop": 140.97808,
-   "objetivo": 144.38884000000002,
-   "comision_entrada": 6.556801523958318,
-   "abierta_en": "2026-12-27T19:58:50+00:00",
-   "revisada_hasta": 1798414800000,
-   "motivo": "tendencia long con momento (fuerza 1.6 ATR)"
-  },
   {
    "id": 390,
    "simbolo": "kPEPE",
@@ -31,8 +15,24 @@
    "objetivo": 0.00351184,
    "comision_entrada": 1.723646889982969,
    "abierta_en": "2026-12-27T23:40:08+00:00",
-   "revisada_hasta": 1798414808000,
+   "revisada_hasta": 1798428000000,
    "motivo": "tendencia short con momento (fuerza 0.9 ATR)"
+  },
+  {
+   "id": 391,
+   "simbolo": "DOGE",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.047592,
+   "nocional": 3408.97,
+   "apalancamiento": 1,
+   "margen": 3408.97,
+   "stop": 0.04901976,
+   "objetivo": 0.04473648,
+   "comision_entrada": 1.7044825146844311,
+   "abierta_en": "2026-12-28T03:23:56+00:00",
+   "revisada_hasta": 1798428236000,
+   "motivo": "tendencia short con momento (fuerza 1.0 ATR)"
   }
  ],
  "predicciones": [],
@@ -7761,10 +7761,30 @@
    "cerrada_en": "2026-12-27T23:40:08+00:00",
    "pnl": -70.83,
    "razon_cierre": "tendencia rota"
+  },
+  {
+   "id": 389,
+   "simbolo": "xyz:NVDA",
+   "mercado": "accion",
+   "lado": "long",
+   "precio_entrada": 142.115,
+   "nocional": 13113.6,
+   "apalancamiento": 3,
+   "margen": 4371.2,
+   "stop": 140.97808,
+   "objetivo": 144.38884000000002,
+   "comision_entrada": 6.556801523958318,
+   "abierta_en": "2026-12-27T19:58:50+00:00",
+   "revisada_hasta": 1798428000000,
+   "motivo": "tendencia long con momento (fuerza 1.6 ATR)",
+   "precio_salida": 140.97808,
+   "cerrada_en": "2026-12-28T03:23:56+00:00",
+   "pnl": -117.97,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2658.6896926703644,
- "ultima_ejecucion": "2026-12-27T23:40:08+00:00",
+ "comisiones_pagadas": 2666.8985207850487,
+ "ultima_ejecucion": "2026-12-28T03:23:56+00:00",
  "ultimo_resumen": "2026-12-27",
  "pausado": false,
  "historial_patrimonio": [
@@ -11875,7 +11895,11 @@
   [
    "2026-12-27T23:40:08+00:00",
    10340.15
+  ],
+  [
+   "2026-12-28T03:23:56+00:00",
+   10225.2
   ]
  ],
- "siguiente_id": 391
+ "siguiente_id": 392
 }
