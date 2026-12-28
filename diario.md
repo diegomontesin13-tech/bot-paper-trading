@@ -3374,3 +3374,12 @@
 - Abiertas: short kPEPE, short DOGE
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, kSHIB, kBONK, WIF, FARTCOIN, TRUMP, xyz:NVDA, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:NATGAS, xyz:COPPER
 
+
+## 2026-12-28 12:17 UTC · patrimonio $10.281,96 (+2.82%)
+
+- Abierto short SOL 3x $8.521,51 a 58.5335 (stop 59.2401, obj. 57.1203)
+- Apuesta SP500 <= 7404.7 (28-12 21:00 UTC) $51,41 a 70% (modelo 86%)
+- Apuesta ANT <= 156.96 (28-12 21:00 UTC) $51,41 a 76% (modelo 86%)
+- Abiertas: short kPEPE, short DOGE, short SOL, SP500 <= 7404.7 (28-12 21:00 UTC), ANT <= 156.96 (28-12 21:00 UTC)
+- Sin señal: BTC, ETH, HYPE, XRP, BNB, kSHIB, kBONK, xyz:TSLA, xyz:MSFT, xyz:AMZN, xyz:MSTR, xyz:SP500, xyz:JPY, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
