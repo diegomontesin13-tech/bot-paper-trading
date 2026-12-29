@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 21.097759060513454,
+ "efectivo": 553.1561965931523,
  "posiciones": [
-  {
-   "id": 390,
-   "simbolo": "kPEPE",
-   "mercado": "memecoin",
-   "lado": "short",
-   "precio_entrada": 0.003736,
-   "nocional": 3447.29,
-   "apalancamiento": 1,
-   "margen": 3447.29,
-   "stop": 0.0038480800000000003,
-   "objetivo": 0.00351184,
-   "comision_entrada": 1.723646889982969,
-   "abierta_en": "2026-12-27T23:40:08+00:00",
-   "revisada_hasta": 1798497300000,
-   "motivo": "tendencia short con momento (fuerza 0.9 ATR)"
-  },
   {
    "id": 391,
    "simbolo": "DOGE",
@@ -31,24 +15,24 @@
    "objetivo": 0.04473648,
    "comision_entrada": 1.7044825146844311,
    "abierta_en": "2026-12-28T03:23:56+00:00",
-   "revisada_hasta": 1798497300000,
+   "revisada_hasta": 1798518000000,
    "motivo": "tendencia short con momento (fuerza 1.0 ATR)"
   },
   {
-   "id": 395,
-   "simbolo": "XRP",
-   "mercado": "cripto",
-   "lado": "short",
-   "precio_entrada": 0.765675,
-   "nocional": 9568.32,
+   "id": 396,
+   "simbolo": "xyz:JPY",
+   "mercado": "forex",
+   "lado": "long",
+   "precio_entrada": 162.6,
+   "nocional": 17847.16,
    "apalancamiento": 3,
-   "margen": 3189.44,
-   "stop": 0.7737861921421089,
-   "objetivo": 0.7494526157157823,
-   "comision_entrada": 4.784161976282267,
-   "abierta_en": "2026-12-28T22:35:15+00:00",
-   "revisada_hasta": 1798497315000,
-   "motivo": "tendencia short con momento (fuerza 2.3 ATR)"
+   "margen": 5949.05,
+   "stop": 162.2748,
+   "objetivo": 163.25039999999998,
+   "comision_entrada": 8.923580422073972,
+   "abierta_en": "2026-12-29T04:23:01+00:00",
+   "revisada_hasta": 1798518181000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
   }
  ],
  "predicciones": [],
@@ -7855,10 +7839,50 @@
    "cerrada_en": "2026-12-28T22:35:15+00:00",
    "pnl": 16.66,
    "razon_cierre": "liquidada (154.08 vs 156.96)"
+  },
+  {
+   "id": 390,
+   "simbolo": "kPEPE",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.003736,
+   "nocional": 3447.29,
+   "apalancamiento": 1,
+   "margen": 3447.29,
+   "stop": 0.0038480800000000003,
+   "objetivo": 0.00351184,
+   "comision_entrada": 1.723646889982969,
+   "abierta_en": "2026-12-27T23:40:08+00:00",
+   "revisada_hasta": 1798518000000,
+   "motivo": "tendencia short con momento (fuerza 0.9 ATR)",
+   "precio_salida": 0.003778,
+   "cerrada_en": "2026-12-29T04:23:01+00:00",
+   "pnl": -42.22,
+   "razon_cierre": "tendencia rota"
+  },
+  {
+   "id": 395,
+   "simbolo": "XRP",
+   "mercado": "cripto",
+   "lado": "short",
+   "precio_entrada": 0.765675,
+   "nocional": 9568.32,
+   "apalancamiento": 3,
+   "margen": 3189.44,
+   "stop": 0.7737861921421089,
+   "objetivo": 0.7494526157157823,
+   "comision_entrada": 4.784161976282267,
+   "abierta_en": "2026-12-28T22:35:15+00:00",
+   "revisada_hasta": 1798518000000,
+   "motivo": "tendencia short con momento (fuerza 2.3 ATR)",
+   "precio_salida": 0.7737861921421089,
+   "cerrada_en": "2026-12-29T04:23:01+00:00",
+   "pnl": -110.98,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2680.307043416296,
- "ultima_ejecucion": "2026-12-28T22:35:15+00:00",
+ "comisiones_pagadas": 2695.8084870904086,
+ "ultima_ejecucion": "2026-12-29T04:23:01+00:00",
  "ultimo_resumen": "2026-12-28",
  "pausado": false,
  "historial_patrimonio": [
@@ -11981,7 +12005,11 @@
   [
    "2026-12-28T22:35:15+00:00",
    10131.44
+  ],
+  [
+   "2026-12-29T04:23:01+00:00",
+   9906.16
   ]
  ],
- "siguiente_id": 396
+ "siguiente_id": 397
 }

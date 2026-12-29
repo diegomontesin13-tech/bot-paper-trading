@@ -3393,3 +3393,12 @@
 - Abiertas: short kPEPE, short DOGE, short XRP
 - Sin señal: BTC, ETH, SOL, HYPE, BNB, FARTCOIN, TRUMP, xyz:NVDA, xyz:AAPL, xyz:GOOGL, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:XYZ100, xyz:JP225, xyz:NATGAS
 
+
+## 2026-12-29 04:23 UTC · patrimonio $9.906,16 (-0.94%)
+
+- Cerrado short kPEPE a 0.003778 (tendencia rota): -$42,22
+- Cerrado short XRP a 0.77378619 (stop-loss): -$110,98
+- Abierto long xyz:JPY 3x $17.847,16 a 162.6 (stop 162.2748, obj. 163.2504)
+- Abiertas: short DOGE, long xyz:JPY
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, kSHIB, kBONK, WIF, PENGU, TRUMP, xyz:TSLA, xyz:AAPL, xyz:GOOGL, xyz:COIN, xyz:MSTR, xyz:JP225, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
