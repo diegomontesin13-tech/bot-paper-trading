@@ -3402,3 +3402,4 @@
 - Abiertas: short DOGE, long xyz:JPY
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, kSHIB, kBONK, WIF, PENGU, TRUMP, xyz:TSLA, xyz:AAPL, xyz:GOOGL, xyz:COIN, xyz:MSTR, xyz:JP225, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+- 2026-12-29 12:58 UTC · sin operaciones · patrimonio $10.007,80 (+0.08%)
