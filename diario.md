@@ -3415,3 +3415,11 @@
 - Abiertas: short xyz:EUR, short xyz:NATGAS
 - Sin señal: BTC, ETH, SOL, XRP, BNB, DOGE, kPEPE, kSHIB, kBONK, WIF, PENGU, xyz:NVDA, xyz:TSLA, xyz:META, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JPY, xyz:CL, xyz:COPPER
 
+
+## 2026-12-30 16:37 UTC · patrimonio $9.814,06 (-1.86%)
+
+- Cerrado short xyz:NATGAS a 2.7664 (stop-loss): -$106,45
+- Abierto long PENGU 1x $3.271,90 a 0.003504 (stop 0.00339888, obj. 0.00371424)
+- Abiertas: short xyz:EUR, long PENGU
+- Sin señal: BTC, SOL, BNB, kPEPE, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:MSTR, xyz:SP500, xyz:JPY, xyz:CL, xyz:BRENTOIL, xyz:COPPER
+
