@@ -3423,3 +3423,4 @@
 - Abiertas: short xyz:EUR, long PENGU
 - Sin señal: BTC, SOL, BNB, kPEPE, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:MSTR, xyz:SP500, xyz:JPY, xyz:CL, xyz:BRENTOIL, xyz:COPPER
 
+- 2026-12-30 22:25 UTC · sin operaciones · patrimonio $9.834,97 (-1.65%)
