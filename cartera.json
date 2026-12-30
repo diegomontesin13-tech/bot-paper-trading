@@ -1,38 +1,38 @@
 {
  "capital_inicial": 10000,
- "efectivo": 553.1561965931523,
+ "efectivo": 1504.7773163693996,
  "posiciones": [
   {
-   "id": 391,
-   "simbolo": "DOGE",
-   "mercado": "memecoin",
+   "id": 397,
+   "simbolo": "xyz:EUR",
+   "mercado": "forex",
    "lado": "short",
-   "precio_entrada": 0.047592,
-   "nocional": 3408.97,
-   "apalancamiento": 1,
-   "margen": 3408.97,
-   "stop": 0.04901976,
-   "objetivo": 0.04473648,
-   "comision_entrada": 1.7044825146844311,
-   "abierta_en": "2026-12-28T03:23:56+00:00",
-   "revisada_hasta": 1798594800000,
-   "motivo": "tendencia short con momento (fuerza 1.0 ATR)"
+   "precio_entrada": 1.06175,
+   "nocional": 17845.65,
+   "apalancamiento": 3,
+   "margen": 5948.55,
+   "stop": 1.0638735,
+   "objetivo": 1.0575029999999999,
+   "comision_entrada": 8.922823878660079,
+   "abierta_en": "2026-12-30T08:42:05+00:00",
+   "revisada_hasta": 1798620125000,
+   "motivo": "tendencia short con momento (fuerza 2.1 ATR)"
   },
   {
-   "id": 396,
-   "simbolo": "xyz:JPY",
-   "mercado": "forex",
-   "lado": "long",
-   "precio_entrada": 162.6,
-   "nocional": 17847.16,
+   "id": 398,
+   "simbolo": "xyz:NATGAS",
+   "mercado": "materia_prima",
+   "lado": "short",
+   "precio_entrada": 2.72955,
+   "nocional": 7344.98,
    "apalancamiento": 3,
-   "margen": 5949.05,
-   "stop": 162.2748,
-   "objetivo": 163.25039999999998,
-   "comision_entrada": 8.923580422073972,
-   "abierta_en": "2026-12-29T04:23:01+00:00",
-   "revisada_hasta": 1798594500000,
-   "motivo": "tendencia long con momento (fuerza 2.0 ATR)"
+   "margen": 2448.33,
+   "stop": 2.7663602869932675,
+   "objetivo": 2.655929426013465,
+   "comision_entrada": 3.672490306608052,
+   "abierta_en": "2026-12-30T08:42:05+00:00",
+   "revisada_hasta": 1798620125000,
+   "motivo": "tendencia short con momento (fuerza 1.8 ATR)"
   }
  ],
  "predicciones": [],
@@ -7879,10 +7879,50 @@
    "cerrada_en": "2026-12-29T04:23:01+00:00",
    "pnl": -110.98,
    "razon_cierre": "stop-loss"
+  },
+  {
+   "id": 391,
+   "simbolo": "DOGE",
+   "mercado": "memecoin",
+   "lado": "short",
+   "precio_entrada": 0.047592,
+   "nocional": 3408.97,
+   "apalancamiento": 1,
+   "margen": 3408.97,
+   "stop": 0.04901976,
+   "objetivo": 0.04473648,
+   "comision_entrada": 1.7044825146844311,
+   "abierta_en": "2026-12-28T03:23:56+00:00",
+   "revisada_hasta": 1798620000000,
+   "motivo": "tendencia short con momento (fuerza 1.0 ATR)",
+   "precio_salida": 0.046903,
+   "cerrada_en": "2026-12-30T08:42:05+00:00",
+   "pnl": 45.97,
+   "razon_cierre": "tendencia rota"
+  },
+  {
+   "id": 396,
+   "simbolo": "xyz:JPY",
+   "mercado": "forex",
+   "lado": "long",
+   "precio_entrada": 162.6,
+   "nocional": 17847.16,
+   "apalancamiento": 3,
+   "margen": 5949.05,
+   "stop": 162.2748,
+   "objetivo": 163.25039999999998,
+   "comision_entrada": 8.923580422073972,
+   "abierta_en": "2026-12-29T04:23:01+00:00",
+   "revisada_hasta": 1798620000000,
+   "motivo": "tendencia long con momento (fuerza 2.0 ATR)",
+   "precio_salida": 162.2748,
+   "cerrada_en": "2026-12-30T08:42:05+00:00",
+   "pnl": -53.52,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2695.8084870904086,
- "ultima_ejecucion": "2026-12-30T01:40:08+00:00",
+ "comisiones_pagadas": 2718.9893429061244,
+ "ultima_ejecucion": "2026-12-30T08:42:05+00:00",
  "ultimo_resumen": "2026-12-28",
  "pausado": false,
  "historial_patrimonio": [
@@ -12021,7 +12061,11 @@
   [
    "2026-12-30T01:40:08+00:00",
    10009.38
+  ],
+  [
+   "2026-12-30T08:42:05+00:00",
+   9901.66
   ]
  ],
- "siguiente_id": 397
+ "siguiente_id": 399
 }

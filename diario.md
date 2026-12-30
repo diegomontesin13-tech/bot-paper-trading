@@ -3405,3 +3405,13 @@
 - 2026-12-29 12:58 UTC · sin operaciones · patrimonio $10.007,80 (+0.08%)
 - 2026-12-29 20:42 UTC · sin operaciones · patrimonio $10.031,72 (+0.32%)
 - 2026-12-30 01:40 UTC · sin operaciones · patrimonio $10.009,38 (+0.09%)
+
+## 2026-12-30 08:42 UTC · patrimonio $9.901,66 (-0.98%)
+
+- Cerrado short DOGE a 0.046903 (tendencia rota): +$45,97
+- Cerrado long xyz:JPY a 162.2748 (stop-loss): -$53,52
+- Abierto short xyz:EUR 3x $17.845,65 a 1.0617 (stop 1.0639, obj. 1.0575)
+- Abierto short xyz:NATGAS 3x $7.344,98 a 2.7296 (stop 2.7664, obj. 2.6559)
+- Abiertas: short xyz:EUR, short xyz:NATGAS
+- Sin señal: BTC, ETH, SOL, XRP, BNB, DOGE, kPEPE, kSHIB, kBONK, WIF, PENGU, xyz:NVDA, xyz:TSLA, xyz:META, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JPY, xyz:CL, xyz:COPPER
+
