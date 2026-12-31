@@ -3441,3 +3441,11 @@
 - Abiertas: short xyz:NVDA, short xyz:AAPL, long xyz:COPPER
 - Sin señal: HYPE, XRP, DOGE, kPEPE, WIF, PENGU, TRUMP, xyz:TSLA, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:COIN, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL
 
+
+## 2026-12-31 18:03 UTC · patrimonio $10.335,69 (+3.36%)
+
+- Cerrado short xyz:NVDA a 134.6672 (objetivo): +$190,08
+- Abierto short xyz:GOOGL 3x $12.927,69 a 278.78 (stop 281.0102, obj. 274.3195)
+- Abiertas: short xyz:AAPL, long xyz:COPPER, short xyz:GOOGL
+- Sin señal: BTC, ETH, SOL, BNB, DOGE, kPEPE, WIF, PENGU, TRUMP, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL
+

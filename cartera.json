@@ -1,23 +1,7 @@
 {
  "capital_inicial": 10000,
- "efectivo": 1065.8751356072084,
+ "efectivo": 382.31788157528354,
  "posiciones": [
-  {
-   "id": 400,
-   "simbolo": "xyz:NVDA",
-   "mercado": "accion",
-   "lado": "short",
-   "precio_entrada": 137.335,
-   "nocional": 10310.69,
-   "apalancamiento": 3,
-   "margen": 3436.9,
-   "stop": 138.6689009496878,
-   "objetivo": 134.66719810062443,
-   "comision_entrada": 5.155345630897792,
-   "abierta_en": "2026-12-31T02:58:15+00:00",
-   "revisada_hasta": 1798713000000,
-   "motivo": "tendencia short con momento (fuerza 1.6 ATR)"
-  },
   {
    "id": 401,
    "simbolo": "xyz:AAPL",
@@ -31,7 +15,7 @@
    "objetivo": 332.93148,
    "comision_entrada": 6.35768661159919,
    "abierta_en": "2026-12-31T10:30:35+00:00",
-   "revisada_hasta": 1798713035000,
+   "revisada_hasta": 1798740000000,
    "motivo": "tendencia short con momento (fuerza 2.6 ATR)"
   },
   {
@@ -47,8 +31,24 @@
    "objetivo": 6.332141029169804,
    "comision_entrada": 1.9494486054544675,
    "abierta_en": "2026-12-31T10:30:35+00:00",
-   "revisada_hasta": 1798713035000,
+   "revisada_hasta": 1798740000000,
    "motivo": "tendencia long con momento (fuerza 1.9 ATR)"
+  },
+  {
+   "id": 403,
+   "simbolo": "xyz:GOOGL",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 278.78,
+   "nocional": 12927.69,
+   "apalancamiento": 3,
+   "margen": 4309.23,
+   "stop": 281.01023999999995,
+   "objetivo": 274.31951999999995,
+   "comision_entrada": 6.4638428764028575,
+   "abierta_en": "2026-12-31T18:03:04+00:00",
+   "revisada_hasta": 1798740184000,
+   "motivo": "tendencia short con momento (fuerza 2.2 ATR)"
   }
  ],
  "predicciones": [],
@@ -7995,10 +7995,30 @@
    "cerrada_en": "2026-12-31T10:30:35+00:00",
    "pnl": 53.57,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 400,
+   "simbolo": "xyz:NVDA",
+   "mercado": "accion",
+   "lado": "short",
+   "precio_entrada": 137.335,
+   "nocional": 10310.69,
+   "apalancamiento": 3,
+   "margen": 3436.9,
+   "stop": 138.6689009496878,
+   "objetivo": 134.66719810062443,
+   "comision_entrada": 5.155345630897792,
+   "abierta_en": "2026-12-31T02:58:15+00:00",
+   "revisada_hasta": 1798740000000,
+   "motivo": "tendencia short con momento (fuerza 1.6 ATR)",
+   "precio_salida": 134.66719810062443,
+   "cerrada_en": "2026-12-31T18:03:04+00:00",
+   "pnl": 190.08,
+   "razon_cierre": "objetivo"
   }
  ],
- "comisiones_pagadas": 2748.431029385234,
- "ultima_ejecucion": "2026-12-31T10:30:35+00:00",
+ "comisiones_pagadas": 2759.9500720751735,
+ "ultima_ejecucion": "2026-12-31T18:03:04+00:00",
  "ultimo_resumen": "2026-12-30",
  "pausado": false,
  "historial_patrimonio": [
@@ -12157,7 +12177,11 @@
   [
    "2026-12-31T10:30:35+00:00",
    10163.99
+  ],
+  [
+   "2026-12-31T18:03:04+00:00",
+   10335.69
   ]
  ],
- "siguiente_id": 403
+ "siguiente_id": 404
 }
