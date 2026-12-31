@@ -3424,3 +3424,11 @@
 - Sin señal: BTC, SOL, BNB, kPEPE, WIF, FARTCOIN, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:MSTR, xyz:SP500, xyz:JPY, xyz:CL, xyz:BRENTOIL, xyz:COPPER
 
 - 2026-12-30 22:25 UTC · sin operaciones · patrimonio $9.834,97 (-1.65%)
+
+## 2026-12-31 02:58 UTC · patrimonio $10.009,37 (+0.09%)
+
+- Cerrado long PENGU a 0.00371424 (objetivo): +$192,94
+- Abierto short xyz:NVDA 3x $10.310,69 a 137.335 (stop 138.6689, obj. 134.6672)
+- Abiertas: short xyz:EUR, short xyz:NVDA
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, kSHIB, PENGU, FARTCOIN, xyz:TSLA, xyz:MSFT, xyz:COIN, xyz:MSTR, xyz:JP225, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
