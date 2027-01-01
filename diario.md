@@ -3457,3 +3457,4 @@
 - Abiertas: short xyz:AAPL, long xyz:COPPER, short xyz:NVDA
 - Sin señal: BTC, ETH, SOL, BNB, WIF, PENGU, xyz:TSLA, xyz:META, xyz:GOOGL, xyz:PLTR, xyz:MSTR, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL
 
+- 2027-01-01 03:57 UTC · sin operaciones · patrimonio $10.144,95 (+1.45%)
