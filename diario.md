@@ -3458,3 +3458,10 @@
 - Sin señal: BTC, ETH, SOL, BNB, WIF, PENGU, xyz:TSLA, xyz:META, xyz:GOOGL, xyz:PLTR, xyz:MSTR, xyz:EUR, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL
 
 - 2027-01-01 03:57 UTC · sin operaciones · patrimonio $10.144,95 (+1.45%)
+
+## 2027-01-01 12:30 UTC · patrimonio $10.098,16 (+0.98%)
+
+- Abierto long xyz:BRENTOIL 3x $1.424,86 a 89.9965 (stop 89.4565, obj. 91.0765)
+- Abiertas: short xyz:AAPL, long xyz:COPPER, short xyz:NVDA, long xyz:BRENTOIL
+- Sin señal: BTC, XRP, BNB, DOGE, kSHIB, POPCAT, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:META, xyz:GOOGL, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:JPY, xyz:GOLD, xyz:CL
+
