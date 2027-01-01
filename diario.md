@@ -3465,3 +3465,10 @@
 - Abiertas: short xyz:AAPL, long xyz:COPPER, short xyz:NVDA, long xyz:BRENTOIL
 - Sin señal: BTC, XRP, BNB, DOGE, kSHIB, POPCAT, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:META, xyz:GOOGL, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:JPY, xyz:GOLD, xyz:CL
 
+
+## 2027-01-01 20:20 UTC · patrimonio $10.137,62 (+1.38%)
+
+- Cerrado long xyz:BRENTOIL a 89.4565 (stop-loss): -$9,97
+- Abiertas: short xyz:AAPL, long xyz:COPPER, short xyz:NVDA
+- Sin señal: BTC, ETH, XRP, BNB, kSHIB, xyz:META, xyz:GOOGL, xyz:PLTR, xyz:MSTR, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL
+
