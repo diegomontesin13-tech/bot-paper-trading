@@ -3488,3 +3488,13 @@
 - Abiertas: short xyz:AAPL, long xyz:COPPER, short kSHIB
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, kBONK, WIF, POPCAT, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2027-01-02 14:52 UTC · patrimonio $10.305,38 (+3.05%)
+
+- Cerrado short xyz:AAPL a 333.93 (más de 48 h abierta): +$153,29
+- Cerrado long xyz:COPPER a 5.9899 (más de 48 h abierta): -$22,29
+- Abierto short kPEPE 1x $3.436,27 a 0.003423 (stop 0.00352569, obj. 0.00321762)
+- Abierto short TRUMP 1x $3.435,70 a 0.68516 (stop 0.7057148, obj. 0.6440504)
+- Abiertas: short kSHIB, short kPEPE, short TRUMP
+- Sin señal: BTC, ETH, HYPE, DOGE, POPCAT, PENGU, xyz:NVDA, xyz:TSLA, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
