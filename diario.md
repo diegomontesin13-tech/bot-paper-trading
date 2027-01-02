@@ -3480,3 +3480,11 @@
 - Abiertas: short xyz:AAPL, long xyz:COPPER, long POPCAT
 - Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, kSHIB, kBONK, WIF, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
 
+
+## 2027-01-02 07:50 UTC · patrimonio $10.349,87 (+3.50%)
+
+- Cerrado long POPCAT a 0.02842591 (stop-loss): -$105,84
+- Abierto short kSHIB 1x $3.450,53 a 0.002879 (stop 0.00296537, obj. 0.00270626)
+- Abiertas: short xyz:AAPL, long xyz:COPPER, short kSHIB
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, kBONK, WIF, POPCAT, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+

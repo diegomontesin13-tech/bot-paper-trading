@@ -1,6 +1,6 @@
 {
  "capital_inicial": 10000,
- "efectivo": 3100.1627113957875,
+ "efectivo": 1204.8622633504547,
  "posiciones": [
   {
    "id": 401,
@@ -15,7 +15,7 @@
    "objetivo": 332.93148,
    "comision_entrada": 6.35768661159919,
    "abierta_en": "2026-12-31T10:30:35+00:00",
-   "revisada_hasta": 1798852500000,
+   "revisada_hasta": 1798876200000,
    "motivo": "tendencia short con momento (fuerza 2.6 ATR)"
   },
   {
@@ -31,24 +31,24 @@
    "objetivo": 6.332141029169804,
    "comision_entrada": 1.9494486054544675,
    "abierta_en": "2026-12-31T10:30:35+00:00",
-   "revisada_hasta": 1798852500000,
+   "revisada_hasta": 1798875900000,
    "motivo": "tendencia long con momento (fuerza 1.9 ATR)"
   },
   {
-   "id": 406,
-   "simbolo": "POPCAT",
+   "id": 407,
+   "simbolo": "kSHIB",
    "mercado": "memecoin",
-   "lado": "long",
-   "precio_entrada": 0.030328,
-   "nocional": 1661.97,
+   "lado": "short",
+   "precio_entrada": 0.002879,
+   "nocional": 3450.53,
    "apalancamiento": 1,
-   "margen": 1661.97,
-   "stop": 0.028425912264718765,
-   "objetivo": 0.03413217547056247,
-   "comision_entrada": 0.8309865614335492,
-   "abierta_en": "2027-01-02T01:19:02+00:00",
-   "revisada_hasta": 1798852742000,
-   "motivo": "tendencia long con momento (fuerza 1.5 ATR)"
+   "margen": 3450.53,
+   "stop": 0.00296537,
+   "objetivo": 0.00270626,
+   "comision_entrada": 1.7252660910413,
+   "abierta_en": "2027-01-02T07:50:30+00:00",
+   "revisada_hasta": 1798876230000,
+   "motivo": "tendencia short con momento (fuerza 1.3 ATR)"
   }
  ],
  "predicciones": [],
@@ -8075,10 +8075,30 @@
    "cerrada_en": "2027-01-02T01:19:02+00:00",
    "pnl": 191.33,
    "razon_cierre": "objetivo"
+  },
+  {
+   "id": 406,
+   "simbolo": "POPCAT",
+   "mercado": "memecoin",
+   "lado": "long",
+   "precio_entrada": 0.030328,
+   "nocional": 1661.97,
+   "apalancamiento": 1,
+   "margen": 1661.97,
+   "stop": 0.028425912264718765,
+   "objetivo": 0.03413217547056247,
+   "comision_entrada": 0.8309865614335492,
+   "abierta_en": "2027-01-02T01:19:02+00:00",
+   "revisada_hasta": 1798876200000,
+   "motivo": "tendencia long con momento (fuerza 1.5 ATR)",
+   "precio_salida": 0.028425912264718765,
+   "cerrada_en": "2027-01-02T07:50:30+00:00",
+   "pnl": -105.84,
+   "razon_cierre": "stop-loss"
   }
  ],
- "comisiones_pagadas": 2780.8729540799663,
- "ultima_ejecucion": "2027-01-02T01:19:02+00:00",
+ "comisiones_pagadas": 2783.3770881050386,
+ "ultima_ejecucion": "2027-01-02T07:50:30+00:00",
  "ultimo_resumen": "2026-12-31",
  "pausado": false,
  "historial_patrimonio": [
@@ -12261,7 +12281,11 @@
   [
    "2027-01-02T01:19:02+00:00",
    10422.6
+  ],
+  [
+   "2027-01-02T07:50:30+00:00",
+   10349.87
   ]
  ],
- "siguiente_id": 407
+ "siguiente_id": 408
 }
