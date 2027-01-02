@@ -3472,3 +3472,11 @@
 - Abiertas: short xyz:AAPL, long xyz:COPPER, short xyz:NVDA
 - Sin señal: BTC, ETH, XRP, BNB, kSHIB, xyz:META, xyz:GOOGL, xyz:PLTR, xyz:MSTR, xyz:EUR, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL
 
+
+## 2027-01-02 01:19 UTC · patrimonio $10.422,60 (+4.23%)
+
+- Cerrado short xyz:NVDA a 132.6949 (objetivo): +$191,33
+- Abierto long POPCAT 1x $1.661,97 a 0.030328 (stop 0.02842591, obj. 0.03413218)
+- Abiertas: short xyz:AAPL, long xyz:COPPER, long POPCAT
+- Sin señal: BTC, ETH, SOL, HYPE, XRP, BNB, DOGE, kPEPE, kSHIB, kBONK, WIF, PENGU, FARTCOIN, TRUMP, xyz:NVDA, xyz:TSLA, xyz:AAPL, xyz:MSFT, xyz:META, xyz:GOOGL, xyz:AMZN, xyz:AMD, xyz:PLTR, xyz:COIN, xyz:MSTR, xyz:SP500, xyz:XYZ100, xyz:JPY, xyz:GOLD, xyz:SILVER, xyz:CL, xyz:BRENTOIL, xyz:NATGAS, xyz:COPPER
+
